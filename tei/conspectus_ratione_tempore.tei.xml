@@ -1,0 +1,3156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="mansi-conspectus-ratione-tempore" xml:lang="la">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sacr Conc Coll Rerum Conspectus Ratione Tempore Instructus</title>
+        <author>Johannes Dominicus Mansi</author>
+        <respStmt>
+          <resp>OCR transcription and TEI encoding (automated, uncorrected)</resp>
+          <resp>Johannes Dominicus Mansi, <hi rend="italic">Sacrorum Conciliorum Nova et Amplissima Collectio</hi> (reprint, 1692-1769)</resp>
+          <name>Hermes Agent</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Transcription generated from the page images of <ref target="1692-1769,_Mansi_JD,_Sacr_Conc_Coll_Rerum_Conspectus_Ratione_Tempore_Instructus,_LT.pdf">1692-1769,_Mansi_JD,_Sacr_Conc_Coll_Rerum_Conspectus_Ratione_Tempore_Instructus,_LT.pdf</ref> as published on Documenta Catholica Omnia. Digital edition: not peer reviewed.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Sacr Conc Coll Rerum Conspectus Ratione Tempore Instructus</title>
+          <author>Johannes Dominicus Mansi</author>
+          <extent>65 page images, 400 dpi bitonal scan</extent>
+          <idno type="volume">conspectus_ratione_tempore</idno>
+          <ref target="1692-1769,_Mansi_JD,_Sacr_Conc_Coll_Rerum_Conspectus_Ratione_Tempore_Instructus,_LT.pdf">1692-1769,_Mansi_JD,_Sacr_Conc_Coll_Rerum_Conspectus_Ratione_Tempore_Instructus,_LT.pdf</ref>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc><p>Automated OCR of the Mansi <hi rend="italic">Collectio</hi> into TEI P5.</p></projectDesc>
+      <editorialDecl>
+        <p>Text captured by Tesseract 5.3.4 (<code>lat</code> model, 300 dpi rendering of the 400 dpi bitonal images,
+        page segmentation <code>psm 3</code>). Layout detected heuristically from line bounding boxes:
+        one <code>&lt;pb/&gt;</code> per page, one <code>&lt;ab&gt;</code> per detected column or full-width block,
+        one <code>&lt;lb/&gt;</code> per OCR line. Initials, ligatures, hyphenation and Greek passages are unreliable;
+        the transcription is <hi rend="bold">uncorrected</hi> and must not be quoted as a critical text.</p>
+      </editorialDecl>
+      <tagsDecl>
+        <rendition xml:id="fullwidth">Full-width block (running head, heading or note spanning the text block).</rendition>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="la">Latin</language>
+        <language ident="grc">Ancient Greek</language>
+      </langUsage>
+      <textClass><keywords><term>councils</term><term>canon law</term><term>Mansi</term></keywords></textClass>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="volume" n="conspectus_ratione_tempore">
+      <pb n="1" facs="conspectus_ratione_tempore_p0001.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>Cave!
+      </ab>
+      <ab type="column" n="1">
+        <lb/>(onperalorum JJerílals S»ocielas
+        <lb/>Jocumenta (alfs[ira Gmuía
+        <lb/>Sacrorum Conciliorum Nova Amplissima Collectio
+        <lb/>Rerum Conspectus Ratione Tempore Instructus,
+        <lb/>Ex «Fabricius JA, Bibliothecae Graecae, Liber 12»
+        <lb/>Prof. M.C. ac prof. G.S.M. edentibus.
+        <lb/>In hoc Fabricii opere aliquot errores curatores viderunt.
+        <lb/>€2008 Copyright - Cooperatorum Veritatis Societas quoad hanc editionem iura omnia asservantur
+      </ab>
+      <ab type="block" rend="full-width">
+        <lb/>Mansi GD [1692-1769]
+      </ab>
+      <pb n="2" facs="conspectus_ratione_tempore_p0002.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>1/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus |Col EEG
+        <lb/>|| 1035 | 0033 | Hierosolymitanum I | 1| 21 |S.Petro
+        <lb/>| 1036 | 0033 | Hierosolymitanum II | 1| 22 |S.Petro
+        <lb/>|| 1037 | 0050 | Hierosolymitanum III | 1| 23 |S.Petro
+        <lb/>EUM 0056 | Antiochenum | 1| 67 |Apostolorum
+        <lb/>| 1038 | 0056 | Hierosolymitanum IV | 1| 25 |S.Petro
+        <lb/>| 1550 | 0160 | Orientale | | | PioI
+        <lb/>| 1281| 0176 | Lumbariense | 22 | 158 | Alexandro III
+        <lb/>| 1572 | 0179 | Palaestinum seu Caesariense | 1 | 709 | Victore I
+        <lb/>| 1832 | 0192 | Romanum seu Lateranense | 1 | 686 | Victore I
+        <lb/>| 255| 0197 | Asiaticum | 1| 719 |VictoreI
+        <lb/>| 256 | 0197 | Asiaticum | 1| 715 |VictoreI
+        <lb/>| 8| 0197 | Ephesinum seu Asiaticum | 1| 715 |VictoreI
+        <lb/>| 930| 0197 | Gallicanum seu Lugdunense | 1| 715 |VictoreI
+        <lb/>| 93 | 0197 | Gallicanum aliud | 1| 723 |VictoreI
+        <lb/>|. 1033 | 0197 | Hierapolitanum | 1| 723 |VictoreI
+        <lb/>| 1039 | 0197 | Hierosolymitanum | 1| 726 |VictoreI
+        <lb/>| 1269 | 0197 | Lugdunense seu Gallicum | 1| 715 |Victorel
+        <lb/>| 1270| 0197 | Lugdunense aliud | 1| 723 |VictoreI
+        <lb/>| 1385 | 0197 | Mesopotamicum | 1| 727 |Victorel
+        <lb/>| 1555 | 0197 | Osroenum | 1| 719 |VictoreI
+        <lb/>| 1706 | 0197 | Ponticum seu Asiaticum | 1| 715 |VictoreI
+        <lb/>| 1834 | 0197 | Romanum II seu Lateranense | 1 | 728 | Victore I
+        <lb/>| 1835 | 0197 | Romanum III seu Lateranense | 1 | 728 | Victore I
+        <lb/>| 797 | 0197 | Corinthiacum seu Achaicum | | | Victore I
+        <lb/>| 3| 0197 | Achillanum | 1| 724 |VittoreI
+        <lb/>| 1833 | 0198 | Romanum seu Lateranense | 1 | 709 | Victore I
+        <lb/>| 16 | 0217 | Africanum | 1| 734 |Zephyrino
+        <lb/>| 47 | 0235 | Alexandrinum | 1| 754 |Pontiano
+        <lb/>| 48 | 0236 | Alexandrinum | 1| 762 |Fabiano
+        <lb/>| 1836 | 0237 | Romanum seu Lateranense | 1 | 787 | Fabiano
+        <lb/>| ang 0240 | Labesitanum | 1| 787 |Fabiano
+        <lb/>| 42| 0243 | Bostrenum | 1| 787 |Fabiano
+        <lb/>| 82| 0245 | Ephesinum | 1| 789 |Fabiano
+        <lb/>| 257 | 0245 | Asiaticum | | | Fabiano
+        <lb/>| I| 0247 | Arabicum | 1| 787 |Fabiano
+        <lb/>| 1837 | 0250 | Romanum seu Lateranense | 1 | 805 | Sede vacante
+        <lb/>| 539 | 0252 | Carthaginense I | 1| 864 |Cornelio
+        <lb/>| 1838 | 0252 | Romanum I seu Lateranense | 1 | 865 | Cornelio
+      </ab>
+      <pb n="3" facs="conspectus_ratione_tempore_p0003.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus |Col REG
+        <lb/>|. 142 | 0253 | Antiochenum | 1| 871 |Cornelio
+        <lb/>| 540 | 0253 | Carthaginense II | 1| 867 |Cornelio
+        <lb/>| 1097 | 0253 |Italicum | 1| 871 |Corelio
+        <lb/>| 1839 | 0253 | Romanum II seu Lateranense | 1 | 865 | Cornelio
+        <lb/>| 17 | 0255 | Africanum I | 1| 899 |StefanoI
+        <lb/>| 18 | 0256 | Africanum II | 1| 905 |StefanoI
+        <lb/>| 541 | 0256 | Carthaginensia Tria de Baptismo | 1 | 921 | Stephano I
+        <lb/>| 1075 | 0256 | Iconiense (rectius 235 Mart.) | 1| 910 |StephanoI
+        <lb/>| 1840 | 0256 | Romanum seu Lateranense | 1 | 1009 | Stephano I
+        <lb/>| 2246 | 0256 | Synnadense | 1| 8921 |StephanoI
+        <lb/>| M8 | 0257 | Narbonense | 1| 1001 |Sixto II
+        <lb/>| 49 | 0263 | Alexandrinum I | 1| 1018 |Dionysio
+        <lb/>| 50 | 0263 | Alexandrinum II | 1| 1018 |Dionysio
+        <lb/>| 1841 | 0263 | Romanum seu Lateranense | 1 | 1015 | Dionysio
+        <lb/>|. M43 | 0264 | Antiochenum I | 1| 1031 |Dionysio
+        <lb/>| 4 | 0268 | Antiochenum II | 1| 1069 |Dionysio
+        <lb/>|. 45 | 0269 | Antiochenum III | 1| 1069 |Dionysio
+        <lb/>| 1386 | 0275 | Mesopotamicum | 1| 1128 |Eutychiano
+        <lb/>| 59| 0303 | Cirtense | 1| 1247 Marcellino
+        <lb/>| 2197 | 0303 | Sinuessanum (fictitium) | 1| 1350 | Marcellino
+        <lb/>| 80| 0304. | Alutinense | 1| 1270 Marcello I
+        <lb/>| 863| 0305 | Eliberitanum seu lliberitanum | 2| 1 | Marcello I
+        <lb/>| 1081 | 0305 |Illiberitanum | 2| 1 | Marcello I
+        <lb/>| 5| 0306 | Carthaginense I Conciliabulum | 2| 409 MarelloI
+        <lb/>| 851 0308 | Alexandrinum | 2| 407 MarelloI
+        <lb/>| 543 | 0308 | Carthaginense II | 2| 409 Marcello I
+        <lb/>| 1842 | 0313 | Romanum seu Lateranense | 2 | 433 | Melchiade
+        <lb/>| 89 | 0314 | Ancyranum | 2| 513 |SylvestroI
+        <lb/>| 222 | 0314 | Arelatense I | 2 | 463 | Sylvestro I
+        <lb/>| 481 | 0314 | Caesariense in Ponto | 2 | 539 | Sylvestro I
+        <lb/>| 1501 | 0314 | Neocaesariense | 2 | 539 | Sylvestro I
+        <lb/>| 2| 0314 | Seleuciense | 2| A441 |SylvestroI
+        <lb/>| 8| 0315 | Alexandrinum I | 2| 563 |SilvestroI
+        <lb/>| 1843 | 0315 | Romanum I seu Lateranense | 2 | 551 | Silvestro I
+        <lb/>| 83| 0319 | Alexandrinum II | 2| 5857 |SilvestroI
+        <lb/>| 850 0321 | Alexandrinum Duo | 2| 559 |SilvestroI
+        <lb/>| 1844 | 0324 | Romanum II seu Lateranense | 2 | 615 | Silvestro I
+        <lb/>| 959 | 0324 | Gangrense | 11 | 1095 |SilvestroI
+        <lb/>| 1845 | 0325 | Romanum III seu Lateranense | 2| 1081 |SilvestroI
+        <lb/>| 1504 | 0325 | Nicaenum Bityniae I Oecumenicum I | 2 | 635 | Sylvestro I
+        <lb/>| 483 | 0326 | Caesariense in Palaestina | 1 | 709 | Sylvestro I 2/64
+      </ab>
+      <pb n="4" facs="conspectus_ratione_tempore_p0004.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>Cooperatorum Veritatis Societas
+        <lb/>3/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus |Col EEG
+        <lb/>| 1509 | 0328 | Nicomediense | 2| 1085 |SylvestroI
+        <lb/>| 146 | 0329 | Antiochenum seu Nicomediense | 2 | 1085 | Sylvestro I
+        <lb/>| 55 | 0330 | Alexandrinum | 2| 1085 |Silvestro I
+        <lb/>| 1040 | 0335 | Hierosolymitanum Conciliabulum | 2| 1155 |SilvestroI
+        <lb/>|. 2445 | 0335 | Tyrium | 2| 113 |SilvestroI
+        <lb/>| 1317 | 0335 | Mareoticum Conciliabulum | 2| 1161 |SylvestroI
+        <lb/>| 673 | 0336 | Constantinopolitanum Conciliabulum | 2 | 1167 | Marco
+        <lb/>| 84| 0337 | Constantinopolitanum Conciliabulum | 2| 1275 |lulioI
+        <lb/>| 1846 | 0337 | Romanum I seu Lateranense | 2 | 1269 | Iulio I
+        <lb/>| 56| 0339 | Alexandrinum | 2| 1277 lulioI
+        <lb/>| 54| 0339 | Carthaginense | 2| 1121 |SylvestroI
+        <lb/>| 1847 | 0341 | Romanum II seu Lateranense | 2 | 1351 | Iulio I
+        <lb/>[o 0aA4 | 0341 | Antiochenum I | 2| 1305 Iuliol
+        <lb/>|. 8| 0341 | Antiochenum II | 2| 1361 Iuliol
+        <lb/>| 1848 | 0342 | Romanum III seu Lateranense | 2 | 1359 | IulioI
+        <lb/>|. 1335 | 0344 | Mediolanense I | 2| 1369 |IulioI
+        <lb/>BEEN 0344 | Antiochenum III Conciliabulum | 3| 163 |Iuliol
+        <lb/>| 43 | 0346 | Agrippinense seu Coloniensis | 2 | 1371 | Iulio I
+        <lb/>| 1009 | 0347 Carthoginemse a M gus mentio iniicitur in exordio concilii | 3 | 145 | Iulio
+        <lb/>| 164| 0347 | Latopolitana Synodus | 3| 141 |ulio
+        <lb/>|. 1336 | 0347 | Mediolanense | 3| 159 |ulioI
+        <lb/>|. 1671 | 0347 | Philippopolitanum Conciliabulum | 3, 123 IulioI
+        <lb/>| 2121 | 0347 | Sardicense | 3| 1 |IulioI
+        <lb/>| 2122 | 0347 | Sardicense seu Philippolitanum Orientalium Conciliabulum | 3| 123 IulioI
+        <lb/>|. 1041 | 0348 | Hierosolymitanum | 3| 171 Iulio
+        <lb/>| 1543 | 0348 | Numidicum Donatistarum | 3| 143 Iulio
+        <lb/>| 545 | 0348 | Carthaginense I (dictum) | 3| 143 |ulioI
+        <lb/>| 7| 0348 | Cordubense | 3| 177 IulioI
+        <lb/>| 1849 | 0349 | Romanum seu Lateranense | 3 | 163 | Iulio I
+        <lb/>| 2200 | 0349 | Sirmiense I | 3| 179 ulioI
+        <lb/>| 1022 | 0350 | Hierosolymitanum Conciliabulum | 3| 179 Iulio
+        <lb/>| 1337 | 0350 | Mediolanense II | 3| 183 ulioI
+        <lb/>| 832 | 0350 | Donatistarum Conciliabola incerti loci | 3 | 175 |
+        <lb/>| 2462 | 0350 | Vasense ( fictitium) | 3| 175|
+        <lb/>| 2201 | 0351 | Sirmiense II (rectius AD 0357) | 3| 253 |IulioI vel Liberio
+        <lb/>| 1850 | 0352 | Romanum seu Lateranense | 3 | 229 | Liberio
+        <lb/>| 223 | 0353 | Arelatense Arianorum seu Arianorum | 3 | 231 | Liberio
+        <lb/>| 150 | 0355 | Antiochena Duo (AD 0355-0357) | 3| 2931 |Liberio
+        <lb/>| 9m | 0355 |Gallicanum incerti loci | 3| 251 |Liberio
+        <lb/>| 1338 | 0355 | Mediolanense Arianorum | 3| 233 |Liberio
+        <lb/>| 90 | 0358 | Ancyranum Conciliabulum seu Semi-Arianorum | 3 | 265 | Liberio
+      </ab>
+      <ab type="block" rend="full-width">
+        <lb/>Excerpta ex «Documenta Catholica Omnia»
+      </ab>
+      <pb n="5" facs="conspectus_ratione_tempore_p0005.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>4/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+        <lb/>| | A.D. Concilium seu Synodum Tomus Col EEG
+        <lb/>| 482 | 0358 | Caesariense in Ponto | 3 | 291 | Liberio
+        <lb/>|. 1370 | 0358 | Melitinense | 3| 291 |Liberio
+        <lb/>| 1851 | 0358 | Romanum seu Lateranense | 3 | 289 | Liberio
+        <lb/>| 2| 0359 | Achaicum | 3| 335 |Liberio
+        <lb/>|. 242| 0359 | Ariminense Conciliabulum | 3| 313 |Liberio
+        <lb/>| 241 | 0359 | Ariminense Oecumenicum | 3 | 293 | Liberio
+        <lb/>| 675 | 0359 | Constantinopolitanum Acacianorum Conciliabulum | 3 | 325 | Liberio
+        <lb/>| 93 | 0359 |Gallicanum | 3| 291 |Liberio
+        <lb/>| 1505 | 0359 | Nicaenum Bityniae | 3| 309 |Liberio
+        <lb/>| 1508 | 0359 | Nicaenum Thraciae Conciliabulum | 3| 309 |Liberio
+        <lb/>| 2142 | 0359 | Seleuciense Semi-Arianorum | 3| 8315 |Liberio
+        <lb/>| 2202 | 0359 | Sirmiensis Conventus | 3| 293 |Liberio
+        <lb/>|. 151 | 0360 | Antiochenum Conciliabulum | 3| 337 |Liberio
+        <lb/>| 152 | 0361 | Antiochenum seu Anomoeorum | 3 | 337 | Liberio
+        <lb/>| 57 | 0362 | Alexandrinum I | 3| 343 Liberio
+        <lb/>| 1587 | 0362 | Parisiense I | 3| 357 |Liberio
+        <lb/>| 59 | 0363 | Alexandrinum Conciliabulum | 3| 369 |Liberio
+        <lb/>| —88| 0363 | Alexandrinum II | 3| 365 |Liberio
+        <lb/>| 153 | 0363 | Antiochenum | 3| 369 |Liberio
+        <lb/>| 2287 | 0363 | Teuestinum Donatistarum | 3| 373 |Liberio
+        <lb/>| 1125 | 0364 | Lampsacenum Semi-Arianorum Conciliabulum | 3 | 373 | Liberio
+        <lb/>| 1082 | 0365 | Illyricum | 3 383 |Liberio
+        <lb/>| 2183 | 0365 | Siculum | 3 381 |Liberio
+        <lb/>| 2444 | 0365 | Tyanense | 3| 393 |Liberio
+        <lb/>| 96| 0366 | Caricum Conciliabulum | 3| 379 |Liberio
+        <lb/>| 1852 | 0366 | Romanum seu Lateranense | 3 | 377 | Liberio
+        <lb/>| 2196 | 0366 | Singedunense onciliabulum Arianorum | 3 | 399 | Liberio
+        <lb/>| 172 | 0367 | Antiochenum in Caria seu Arianorum | 3 | 397 | Liberio
+        <lb/>|. 1126 | 0368 | Lampsacenum | 3| 449 |DamasoI
+        <lb/>| 1853 | 0368 | Romanum I seu Lateranense | 3 | 447 | Damaso I
+        <lb/>| 1854 | 0368 | Romanum II seu Lateranense | 3 | 449 | Damaso I
+        <lb/>| 1721 | 0368 | Puzense | | | Damaso I
+        <lb/>| 484 | 0370 | Caesariense Cappadociae | 3 | 453 | Damaso I
+        <lb/>| 8H | 0370 | Cyzicenum | 3| 467 Damasol
+        <lb/>| 1855 | 0370 | Romanum seu Lateranense | 3 | 455 | Damaso I
+        <lb/>| 485 | 0371 | Caesariense Cappadociae | 3 | 453 | Damaso I
+        <lb/>| 13 | 0371 | Aegyptiacum | 3| 451 | Damaso ll
+        <lb/>| 60 | 0372 | Alexandrinum Conventus*C187 | 3| 469 |DamasoI
+        <lb/>| 1510 | 0372 | Nicopolitanum | 3| 475 |DamasoI
+        <lb/>| 144 | 0372 | Laodicenum | 2| 563 |SilvestoI
+        <lb/>| 1856 | 0373 | Romanum III seu Lateranense | 3 | 477 | Damaso I
+      </ab>
+      <pb n="6" facs="conspectus_ratione_tempore_p0006.png"/>
+      <ab type="column" n="1">
+        <lb/>| A.D Concilium seu Synodum Tomus Col EEG
+        <lb/>1083 | 0374 | Illyricanum | 3| 51 |DamasoI
+        <lb/>2449 | 0374 | Valentinum I in Gallia | 3| 491 DamasoI
+        <lb/>1339 | 0375 | Mediolanense | 3| 475 | Damaso
+        <lb/>1649 | 0375 | Paxensis Synodus Nouatianorum | 3 | 457 | Damaso I
+        <lb/>376 | 0376 | Biterrense | 3| 251 |Liberio
+        <lb/>154 | 0377 | Antiochenum | 3| 486 |Damasol
+        <lb/>173 | 0378 | Antiochenum in Caria seu Macedonianorum | 3 | 503 | Damaso I
+        <lb/>1857 | 0378 | Romanum IV seu Lateranense | 3 | 485 | Damaso I
+        <lb/>1076 | 0379 | Iconiense | 3| 503 |Damasol
+        <lb/>1858 | 0379 | Romanum seu Lateranense | 3 | 503 | Damaso
+        <lb/>1340 | 0380 | Mediolanense | 3| 517 |Damaso
+        <lb/>1859 | 0380 | Romanum seu Lateranense | 3 | 633 | Damaso I
+        <lb/>180 | 0381 | Aquileiense | 3| 599 |DamasoI
+        <lb/>477 | 0381 | Caefaraugustanum I | 3| 633 | Damaso!
+        <lb/>676 | 0381 | Constantinopolitanum Generale II | 3 | 521 | Damaso I
+        <lb/>677 | 0382 | Constantinopolitanum | 3 | 643 | Damaso I
+        <lb/>678 | 0382 | Constantinopolitanum aliud | 3 | 649 | Damaso I
+        <lb/>1860 | 0382 | Romanum seu Lateranense | 3 | 640 | Damaso I
+        <lb/>2185 | 0383 | Sidense | 3| 657 Damasol
+        <lb/>155 | 0383 | Antiochenum | 3| 651 |FeliceI
+        <lb/>1495 | 0383 | Nemausense |. Suppl | | Gregorio XIII
+        <lb/>433 | 0385 | Burdegalense | 3| 977 |Siricio
+        <lb/>1861 | 0386 | Romanum seu Lateranense | 3 | 677 | Siricio
+        <lb/>2379 | 0386 | Treuirense | 3| 679 |Siricio
+        <lb/>522 | 0389 | Capuanum | 3| 684 |Siricio
+        <lb/>546 | 0389 | Carthaginense | 3| 685 |Siricio
+        <lb/>547 | 0390 | Carthaginense II (dictum) | 3| 691 |Siricio
+        <lb/>1341 | 0390 | Mediolanense | 3| 689 |Siricio
+        <lb/>1862 | 0390 | Romanum seu Lateranense | 3 | 687 | Siricio
+        <lb/>2294 | 0390 | Thessalonicense | 3| 689 |Siricio
+        <lb/>91 | 0391 | Ancyranum Conciliabulum | 3| 699 |Siricio
+        <lb/>100 | 0391 | Angaritanum seu Novatianorum | 3| 699 |Siricio
+        <lb/>454 | 0393 | Cabarsussitanum | 3 | 845 |Siricio
+        <lb/>548 | 0393 | Carthaginense Conciliabulum | 3| 84 |Siricio
+        <lb/>1062 | 0393 | Hipponense | 3| 849 |Siricio
+        <lb/>7 | 0394 | Adrumetinum | 3| 855 |Siricio
+        <lb/>322 | 0394 | Bagaiense Donatistarum Concliabulum | 3 | 857 | Siricio
+        <lb/>549 | 0394 | Carthaginense | 3 | 853 |Siricio
+        <lb/>577 | 0394 | Cauernense Conciliabulum | 3 | 855 |Siricio
+        <lb/>679 | 0394 | Constantinopolitanum | 3| 851 |Siricio
+        <lb/>1063 | 0395 | Hipponense | 3 | 859 |Siricio 5/64
+      </ab>
+      <pb n="7" facs="conspectus_ratione_tempore_p0007.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+        <lb/>6/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Col EE
+        <lb/>| 550 | 0397 | Carthaginense III (dictum) | | 867 |Siricio
+        <lb/>| 2282 | 0397 | Taurinense | | 859 | Siricio
+        <lb/>|. 551 | 0398 | Carthaginense IV (dictum) | | 875 | Anastasio I
+        <lb/>|| 552 | 0398 | Carthaginense V (dictum) | | — 945 | Anastasio I
+        <lb/>| 680 | 0398 | Constantinopolitanum | | 991 | Siricio
+        <lb/>| 19 | 0399 | Africanum I | | | 979 | Anastasio I
+        <lb/>| 60| 0399 | Alexandrinum | | | 973 | Anastasio I
+        <lb/>| 808 | 0399 | Cyprium adversus Origenem | | 1019 | Anastasio I
+        <lb/>| 83| 0400 | Ephesinum | | 991 | Anastasio I
+        <lb/>| 1864 | 0400 | Romanum seu Lateranense | | 1019 | Anastasio I
+        <lb/>| 2314 | 0400 | Toletanum | | 997 | Anastasio I
+        <lb/>| 681 | 0400 | Constantinopolitanum | | | Anastasio I
+        <lb/>| 20 | 0401 | Africanum II | | 1022 | Anastasio I
+        <lb/>| 21 | 0401 | Africanum III | | 1022 | Anastasio I
+        <lb/>| 62 | 0401 | Alexandrinum | | | 979 | Anastasio I
+        <lb/>| 1043 | 0401 | Hierosolymitanum | | 989 | Anastasio I
+        <lb/>| 2143 | 0401 | Seleuciense in Perside | |. 977 | Anastasio I
+        <lb/>| 1398 | 0402 | Mileuitanum I | |. 1139 | Innocentio I
+        <lb/>| 1722 | 0403 | ad Quercum | | 1141 | Innocentio I
+        <lb/>| 22 | 0403 | Africanum I | |. 1155 | Innocentio I
+        <lb/>| 682 | 0403 | Constantinopolitanum | | | Innocentio I
+        <lb/>| 23 | 0404 | Africanum II | 3 | 1159 | Innocentio I
+        <lb/>| 683 | 0404 | Constantinopolitanum | | | Innocentio I
+        <lb/>| 1008 | 0405 | Italicum | 3 | 1161 |Innocentio
+        <lb/>| 24 | 0405 | Africanum III | 3 | 1159 | Innocentio I
+        <lb/>| 25 | 0407 | Africanum IV | 3| 1163 |Innocentio I
+        <lb/>| 2315 | 0407 | Toletanum | 3| 1161 |Innocentio I
+        <lb/>| 26 | 0408 | Africanum V | 3| 1163 |Innocentio I
+        <lb/>| 27 | 0408 | Africanum VI | 3| 1163 |Innocentio I
+        <lb/>| 28 | 0409 | Africanum VII | 3| 1163 Innocentio
+        <lb/>| 214 | 0409 | Seleuciense in Perside | 3 | 1065 | Innocentio I
+        <lb/>| 553 | 0411 | Carthaginense collatio | 4 | 7 | Innocentio I
+        <lb/>| 1720 | 0411 | Ptolemaidense | | | Innocentio I
+        <lb/>| 413 | 0412 | Bracarense I | 4 | 287 | Innocentio I
+        <lb/>| 554 | 0412 | Carthaginense contra Pelagianos I | 4 | 289 | Innocentio I
+        <lb/>| 8| 0412 | Cirtense Conciliabulum | 4| 299 |InnocentioI
+        <lb/>| 29 | 0414 | Africanum seu Donatistarum Conciliabulum | 4 | 305 | Innocentio I
+        <lb/>| 1293 | 0414 | Macedonicum | 4| 305 |InnocentioI
+        <lb/>| 825 | 0415 | Diospolitanum | 4| 811 |InnocentioI
+        <lb/>| 1044 | 0415 | Hierosolymitanus Conventus | 4 | 307 | Innocentio I
+        <lb/>| 555 | 0416 | Carthaginense contra Pelagianos II | 4 | 321 | Innocentio I
+      </ab>
+      <pb n="8" facs="conspectus_ratione_tempore_p0008.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>SS Papa
+        <lb/>Concilium seu Synodum Col
+        <lb/>Imperante
+        <lb/>| 325 | Innocentio I
+        <lb/>160 | 0440 | Antiochenum
+        <lb/>7/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>1399 | 0416 | Mileuitanum II | 373 | Zosimo
+        <lb/>556 | 0417 | Carthaginense contra Pelagianos | 372 | Zosimo
+        <lb/>1865 | 0417 | Romanum seu Lateranense | 372 [ Zosimo
+        <lb/>2442 | 0417 | Tusdritanum | 399 | Bonifacio
+        <lb/>1741 | 0418 | Rauennatense | 377 | Zosimo
+        <lb/>30 | 0418 | Africanum | 375 | Zosimo
+        <lb/>1866 | 0418 | Romanum seu Lateranense | 379 | Zosimo
+        <lb/>2286 | 0418 | Teleptense - | 439 | Bonifacio I
+        <lb/>31 | 0419 | Africanum seu Carthaginense | 401 [ Bonifacio 1
+        <lb/>557 | 0419 | Carthaginense VI (dictum) — | 435 | Bonifacio
+        <lb/>558 | 0419 | Carthaginense VII (dictum) seu Sessio secunda | au | Bonifacio 1
+        <lb/>559 | 0420 | Carthaginense XIX (sic) | 441 | Bonifacio I
+        <lb/>806 | 0420 | Ctesiphontis in Perside | 448 | Bonifacio 1
+        <lb/>560 | 0421 | Carthaginense | 474 | Coelestino 1
+        <lb/>1544 | 0423 | Numidicum | 474 | Coelestino III
+        <lb/>591 | 0423 | Cilicium | 477 | Coelestino I
+        <lb/>32| 0424 | Africanum | 475 | Coclestino 1
+        <lb/>156 | 0424 | Antiochenum | 517 | Coelestino I
+        <lb/>561 | 0426 | Carthaginense | 543 | Coelestino I
+        <lb/>684 | 0426 | Constantinopolitanum | 537 | Coelestino I
+        <lb/>1064 | 0426 | Hipponensis Conventus | 541 | Coelestino I
+        <lb/>1551 | 0427 | Orientale - | 543 | Coelestino I
+        <lb/>934 | 0429 | Gallicanum incerti loci | 551 | Coelestino I
+        <lb/>63 | 0430 | Alexandrinum | 55 | Coelestino I
+        <lb/>1867 | 0430 | Romanum seu Lateranense | 567 | Coelestino I
+        <lb/>874 | 0431 | Ephesinum Generale II | 1147 | Coelestino I
+        <lb/>87 | 0431 | Anazarbicum | 461 | Coelestino I
+        <lb/>157 | 0431 | Antiochenum | 1159 | Sixo IIl
+        <lb/>158 | 0432 | Antiochenum | 1046 [ Sixto Ill
+        <lb/>685 | 0432 | Constantinopolitanum | 1162 | Sixto Tl
+        <lb/>1868 | 043 | Romamum seu Lateranense | 1179 |Sisto III
+        <lb/>88 | 0435 | Anazarbicum | 1189 |Sixto II
+        <lb/>159 | 0435 | Antiochenum | 1179 | Sixto III
+        <lb/>243 | 0435 | Armenum | 1187 | Sixto III
+        <lb/>1084 | 0435 |Illyricanum | 117 | Sixto III
+        <lb/>2280 | 0435 | Tarsense | 1187 | Sixto III
+        <lb/>2295 | 0435 | Thessalonicense | 461 | CoelestinoI
+        <lb/>64 | 0439 | Alexandrinum | 1187 [Sixto Ill
+        <lb/>686 | 0439 | Constantinopolitanum | 1189 | Sixto II
+        <lb/>1771 | 0439 | Regense seu Resense | 1201 [ Leone 1
+      </ab>
+      <pb n="9" facs="conspectus_ratione_tempore_p0009.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>8/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus |Col EEG
+        <lb/>|. 2184 | 0440 | Siculum | 5| 1199 |LeoneI
+        <lb/>| 875| 0440 | Ephesinum | 5| 1199 |Sixto III
+        <lb/>| | 215 | 0441 | Arausicanum I | 5| 435 |LeoneIV
+        <lb/>|. 2463 | 0442 | VasenseI | 5| 451 |LeoneI
+        <lb/>| 1869 | 0444 | Romanum I seu Lateranense | 6 | 459 | Leone I
+        <lb/>|. 2493 | 0444 | Vesontionense | 6| 461 |Leonel
+        <lb/>| | 1034 | 0445 | Hierapolitanum | 5| 465 Leonel
+        <lb/>| 160| 0445 | Antiochenum | 6| 465 |Leonel
+        <lb/>| 1870 | 0445 | Romanum II seu Lateranense | 6 | 463 | LeoneI
+        <lb/>| 2484 | 0446 | Verolamiense | 5 | 489 | LeoneI
+        <lb/>| 985| 0446 | Gallicanum incerti loci | 6| 487 |LeoneI
+        <lb/>| 258 | 0447 | Asturicense | 5| 490 Leonel
+        <lb/>| 1069 | 0447 | Hispanicum | 5| 492 |LeoneI
+        <lb/>| 578 | 0447 | Celenese in Gallaecia | 6| 491 |LeoneI
+        <lb/>| | 876 | 0448 | Ephesinum | 5| 494 |LeoneI
+        <lb/>| 687 | 0448 | Constantinopolitanum I | 6| 495 |LeoneI
+        <lb/>|. 370 | 0449 | Berytense | G | 449 |LeoneI
+        <lb/>| 22 0449 | Britannicum | 6| 507 Leonel
+        <lb/>| 688 | 0449 | Constantinopolitanum II | 6| 503 |LeoneI
+        <lb/>| 877 | 0449 | Ephesinum conciliabulum | 6 | 503 | Leone I
+        <lb/>| 1871 | 0449 | Romanum III seu Lateranense | 6 | 509 | LeoneI
+        <lb/>| 2446 | 0449 | Tyrium | 6| 497 |LeoneI
+        <lb/>| 689 | 0450 | Constantinopolitanum III | 6| 511 |LeoneI
+        <lb/>| 1007 | 0450 | Hibernicum I | 6| 513 |LeoneI
+        <lb/>| 488 | 0451 | Calchedonense Generale IV | 6 | 529 | LeoneI
+        <lb/>| 585 | 0451 | Chalcedonense Generale IV | 6 | 529 | Leonel
+        <lb/>| 1342 | 0451 | Mediolanense | 6| 527 |LeoneI
+        <lb/>| 65 | 0451 | Alexandrinum | 7| 870 |LeoneI
+        <lb/>| 936 | 0451 | Gallicanum | 7| 873 |LeoneI
+        <lb/>|. 224 | 0452 | Arelatense II (dictum) | 7| 875 |Leonel
+        <lb/>| 1008 | 0452 | Hibernicum II | | | Leone
+        <lb/>| 9| 0453 | Andegauense | 7| 899 Leonel
+        <lb/>| 385| 0454 | Bituricense | 7| 905 |Leonel
+        <lb/>| 215 0455 | Arelatense III (dictum) | 7| 907 Leonel
+        <lb/>| 66| 0457 | Alexandrinum Conciliabulum | 7| 910 |LeoneI
+        <lb/>| 690 | 0457 | Constantinopolitanum IV | 7 | 870 | LeoneI
+        <lb/>| 1872 | 0457 | Romanum seu Lateranense | 7 | 871 | Leone I
+        <lb/>| 2296 | 0457 | Thessalonicense | 7| 910 |LeoneI
+        <lb/>| 691 | 0459 | Constantinopolitanum V | 7 | 911 | Leone I
+        <lb/>| 1Q27| 0460 | Lugdunense | 7| 921 |LeoneI
+        <lb/>| 2419 | 0461 | Turonense I | 7| 943 Hilario
+      </ab>
+      <pb n="10" facs="conspectus_ratione_tempore_p0010.png"/>
+      <ab type="column" n="1">
+        <lb/>| | A.D. Concilium seu Synodum Tomus Col EEG
+        <lb/>|. 226 | 0463 | Arelatense | 7| 951 Hilario
+        <lb/>| 1873 | 0465 | Romanum seu Lateranense | 7 | 959 | Hilario
+        <lb/>| 2253 | 0465 | Tarraconense | 7 | 957 | Hilario
+        <lb/>| 2469 | 0465 | Veneticum in Armenia | 7| 951 Hilario
+        <lb/>|. 494 | 0465 | Cambricum | 7| 957 Hilaro-Hillario
+        <lb/>| 455| 0470 | Cabilonense | 7| 978 |Simplicio
+        <lb/>| 386 | 0472 | Bituricense | 8| 999 |Simplicio
+        <lb/>| 182 | 0472 | Antiochenum | 7| 999 |Simplicio
+        <lb/>|. 2496 | 0474. | Viennense in Gallia | 7| 1005 |Simplicio
+        <lb/>| 2x| 0475 | Arelatense | 7| 1007 |Simplicio
+        <lb/>| 810 | 0475 | Cyrense | 7| 1018 |Simplicio
+        <lb/>| 1272| 0475 | Lugdunense | 7| 1012 |Simplicio
+        <lb/>| 67 | 0475 | Alexandrinum Conciliabulum | 7| 1018 |Simplicio
+        <lb/>|. 878 | 0477 | Ephesinum conciliabulum | 7| 1013 |Simplicio
+        <lb/>| 692 | 0478 | Constantinopolitanum | 7 | 1018 | Simplicio
+        <lb/>| 1145 | 0478 | Laodicenum | 7| 1022 |Simplicio
+        <lb/>|. 168 | 0478 | Antiochena Duo | 7| 1018 |Simplicio
+        <lb/>| 68 | 0482 | Alexandrinum Conciliabulum | 7 | 1023 | Simplicio
+        <lb/>| 164| 0482 | Antiochena Duo | 7| 1023 |Simplicio
+        <lb/>| 693 | 0483 | Constantinopolitanum I | 7| 1120 |Felice II-III
+        <lb/>| 1874 | 0483 | Romanum I seu Lateranense | 7 | 1106 | Felice III
+        <lb/>| 694 | 0484. | Constantinopolitanum II | | | Felice II-1II
+        <lb/>| 33| 0484 | Africanum Conventus | 7| 114 |Felice III
+        <lb/>| 6| 0484 | Alexandrinum Conciliabulum | 7| 1023 |Felice III
+        <lb/>| 1875 | 0484 | Romanum II seu Lateranense | 7 | 1137 | Felice IH
+        <lb/>|. 165 | 0485 | Antiochenum Conciliabulum | 7| 1165 |Felice II
+        <lb/>| 2145 | 0485 | Seleucienses Synodi Duae | 7| 1170 |Felice II-III
+        <lb/>| 70 | 0485 | Alexandrinum | 7| 1176 |Felice III
+        <lb/>| 1876 | 0485 | Romanum seu Lateranense | 7 | 1166 | Felice III
+        <lb/>|| 1877 | 0487 | Romanum III seu Lateranense | 7| 1166 |Felice III
+        <lb/>| 2146 | 0489 | Seleuciense Synodus Nestorianorum | 7 | 1173 | Felice II^ II
+        <lb/>| 695 | 0491 | Constantinopolitana Synodus (AD 0491-0492) | 7| 1175 |Gelasiol
+        <lb/>| 1878 | 0494 | Romanum I seu Lateranense | 7 | 146 | Gelasio I
+        <lb/>| 1879 | 0495 | Romanum II seu Lateranense | 8 | 175 | Gelasio I
+        <lb/>| 696 | 0496 | Constantinopolitanum | 8 | 186 | Anastasio II
+        <lb/>| 1776 | 0496 | Remensis Conventus | 8 | 197 | Anastasio II
+        <lb/>| 1880 | 0499 | Romanum I seu Lateranense | 8 | 230 | Symmacho
+        <lb/>| 1881 | 0500 | Romanum II seu Lateranense | 8 | 246 | Symmacho
+        <lb/>| 1655 | 0501 | Perfica Synodus Nestorianorum | 8 | 239 | Symmacho
+        <lb/>| 1882 | 0501 | Romana Synodus Palamria seu Lateranense | 8 | 247 | Symmacho
+        <lb/>| 1883 | 0502 | Romanum IV seu Lateranense | 8 | 262 | Symmacho 9/64
+      </ab>
+      <pb n="11" facs="conspectus_ratione_tempore_p0011.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>SS Papa
+        <lb/>Concilium seu Synodum
+        <lb/>Tomus Col |
+        <lb/>Imperante
+        <lb/>10/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| 1884 | 0503 | Romanum V seu Lateranense | 295 | Symmacho
+        <lb/>| 1885 | 0504 | Romanum VI seu Lateranense | 310 | Symmacho
+        <lb/>| 450 | 0504 | Byzacenum | 3 | Symmacho
+        <lb/>| 39 | 0506 | Agathense | 386 | Symmacho
+        <lb/>|. 2345 | 0507 | Tolosanum | 347 | Symmacho
+        <lb/>| 296 | 0511 | Aurelianense I | 347 | Symmaco IV
+        <lb/>| 166 | 0512 | Antiochenum Conciliabulum | 347 | Symmacho
+        <lb/>| 2186 | 0512 | Siodonium Conciliabulum | 371 | Symmacho
+        <lb/>| 4M| 0512 | Britannicum | | Symmacho
+        <lb/>| 40| 0515 | Agaunense | 531 | Hormisda
+        <lb/>| 697 | 0515 | Constantinopolitanum Conciliabulum | 198 | Hormisda
+        <lb/>| 937 | 0515 |Gallicanum incerti loci | 531 | Hormisda
+        <lb/>| 1273 | 0515 | Lugdunense | 538 | Hormisda
+        <lb/>| 580 | 0516 | Cenomanense | 546 | Hormisda
+        <lb/>| 879 | 0516 | Epiri Veteris | 538 | Hormisda
+        <lb/>| 1085 | 0516 | Illyricanum | 583 | Hormisda
+        <lb/>| 2254 | 0516 | Tarraconense seu Egarense | 539 | Hormisda
+        <lb/>| 870 | 0517 | Epaonense | 556 | Hormisda
+        <lb/>| 97| 0517 | Gerundense | 547 | Hormisda
+        <lb/>| 124| 0517 | Lugdunense | 567 | Hormisda
+        <lb/>| 698 | 0518 | Constantinopolitanum | 574 | Hormisda
+        <lb/>|| 1045 | 0518 | Hierosolymitanum | 578 | Hormisda
+        <lb/>| 1886 | 0518 | Romanum seu Lateranense | 579 | Hormisda
+        <lb/>| 2297 | 0518 | Thessalonicensis Synodus | 375 | Hormisda
+        <lb/>| 2447 | 0518 | Tyrium | 578 | Hormisda
+        <lb/>|| 425 | 0519 | Britannicum | 579 | Hormisda
+        <lb/>| 2123 | 0519 | Sardiniense | 591 | Hormisda
+        <lb/>| 2367 | 0519 | Tornacense | 587 | Hormisda
+        <lb/>|. 2495 | 0519 | Victoriae in Wallia seu seu Gallia | 581 | Hormisda
+        <lb/>| 699 | 0520 | Constantinopolitanum | 585 | Hormisda
+        <lb/>| 28| 0524. | Arelatense IV ( dictum) | 625 |loannel
+        <lb/>| 107 | 0524. | Ilerdense | 609 |Ioannel
+        <lb/>| 105| 0524 | luncense | 633 | IoanneI
+        <lb/>| 222| 0524 | Sufetanum | 634 | IoanneI
+        <lb/>| 2456 | 0524 | Valentinum in Hispania | 620 | IoanneI
+        <lb/>| 562| 0525 | Carthaginense | 635 |loanneI
+        <lb/>| 537 | 0527 | Carpentoratense | 708 | Felice IV
+        <lb/>| 216| 0529 | Arausicanum II | 712 | Felice IV
+        <lb/>|. 2464 | 0529 | Vasense II | 725 | Felice IV
+        <lb/>| 93 | 0530 | Andegauense Conventus | 729 | Bonifacio II
+        <lb/>|. 1146 | 0530 | Larissenum | 740 | Bonificaio II
+      </ab>
+      <pb n="12" facs="conspectus_ratione_tempore_p0012.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>Cooperatorum Veritatis Societas
+        <lb/>11/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus |Col EEG
+        <lb/>|. 2450 | 0530 | Valentinum in Gallia | 8| 723 |FeliceIV
+        <lb/>| 1887 | 0531 | Romanum I seu Lateranense | 8 | 737 | Bonifacio II
+        <lb/>| 1888 | 0531 | Romanum II seu Lateranense | 8 | 737 | Bonifacio II
+        <lb/>| 2316 | 0531 | Toletanum | 8| 784 |Bonifacio II
+        <lb/>| 1889 | 0532 | Romanum seu Lateranense | 8 | 816 | Ioanne I
+        <lb/>| 297 | 0533 | Aurelianense II | 8 | 836 loanne Il
+        <lb/>| 700 | 0533 | Constantinopolitana collatio | 8 | 740 | Ioanne IH
+        <lb/>| 563 | 0534 | Carthaginense | 8| 841 |Agapetol
+        <lb/>| 34 | 0534 | Africanum seu Carthaginense | 8 | 840 | loanne II
+        <lb/>| — 246 | 0535 | Aruernense | 8| 860 | Agapetol
+        <lb/>| 2247 | 0536 | Syriacum | 9| 23 |Agapeto
+        <lb/>| 701 | 0536 | Constantinopolitanum | 8 | 870 | Agapeto I
+        <lb/>| 1046 | 0536 | Hierosolymitanum | 8| 1164 | AgapetoI
+        <lb/>| 298 | 0538 | Aurelianense III | 10 | 10 | Sylverio
+        <lb/>|. 328 | 0540 | Barcinonense | 9| 109 Gregorio M.
+        <lb/>| 167 | 0540 | Antiochenum | 9 | 767 | Sylverio
+        <lb/>| 299| 0541 | Aurelianense IV | 9| 3 | Vigilio
+        <lb/>| 4510 | 0541 | Byzacenum | | | Vigilio
+        <lb/>| 70| 0543 | Constantinopolitanum (AD 0543-0541) | 9| 122 |Siluerio
+        <lb/>| 1656 | 0543 | Perfica Synodus | 9| 125 |Vigilio
+        <lb/>| 703 | 0547 | Constantinopolitanum | 9 | 125 | Vigilio
+        <lb/>|o IM7| 0549 | Aruernense | 9| 124 |Vigilio
+        <lb/>| 300| 0549 | Aurelianense V | 9| 127 |Vigilio
+        <lb/>| 835| 0550 | Africanum | 9| 149 |Vigilio
+        <lb/>| 1086 | 0550 |Illyricanum | 9| 14 |Vigilio
+        <lb/>|. 1387 | 0550 | Metense | 9| 151 |Vigilio
+        <lb/>|. 1452 | 0550 | Mopsuestenum | 9 | 150 |Vigilio
+        <lb/>| 2413 | 0550 | Tullense | 9 | 147 |Vigilio
+        <lb/>|| A81 | 0553 | Aquileiense | 9| 659 | Vigilio
+        <lb/>| 704 | 0553 | Constantinopolitanum II Generale V | 9 | 157 | Vigilio
+        <lb/>| 1047 | 0553 | Hierosolymitanum | 9| 659 |Vigilio
+        <lb/>| 2| 0554. | Arelatense V ( dictum) | 9| 702 |Vigilio
+        <lb/>| 245 | 0555 | Armoricum incerti loci | 9 | 741 | Pelagio I
+        <lb/>| 1588 | 0555 | Parisiense II | 9| 739 |PelagioI
+        <lb/>| 1589 | 0557 | Parisiense III | 9| 743 |PelagioI
+        <lb/>| 182 | 0558 | Aquileiense | 9| 752 |Pelagiol
+        <lb/>| 2243 | 0558 | Sufetulense | 9| 761 |Pelagio II
+        <lb/>| 705 | 0560 | Constantinopolitanum | 9 | 765 | Ioanne IH
+        <lb/>|. 1133 | 0560 | Landauense | 9 | 763 |loannellI
+        <lb/>| 2288 | 0560 | Theimense Armeniorum | 9 | 77 | Ioanne IH
+        <lb/>| 2420 | 0561 | Turonense II | 9 | 789 |IoannellI
+      </ab>
+      <ab type="block" rend="full-width">
+        <lb/>Excerpta ex «Documenta Catholica Omnia»
+      </ab>
+      <pb n="13" facs="conspectus_ratione_tempore_p0013.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+        <lb/>12/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Col EEG
+        <lb/>| 4M | 0563 | Bracarense II | 9| 773 |IoannellI
+        <lb/>| 2109 | 0563 | Santonense | 9 | 807 |IoannellI
+        <lb/>|. 1275 | 0567 | Lugdunense II | 9 | 786 |IoannellI
+        <lb/>|. 1267 | 0569 | Lucense | 9| 815 |IoannellI
+        <lb/>| 45 | 0572 | Bracarense III | 9 | 835 loanne lI
+        <lb/>| 1268 | 0572 | Lucense II | 9 | 846 |Ioanne III
+        <lb/>| 1590 | 0573 | Parisiense IV | 9 | 866 |BenedictoI
+        <lb/>| 1276 | 0575 | Lugdunense conventus | 9 | 873 | Benedicto I
+        <lb/>| 2147 | 0576 | Seleuciense Nestorianorum | 9 | 874 | Benedicto I
+        <lb/>| 1501 | 0577 | Parisiense V | 9| 875 |BenedictoI
+        <lb/>| 14 | 0578 | Aegyptiacum | 9| 919 |Pelagiol
+        <lb/>| 7| 0578 | Alexandrinum | 9| 918 |Pelagio II
+        <lb/>|. 318| 0578 | Autissiodorense | 9| 911 |Pelagio II
+        <lb/>| 456 | 0579 | Cabilonense | 9| 579 |Pelagio II
+        <lb/>| 994 | 0579 | Gradense | 9| 923 |Pelagio II
+        <lb/>| 2110 | 0579 | Santonense | 9| 921 |Pelagio II
+        <lb/>|. 420 | 0580 | Brennacense | 9 | 930 |Pelagio II
+        <lb/>| 135| 0581 | Matisconense I | 9| 931 |Pelagio II
+        <lb/>| 2317 | 0581 | Toletanum | 9| 941 |Pelagio II
+        <lb/>| 1277 | 0581 | Lugdunense | | | Pelagio II
+        <lb/>| 128| 0583 | Lugdunense III | 9| 947 |Pelagio II
+        <lb/>| 2034 | 0583 | Rotomagensis Conventus | 9 | 944 | Pelagio II
+        <lb/>| 2451 | 0584 | Valentinum II | 9| 946 |Pelagio II
+        <lb/>| 1007 | 0585 | Gabense Eutychianorum | 9 | 965 |Peagio II
+        <lb/>| 136| 0585 | Matisconense II | 9| 947 |Pelagio I
+        <lb/>| 99 | 0587 | Andelaense | 9 | 968 |Pelagio II
+        <lb/>| 706 | 0587 | Constantinopolitanum | 9 | 971 | Pelagio II
+        <lb/>| — 248 | 0588 | Aruernense | 9| 974 |Pelagio II
+        <lb/>| 938 | 0588 | Gallicanum incerti loci | 9| 975 |Pelagio II
+        <lb/>|. 1657 | 0588 | Perfica Synodus Nestorianorum | 9| 975 |Pelagio II
+        <lb/>| 1890 | 0589 | Romanum seu Lateranense | 9 | 1022 | Pelagio
+        <lb/>| 72 | 0589 | Alexandrinum | 9 | 1021 |Pelagio II
+        <lb/>| 1468 | 0589 | Narbonense | 9 | 1013 |Pelagio II
+        <lb/>| 1872| 0589 | Pictauensis Conventus | 9 | 1011 |Pelagio II
+        <lb/>| 2127 | 0589 | Sauriciacense | 9 | 1009 |Pelagio II
+        <lb/>| 2318 | 0589 | Toletanum | 9| 977 |Pelagio I
+        <lb/>| 457 | 0589 | Cabilonensis Conventus | | | Pelagio I
+        <lb/>| 1381 | 0590 | Menesbrensis Synodus | 9| 462 GregorioI
+        <lb/>|. 1673 | 0590 | Pictauense | 0| 455 |GregorioI
+        <lb/>| 1065 | 0590 | Hispalense I | 9| 449 Gregorio M.
+        <lb/>| 1096 | 0590 | Istriense | 9| 462 Gregorio M.
+      </ab>
+      <pb n="14" facs="conspectus_ratione_tempore_p0014.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>13/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>Id A.D. Concilium seu Synodum Tomus |Col Imper inte
+        <lb/>| 1388 | 0590 | Metense | 9| 459 Gregorio M.
+        <lb/>939 0590 qo Dicanum in confinio trium provinciarum Aruernae, Gabalitanae et 10 453 | Gregorio M.
+        <lb/>| 1891 | 0590 | Romanum I seu Lateranense | 10 | 453 | Gregorio M.
+        <lb/>| 2104 | 0591 | Salonitanum | 20 | 455 |GregorioI
+        <lb/>| 1500 | 0591 | Nemptodorensis conventus | 10 | 470 | Gregorio M.
+        <lb/>| 478 | 0592 | Caefaraugustanum I | 10 | 471 | Gregorio M.
+        <lb/>|| 1545 | 0593 | Numidicum Conciliabulum | 10 | 473 |GregorioI
+        <lb/>| —36| 0594 | Africanum | 10 | — 475 |GregorioI
+        <lb/>| 458 | 0594 | Cabilonense | 10 | 475 |Gregorio M.
+        <lb/>| 1892 | 0595 | Romanum II seu Lateranense | 10 | 475 | Gregorio M.
+        <lb/>| 1658 | 0597 | Perficae Synodi duae | 10 | 480 |GregorioI
+        <lb/>| 2319 | 0597 | Toletanum | 10 | 477 |Gregorio I
+        <lb/>| 1553 | 0598 | Oscense | 10 | 480 |Gregorio M.
+        <lb/>| 707 | 0599 | Constantinopolitanum | 10 | 482 |Gregorio M.
+        <lb/>| 329 | 0599 | Barcinonense | 10 | 482 | Vigilio
+        <lb/>| 2150 | 0601 | Senonense | 10 486 |GregorioI
+        <lb/>| 2546 | 0601 | Wigorniense | 10 2191 |GregorioI
+        <lb/>| 1893 | 0601 | Romanum III seu Lateranense | 10 | 486 | Gregorio M.
+        <lb/>| 1894 | 0601 | Romanum IV seu Lateranense | 10 | 490 | Gregorio M.
+        <lb/>|. 1546 | 0602 | Numidicum | 10 | 493 |GregorioI
+        <lb/>| 452 | 0602 | Byzacenum | 10 | 493 |Gregorio M.
+        <lb/>| 459 | 0603 | Cabilonense | 10 | 493 |Gregorio M.
+        <lb/>| 500 | 0605 | Cantuariense | 10 | 497 |Sabiniano
+        <lb/>| 1205 | 0605 | Londoniense seu Londinense | 10 | 495 | Sabiniano
+        <lb/>| 1659 | 0605 | Perfica Synodus | 10 | 499 |Sabiniano
+        <lb/>| 1895 | 0606 | Romanum seu Lateranense | 10 | 502 | Bonifacio IH
+        <lb/>| 1896 | 0610 | Romanum seu Lateranense | 10 | 503 | Bonifacio IV
+        <lb/>| 2320| 0610 | Toletanum | 10 | 507 |Bonifacio IV
+        <lb/>| 862 | 0614 | Egarense | 10 | 531 |Bonifacio IV
+        <lb/>| 940 | 0615 |Gallicanum incerti loci | 10 | 484 | Deusdedit
+        <lb/>| 1592 | 0615 | Parisiense | 10 | 539 |Deusdedit
+        <lb/>| 499 | 0617 | Cantianum | 10 | 555 |Bonifacio V
+        <lb/>| 533 | 0619 | Carnense Armenorum | 10 | 572 | Bonifacio V
+        <lb/>| 1066 | 0619 | Hispalense II | 10 | 556 | Bonifacio V
+        <lb/>| 586 | 0619 | Charnense | | | Bonifacio V
+        <lb/>|. 1327 | 0627 | Matisconense | 10 | 587 |HonorioI
+        <lb/>| 602 | 0628 | Clippiacense | 10 | 591 |HonorioI
+        <lb/>| 73 | 0630 | Alexandrinum Conciliabulum | 10 | 604 | Honorio I
+        <lb/>| 1048 | 0630 | Hierosolymitanum | 10 | 607 |HonorioI
+        <lb/>| 7| 0630 | Remense I | 10 | 592 |HonorioI
+        <lb/>| 74| 0633 | Alexandrinum | 10 | 606 |HonorioI
+      </ab>
+      <pb n="15" facs="conspectus_ratione_tempore_p0015.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>14/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus |Col EEG
+        <lb/>| 708 | 0633 | Constantinopolitana Duo | 10 | 606 |HonorioI
+        <lb/>| 709 | 0633 | Constantinopolitanum | 10 | 606 |HonorioI
+        <lb/>| 2321| 0633 | Toletanum | 10| 612 |HonorioI
+        <lb/>| 1049 | 0634 | Hierosolymitanum | 10 | 650 |HonorioI
+        <lb/>| 603| 0636 | Clippiacense | 10 | 658 |HonorioI
+        <lb/>| 2322| 0636 | Toletanum | 10 | 653 |HonorioI
+        <lb/>| 159 | 0638 | Parisiense | 10 | 659 |HonorioI
+        <lb/>| 2323| 0638 | Toletanum | 10 | 659 |HonorioI
+        <lb/>| 710 | 0639 | Constantinopolitanum | 10 | 673 | Honorio I
+        <lb/>| 711 | 0639 | Constantinopolitanum Conciliabulum | 10 | 673 | Seuerino
+        <lb/>| 712 | 0640 | Constantinopolitanum Conciliabulum | 10 | 678 | Vitaliano
+        <lb/>| 1897 | 0641 | Romanum seu Lateranense | 10 | 679 | loanne IV
+        <lb/>| 640 | 0644 | Compendientis Conventus | 11 | 72 | italiano
+        <lb/>| 30| 0645 | Aurelianense | 10 | 759 |Theodoro
+        <lb/>| 1502 | 0645 | Nesitenum | 10 | 762 |Theodoro
+        <lb/>| 37 | 0646 | Africanum | 10 | 762 | Theodoro
+        <lb/>| 453 | 0646 | Byzacenum | 10 | 763 | Theodoro
+        <lb/>| 564| 0646 | Carthaginense | 10 | 763 |Theodoro
+        <lb/>| 1330 | 0646 | Mauritaniense | 10 | 763 |Theodoro
+        <lb/>| 1547 | 0646 | Numidicum | 10 | 762 | Theodoro
+        <lb/>| 2324 | 0646 | Toletanum | 10 | 763 |Theodoro
+        <lb/>| 2325| 0646 | Toletanum aliud | 10 | 775 | Theodoro
+        <lb/>| 1898 | 0648 | Romanum seu Lateranense | 10 | 783 | Theodoro
+        <lb/>|o 147| 0649 | Lateranense | 10 | 863 |MartinoI
+        <lb/>| 1899 | 0649 | Romanum seu Lateranense | 10 | 863 | Martino I
+        <lb/>| 2035 | 0649 | Rotomagense | 10 1199 | Martino I
+        <lb/>| 460 | 0650 | Cabilonense I | 10 1189 | MartinoI
+        <lb/>| 2148 | 0653 | Seleuciense | 10 | 1243 | Martino I
+        <lb/>| 2326 | 0653 | Toletanum | 10 | 1206 | Martino I
+        <lb/>|| 2327 | 0655 | Toletanum | 1| 23 | Eugenio I
+        <lb/>| 2328| 0656 | Toletanum | 11| 32 |Vitaliano
+        <lb/>| 94 | 0657 | Gallicanum | 11| 59 |Vitaliano
+        <lb/>| 2151 | 0657 | Senonense | 11| — 118 |
+        <lb/>| 1M63| 0658 | Namnetense | 11| 59 |Vitaliano
+        <lb/>| 604 | 0659 | Clippiacensis Conventus | 11| 64 |Vitaliano
+        <lb/>| 29 | 0663 | Augustodunense (rectius AD 0670) | 11 | 126 | Adeodato
+        <lb/>| 1670 | 0664 | Pharense | 11| 67 |Vitaliano
+        <lb/>| 713 | 0665 | Constantinopolitana Duo Monotheletarum | 11 | 74 | Vitaliano
+        <lb/>| 805| 0666 | Cretense | 1| 99 | Vitaliano
+        <lb/>| 864 | 0666 | Emeritense | 1| 75 | Vitaliano
+        <lb/>| 1900 | 0667 | Romanum seu Lateranense | 11 | 102 | italiano
+      </ab>
+      <pb n="16" facs="conspectus_ratione_tempore_p0016.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>15/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus |Col EEG
+        <lb/>| 2380 | 0669 | Treuirense | 11 | 115 | Adeodato
+        <lb/>| 1026 | 0673 | Herudfortense seu Herufordiense | 11 | 27 | Adeodato
+        <lb/>|. 416 | 0675 | Bracarense IV | 9 | 184 | Adeodato
+        <lb/>| 2329 | 0675 | Toletanum | 11 | 130 | Adeodato
+        <lb/>|. 1319 | 0677 | Mariacense | 11 | 163 |Agathone
+        <lb/>| 101| 0677 | Anglicanum | 11| 163 |Dono
+        <lb/>| 826 | 0677 | Dirinense Nestorianorum | 11 | 163 | Dono
+        <lb/>| 130| 0678 | Mariacense | 11 | 171 |Agathone
+        <lb/>| 133 | 0679 | Mediolanense | 6| 174 | Agathone
+        <lb/>| 102 | 0679 | Anglicanum Generale seu Hedtfeldense | 11 | 175 | Agathone
+        <lb/>| 1881 | 0679 | Romano Britannicum (rectius AD 0686) | 11| 579 |
+        <lb/>| 7M | 0680 | Constantinopolitanum III Generale VI (AD 0680-0681) | 11 | 190 |Agathone
+        <lb/>| 1010 | 0680 | Haethfeldense seu Hedtfeldense | 11 | 175 | Agathone
+        <lb/>|. 1524 | 0680 | Northumbrense | 11 | 187 |Agathone
+        <lb/>| 1901 | 0680 | Romana Duo seu Lateranense | 11 | 186 | Agathone
+        <lb/>| 2330 | 0681 | Toletanum | 11 | 1023 | Agathone
+        <lb/>| 230| 0682 | Arelatense | 11 | 1046 | Agathone
+        <lb/>| 1029 | 0682 | Hibernicum | 11 | 1058 | Agathone
+        <lb/>| 2036 | 0682 | Rotomagense | 11 | 1043 | Agathone
+        <lb/>| 2331 | 0683 | Toletanum | 11 | 1059 |Leonell
+        <lb/>| 1902 | 0684 | Romanum seu Lateranense | 11 | 1094 | Benedicto II
+        <lb/>| 2332 | 0684 | Toletanum | 11 | 1086 |Benedicto II
+        <lb/>| 801| 0685 | Cantuariense | 11 | 1096 |loanne V
+        <lb/>| 942 | 0686 | Gallicanum in villa regia | 11 | 1096 | Ioanne V
+        <lb/>| 2513 | 0686 |In Villa regia in Gallia | 11 | 1096 |loanne V
+        <lb/>| 1308 | 0687 | Manalchiertense Conciliabulum in Armenia | 11 | 1099 |Conone
+        <lb/>| 2333 | 0688 | Toletanum | 12 | 7 |SergioI
+        <lb/>|| 479 | 0691 | Caefaraugustanum III | 12 | 42 |SergioI
+        <lb/>| 27 | 0692 | Anglosaxonicum | 12 | 55 |SergioI
+        <lb/>| D5 | 0692 | Constantinopolitanum Quinisextum Conciliabulum (dictum) | 12 | 47 |Sergiol
+        <lb/>| 2334 | 0693 | Toletanum | 12| 59 |Sergiol
+        <lb/>| 345 | 0694 | Becanceldense | 12 | 87 | Sergio I
+        <lb/>| 2335 | 0694 | Toletanum | 12| 93 |Sergiol
+        <lb/>| 319 | 0695 | Autissiodorense | 12 | 107 | Sergio I
+        <lb/>| 2369 | 0697 | Traiectense | 12 | 109 |Sergiol
+        <lb/>| 367 | 0697 | Berghamstedense | 20 | 111 | Sergio I
+        <lb/>| 2519 | 0697 | Vltrajectense (fictitium) | 12| 109 |
+        <lb/>|. 183 | 0698 | Aquileiense Conciliabulum | 12| 115 |SergioI
+        <lb/>| 103 | 0700 | Anglicanum incerti loci | 12 | 158 | Joanne VI
+        <lb/>| 2336 | 0701 | Toletanum | 12 | 163 |Ioanne VII
+        <lb/>| 1382 | 0705 | Mercianum | 12 | 168 |Ioanne VII
+      </ab>
+      <pb n="17" facs="conspectus_ratione_tempore_p0017.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>16/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus Col EEG
+        <lb/>| 1512 | 0705 | Niddiense | 12 | 168 |Ioanne VII
+        <lb/>| 1903 | 0705 | Romanum (AD 0705-0707) seu Lateranense | 12 | 166 |Ioanne VII
+        <lb/>| 6 | 0708 | Aderbournense | 12 | 175 | Constantino
+        <lb/>| 128 | 0708 | Anglosaxonica Duo | 12 | 176 |Sisinnio
+        <lb/>| 104 | 0708 | Anglicanum sub Ina Rege | 12 | 187 |
+        <lb/>| 75| 0709 | Alnense | 12 | 187 |Constantino
+        <lb/>| 716 | 0711 | Constantinopolitanum Conciliabulum | 12 | 187 | Constantino
+        <lb/>| 4Q6| 0712 | Britannicum | 12 | 210 |Constantino
+        <lb/>| 717 | 0712 | Constantinopolitanum Monotheletarum Conciliabulum | 12 | 190 | Constantino
+        <lb/>| 1206 | 0712 | Londoniense | 12| 210 |Constantino
+        <lb/>| 1742 | 0712 | Rauennatense | 12 | 226 | Constantino
+        <lb/>| 2494 | 0714 | Vicouallarensis Conventus in Hetruria | 12 | 251 | Gregorio II
+        <lb/>| 719 | 0715 | Constantinopolitana Duo | 12 | 256 | Gregorio II
+        <lb/>| 738 | 0715 | Constantinopolitanum | 12 | 255 |Gregorio II
+        <lb/>| 943 | 0716 | Gallicanum incerti loci | 13 | 991 |Gregorio II
+        <lb/>| 2370 | 0720 | Traiectense | 12| 260 |Gregorio II
+        <lb/>| 1904 | 0721 | Romanum I seu Lateranense | 12 | 261 | Gregorio II
+        <lb/>| 1905 | 0724 | Romanum II seu Lateranense | 12 | 267 | Gregorio II
+        <lb/>| 720| 0725 | Constantinopolitanum Conciliabulum | 12 | 270 |Stephano II
+        <lb/>| 1050 | 0726 | Hierosolymitanum | 12| 271 |Gregorio II
+        <lb/>| 1906 | 0726 | Romanum III seu Lateranense | 12 | 270 | Gregorio II
+        <lb/>| 1743 | 0731 | Rauennatense | 12 | 298 | Gregorio III
+        <lb/>| 1907 | 0731 | Romanum I seu Lateranense | 12 | 298 | Gregorio IH
+        <lb/>| 1908 | 0732 | Romanum II seu Lateranense | 12 | 299 | Gregorio IH
+        <lb/>|| 2547 | 0738 | Wigorniense | 12 | 307 |Gregorio III
+        <lb/>|| 373| 0739 | Concil. in Bethboten lIacobitarum | 13 | 857 |HadrianoI
+        <lb/>| 2252 | 0740 | Tarmanensis Synodus Iacobitarum | 12 | 302 | Gregorio Hi
+        <lb/>| 605 | 0742 | Cloueshouiense | 12 | 363 |Zacharia
+        <lb/>| 965 | 0742 | Germanicum I | 12 | 365 |Zacharia
+        <lb/>| 1203 | 0743 | Liptinense | 12 | 370 |Zacharia
+        <lb/>| 1909 | 0743 | Romanum I seu Lateranense | 12 | 382 | Zacharia
+        <lb/>| 2226 | 0744 | Suessionense | 12 | 388 |Zacharia
+        <lb/>| 966 | 0745 | Germanicum II | 12 | 389 |Zacharia
+        <lb/>| 1910 | 0745 | Romanum II seu Lateranense | 12 | 390 | Zacharia
+        <lb/>| 606 | 0747 | Cloueshouiense | 12 | 405 |Zacharia
+        <lb/>| 967 | 0747 | Germanicum III | 12 | 413 |Zacharia
+        <lb/>| 82| 0748 | Duriense | 12 | 413 |Zacharia
+        <lb/>|| 2477 | 0752 | Vermeriense | 12 | 566 |Stepahno II
+        <lb/>| 1389 | 0753 | Metense | 12 | 571 |Stephano II
+        <lb/>|. 1400 | 0753 | Moguntinum | 12 | 573 |Stephano II
+        <lb/>| 721 | 0754 | Constantinopolitanum Iconoclastarum Conciliabulum | 12 | 575 | Hadriano I
+      </ab>
+      <ab type="block" rend="full-width">
+        <lb/>Excerpta ex «Documenta Catholica Omnia»
+      </ab>
+      <pb n="18" facs="conspectus_ratione_tempore_p0018.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>17/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus ||Col EEG
+        <lb/>| 105 | 0755 | Anglicanum | 12 | 585 |Stephano II
+        <lb/>|. 2481 | 0755 | Vernense | 12 | 578 |Stephano II
+        <lb/>| 1292 | 0755 | Mabugense | 12 578 |Stephano III
+        <lb/>| 1204 | 0756 | Liptinense | 12 | 590 |Stephano II
+        <lb/>| 64 | 0757 | Compendiense | 12| 652 |PauloI
+        <lb/>| 1911 | 0757 | Romanum seu Lateranense | 12 | 656 | Paulo I
+        <lb/>| 622 | 0758 | Compendientis Conventus | 12| 656 |PauloI
+        <lb/>| 106| 0759 | Anglicanum Duo | 12| 659 |Paulol
+        <lb/>| 968 | 0759 | Germanicum Conciliabulum | 12 | 659 |PauloI
+        <lb/>| 2285 | 0759 | Telense | 12 | 659 |Paulol
+        <lb/>| 83| 0761 | Duriense | 12| 661 |PauloI
+        <lb/>| 1912 | 0761 | Romanum seu Lateranense | 12 | 660 | Paulo I
+        <lb/>| 2524 | 0761 | Voluicense | 12 | 661 |PauloI
+        <lb/>| 266 | 0762 | Attiniacensis Conventus | 12| 667 |PauloI
+        <lb/>| 254| 0763 | Aschaimense | 12 | 664 |PauloI
+        <lb/>| 1514 | 0763 | Niuernensis Conventus | 12| 674 |PauloI
+        <lb/>| 2565 | 0764 | Wormatiensis Conventus | 12 | 674 | Paulo I
+        <lb/>| 267 | 0765 | Attiniacensis Conventus | 12| 674 |PauloI
+        <lb/>| 2124 | 0765 | Sarugense Iacobitarum | 12 | 674 | Paulo I
+        <lb/>| 302 | 0766 | Aurelianensis Conventus | 12 | 676 | Paulo I
+        <lb/>| 387 | 0767 | Bituricense | 12| 678 |Paulol
+        <lb/>| 96 | 0767 |Gentiliacense | 12| 677 |PauloI
+        <lb/>| 1051 | 0767 | Hierosolymitanum | 12 | 680 |Paulol
+        <lb/>| 80| 0768 | apud S. Diosysium | 12 | 701 |Stephano III
+        <lb/>| 1735 | 0768 | Ratisponense | 12 | 699 |Stephano III
+        <lb/>| 1148 | 0769 | Lateranense | 12 | 713 | Stephano III
+        <lb/>| 1913 | 0769 | Romanum seu Lateranense | 12 | 701 | Stephano Il
+        <lb/>| 1914 | 0769 | Romanum aliud seu Lateranense | 12 | 703 | Stephano IH
+        <lb/>| 2566 | 0770 | Wormatiense | 12 | 724 |Stephano III
+        <lb/>| 812| 0771 | Dalmatiae | 12 | 724 |Stephano III
+        <lb/>| 2448 | 0771 | Valentinianense | 12 | 724 |Stephano III
+        <lb/>| 34| 0772 | Bauaricum seu Dingoluingense | 12 | 851 | HadrianoI
+        <lb/>| 819| 0772 | Dingoluingense | 12 | 851 | HadrianoI
+        <lb/>| 2567| 0772 | Wormatiense | 12 | 849 | HadrianoI
+        <lb/>| 960 | 0773 | Genauense | 12 | 857 HadrianoI
+        <lb/>| 149 | 0774. | Lateranensis Synodus | 12 | 883 | HadrianoI
+        <lb/>| 84| 0775 | Duriensis Conventus | 12 | 887 |Hadrianol
+        <lb/>| 2471 | 0775 | Venetum | 12 | 889 |HadrianoI
+        <lb/>| 2568 | 0776 | Wormatiense | 12 | 889 |HadrianoI
+        <lb/>| 1568 | 0777 | Paderbornense | 12 | 935 |HadrianoI
+        <lb/>| 845 | 0779 | Duriense | 12 | 893 |HadrianoI
+      </ab>
+      <pb n="19" facs="conspectus_ratione_tempore_p0019.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>18/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+        <lb/>| A.D. Concilium seu Synodum Tomus |Col EEG
+        <lb/>1201 | 0780 | Lippiense | 12| 897 |HadrianoI
+        <lb/>1915 | 0780 | Romanum seu Lateranense | 12 | 900 | Hadriano I
+        <lb/>168 | 0781 | Antiochenum | 12 900 |HadrianoI
+        <lb/>611 | 0782 | Coloniense | 12| 992 |HadrianoI
+        <lb/>1202 | 0782 | Lippiense | 12| 901 |HadrianoI
+        <lb/>1070 | 0783 | Hispanicum | 12 | 902 | Hadriano II
+        <lb/>722 | 0784 | Constantinopolitanum | | | Leone IH
+        <lb/>2569 | 0786 | Wormatiense | 12 | 937 |HadrianoI
+        <lb/>1569 | 0786 | Paderbornense | 26 | 221 | HadrianoI
+        <lb/>489 | 0787 | Calchutense | 12 | 937 |HadrianoI
+        <lb/>1506 | 0787 | Nicaenum Bityniae II Oecumenicum VII | 12 | 951 |Hadrianol
+        <lb/>2570 | 0787 | Wormatiense | 13 | 822 |HadrianoI
+        <lb/>4 | 0788 | Accleense seu Acclechense | 13 | 826 | Hadriano I
+        <lb/>891 | 0788 | Finchallense | 13 | 826 |HadrianoI
+        <lb/>1087 | 0788 | Ingilenheimense | 13 | 822 |HadrianoI
+        <lb/>1469 | 0788 | Narbonense | 13 | 822 |HadrianoI
+        <lb/>193 | 0789 | Aquisgranense Capitulare | 13 | 826 | HadrianoI
+        <lb/>2571 | 0790 | Wormatiense | 13 | 826 |HadrianoI
+        <lb/>906 | 0791 | Forojuliense | 13 | 830 |HadrianoI
+        <lb/>1736 | 0792 | Ratisponense | 13 | 855 |HadrianoI
+        <lb/>1916 | 0792 | Romanum seu Lateranense | 13 | 857 | Hadriano I
+        <lb/>2485 | 0793 | Verolamiense I | 13 | 861 |HadrianoI
+        <lb/>1071 | 0793 | Hispanica | 13 | 857 | Hadriano II
+        <lb/>907 | 0794 | Francofordense | 13 | 861 |HadrianoI
+        <lb/>2486 | 0794 | Verolamiense II | 13 | 863 |HadrianoI
+        <lb/>107 | 0797 | Anglicanum | 13 | 991 |LeonelIII
+        <lb/>194 | 0797 | Aquisgranensis Conventus | 13 | 991 | Leone IH
+        <lb/>346 | 0798 | Becanceldense | 13 | 1024 | Leone IH
+        <lb/>892 | 0798 | Finchallense | 13 | 1022 | Leone III
+        <lb/>195 | 0799 | Aquisgranense | 13 | 1033 | Leone III
+        <lb/>1917 | 0799 | Romanum seu Lateranense | 13 | 1030 | Leone II
+        <lb/>2529 | 0799 | Vrgelitanum (fictitium) | 13 | 1033 |Leone III
+        <lb/>1737 | 0799 | Ratisponense | 14 | 948 | Leone III
+        <lb/>607 | 0800 | Cloueshouiense | 13 | 1040 | Leone III
+        <lb/>944 | 0800 |Gallicanum incerti loci | 13 | 1098 |Leone III
+        <lb/>1401 | 0800 | Moguntinum | 13 | 993 |Leone III
+        <lb/>1775 | 0800 | Reispacentis Synodus | 13 | 1026 |Leone III
+        <lb/>1918 | 0800 | Romanum seu Lateranense | 13 | 1046 | Leone III
+        <lb/>2421 | 0800 | Turonense | 13 | 43 | Leone IH
+        <lb/>2572 | 0800 | Wormatiense | 13 | 1099 | Leone III
+        <lb/>79 | 0802 | Altinense | 13 | 1099 |Leone III
+      </ab>
+      <pb n="20" facs="conspectus_ratione_tempore_p0020.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>Cooperatorum Veritatis Societas
+        <lb/>19/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus |Col EEG
+        <lb/>| 196 | 0802 | Aquisgranense | 13 | 1102 | Leone III
+        <lb/>| 608 | 0803 | Cloueshouiense | 14 | 5 | Leone III
+        <lb/>|. 1738 | 0803 | Ratisponense | 14 | 5 | Leone III
+        <lb/>| 723 | 0806 | Constantinopolitanum | 14 | 13 | Leone Hi
+        <lb/>|. 2074 | 0807 | Salisburgense | 18 | 234 | Leone III
+        <lb/>| 197 | 0809 | Aquisgranense | 14 | 13 | Leone IH
+        <lb/>| 7| 0809 | Constantinopolitanum Conciliabulum | 14 | 15 | Leone III
+        <lb/>| 725 | 0809 | Constantinopolitanum Conciliabulum | 14 | 15 | Leone IH
+        <lb/>| 726 | 0810 | Constantinopolitana Synodus | 14 | 15 | Leone IH
+        <lb/>| 727 | 0811 | Constantinopolitanum Conciliabulum | | | Leone III
+        <lb/>| 178| 0813 | Remense II | 12 | 76 | Leone III
+        <lb/>|o 2301| 0813 | Arelatense VI ( dictum) | 14 | 55 |LeonellI
+        <lb/>|. 461 | 0813 | Cabilonense II | 14 | 91 | Leone III
+        <lb/>| 728 | 0813 | Constantinopolitanum | 14 | 113 | Leone IH
+        <lb/>|. 1402 | 0813 | Moguntinum | 14 | 63 | Leone III
+        <lb/>| 2037 | 0813 | Rotomagense | 14 | 107 |Leone III
+        <lb/>| 2422 | 0813 | Turonense III | 14 | 81 | Leone III
+        <lb/>| 729 | 0814 | Constantinopolitanum Conciliabulum | 14 | 134 | Leone IH
+        <lb/>| 730 | 0814 | Constantinopolitanum Conciliabulum | 14 | 139 | Leone III
+        <lb/>| 1279| 0814 | Lugdunense | 14 | 143 |Leone III
+        <lb/>| 152 | 0814 | Nouiomense | 14 | 141 | Leone III
+        <lb/>| 2284 | 0814 | Tegernseense | 14 | 10 | Leone III
+        <lb/>| 2381 | 0814 | Treuirense | 14 | — 143 | Leone III
+        <lb/>| 198 | 0816 | Aquisgranense I | 14 | — 117 |Stephano IV
+        <lb/>| 579 | 0816 | Celichytense | 14 | 355 |Stephano IV
+        <lb/>| 643 | 0816 | Compendiense | 14 | — 147 |Stephano IV
+        <lb/>| 1919 | 0816 | Romanum seu Lateranense | 14 | 147 | Stephano IV
+        <lb/>| 199 | 0817 | Aquisgranensis Conventus | 14 | 379 | Paschale I
+        <lb/>| 200 | 0818 | Aquisgranense | 14 | 385 |Paschalel
+        <lb/>| 2472 | 0818 | Venetum | 14 | 386 |PaschaleI
+        <lb/>| 108 | 0820 | Anglicanum | 14 | 387 |Paschalel
+        <lb/>| 850| 0820 | Cantuariense | 14 | 387 |Paschalel
+        <lb/>| 1660 | 0820 | Perfica Synodus | 14 | 387 |Paschalel
+        <lb/>| 2289 | 0821 | apud Theodonis villam | 14 | 389 |Paschalel
+        <lb/>| 731 | 0821 | Constantinopolitanum Conventus | 14 | 399 | Paschale I
+        <lb/>| 1530 | 0821 | Nouiomagensis Conventus | 14 | 387 |Paschalel
+        <lb/>| 1554 | 0821 | Oslaushlense | 14 | 393 |Paschalel
+        <lb/>| 268 | 0822 | Attiniacense | 14 | 403 |PaschaleI
+        <lb/>| 609 | 0822 | Cloueshouiense | 14 | 401 |PaschaleI
+        <lb/>| /— 644 | 0823 | Compendiense | 14 | 409 | Paschalel
+        <lb/>| 1150 | 0823 | Lateranense | 14 | 409 |PaschaleI
+      </ab>
+      <ab type="block" rend="full-width">
+        <lb/>Excerpta ex «Documenta Catholica Omnia»
+      </ab>
+      <pb n="21" facs="conspectus_ratione_tempore_p0021.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>Cooperatorum Veritatis Societas
+        <lb/>20/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus Col EEG
+        <lb/>| 610 | 0824 | Cloueshouiense | 14 | 489 | Eugenio II
+        <lb/>| 1594 | 0824 | Parisiensis Conventus | 14 | 417 | Eugenio II
+        <lb/>| 201 | 0825 | Aquisgranense | 14 | 491 | Eugenio II
+        <lb/>| 1088 | 0826 | Ingilenheimense | 14 | 493 | Eugenio II
+        <lb/>|. 1310 | 0826 | Mantuanum | 14 | 493 | Eugenio II
+        <lb/>| 1920 | 0826 | Romanum seu Lateranense | 14 | 493 | Eugenio II
+        <lb/>| 13H | 0828 | Mantuanum | 14 | 527 |Gregorio IV
+        <lb/>| 1408 | 0829 | Moguntinum | 14 | 529 |Eugenio II
+        <lb/>| 1595 | 0829 | Parisiense | 14 | 529 | Eugenio II
+        <lb/>| 1280 | 0829 | Lugdunense | 14 | 607 |Gregorio IV
+        <lb/>| 2346 | 0829 | Tolosanum | 14 | 529 |Gregorio IV
+        <lb/>| 2573| 0829 | Wormatiense | 14 | 626 |Gregorio IV
+        <lb/>| 732 | 0830 | Constantinopolitanum Conciliabulum | 14 | 625 | Gregorio IV
+        <lb/>|. 1196 | 0830 | Lingonense | 14 | 625 |Gregorio IV
+        <lb/>| 1531 | 0831 | Nouiomagensis Conventus | 14 | 629 |Gregorio IV
+        <lb/>| 1015 | 0832 | Hamburgense | 14 | 631 |Gregorio IV
+        <lb/>| 2574 | 0832 | Wormatiense | 14 | 639 |Gregorio IV
+        <lb/>| 81| 0832 | apud S. Diosysium | 14 | 633 |Gregorio IV
+        <lb/>| 645 | 0833 | Compendientis Conventus | 14 | 409 |Gregorio IV
+        <lb/>| 1207 | 0833 | Londoniense | 14 | 642 |Gregorio IV
+        <lb/>| 2575 | 0833 | Wormatiensis Conventus | | | Gregorio IV
+        <lb/>| 82| 0834. | apud S. Diosysium Conventus | 14 | 653 |Gregorio IV
+        <lb/>| 2290 | 0835 | apud Theodonis villam | 14 | 657 |Gregorio IV
+        <lb/>| 269 | 0835 | Attiniacensis Conventus | 14 | 655 |Gregorio IV
+        <lb/>| 1281 | 0835 | Lugdunense | 14 | 655 |Gregorio IV
+        <lb/>| 1390 | 0835 | Metense | 14 | 655 |Gregorio IV
+        <lb/>| 209| 0836 | Aquitanicus Conventus | 13 | 735 |Gregorio IV
+        <lb/>| 202| 0836 | Aquisgranense II | 14 | 671 |Gregorio IV
+        <lb/>| 2218 | 0836 | Stramiacense | 24 | 734 | Gregorio IV
+        <lb/>| 528 | 0837 | Carisiacensis Conventus | 14 | 738 |Gregorio IV
+        <lb/>| 20| 0838 | Aquisgranensis Conventus | 14 | 755 |Gregorio IV
+        <lb/>| aj 0838 | Kingstonioense | 14 | 754 |Gregorio IV
+        <lb/>| 272 | 0839 | Audomarense | 14 | 772 | Gregorio IV
+        <lb/>| 462 | 0839 | Cabilonensis Conventus | 14 | 767 | Gregorio IV
+        <lb/>| 581 | 0839 | Cenomanense | 14 | 767 | Gregorio IV
+        <lb/>| 945 | 0840 | Gallicana Synodus | 14 | 779 |Gregorio IV
+        <lb/>| 2283 | 0840 | Teatina Synodus | 14 | 779 |Gregorio IV
+        <lb/>|. 320| 0841 | Autissiodorensis Conventus | 14 | 786 |Gregorio IV
+        <lb/>| 204 | 0842 | Aquisgranense | 14 | 786 | Gregorio IV
+        <lb/>| 388 | 0842 | Bituricense | 14 | 789 |Gregorio IV
+        <lb/>| 733 | 0842 | Constantinopolitanum | 14 | 787 | Gregorio IV
+      </ab>
+      <ab type="block" rend="full-width">
+        <lb/>Excerpta ex «Documenta Catholica Omnia»
+      </ab>
+      <pb n="22" facs="conspectus_ratione_tempore_p0022.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>21/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus |Col EEG
+        <lb/>| 638 | 0843 | Coloniaae villae | 14 | 798 |Gregorio IV
+        <lb/>| 1172 | 0843 | Lauriacense in pago Aurelianensi | 14 | 798 | Gregorio IV
+        <lb/>| 2347 | 0843 | Tolosanum capitulare | 14 | 798 |Gregorio IV
+        <lb/>| 978 | 0843 | Germiniacense | 24 | 794 | Gregorio IV
+        <lb/>| 220| 0844 | apud Theodonis villam | 14 | 807 |Sergio II
+        <lb/>| 10 | 0844. | Iudiciense ad Theodonis villam | 14 | 807 |Sergio II
+        <lb/>| 2482 | 0844 | Vernense II | 14 | 810 |Sergio II
+        <lb/>| 348 | 0845 | Bellouacense | 14 | 810 | Sergio I
+        <lb/>| 1363 | 0845 | Meldense | 14 | 811 |Sergio I
+        <lb/>| 7M| 0846 | Constantinopolitanum | 14 | 850 |Sergio II
+        <lb/>| 2152 | 0846 | Senonense | 14 | 850 |Sergio II
+        <lb/>| 2470 | 0846 | Veneticum in Armenia Conciliabulum | 14 | 843 |Sergio II
+        <lb/>|. 1404 | 0847 | Moguntinum I | 14 | 899 |LeoneIV
+        <lb/>| 1597 | 0847 | Parisiense | 14 | 899 | Leone IV
+        <lb/>| 1596 | 0847 | Parisiense | 14 | 843 |Sergio II
+        <lb/>| 2211 | 0847 | Sparnacense | 14 | 850 | Sergio II
+        <lb/>| 179 | 0848 | Lemouicensis Conventus | 14 | 918 |LeoneIV
+        <lb/>| 1282 | 0848 | Lugdunense | 14 | 918 |LeoneIV
+        <lb/>| 1405 | 0848 | Moguntinum II | 14 | 914 |LeoneIV
+        <lb/>| 2065 | 0848 | Rotonense | 14 | 914 |LeoneIV
+        <lb/>| 899| 0849 | Carisiacense I | 14 | 919 |LeoneIV
+        <lb/>| 853 | 0849 | Carnotensis Conventus | 14 | 919 |LeoneIV
+        <lb/>| 1598 | 0849 | Parisiense | 14 | 923 |LeoneIV
+        <lb/>| 1921 | 0849 | Romanum seu Lateranense | 14 | 929 | Leone IV
+        <lb/>| 2423 | 0849 | Turonense IV seu Parisienses | 14 | 923 |LeoneIV
+        <lb/>| 365 | 0850 | Benningdonense | 14 | 963 |LeoneIV
+        <lb/>| 969 | 0850 | Germanicum | 14 | 942 |LeoneIV
+        <lb/>|. 1460 | 0850 | Murittanum | 14 | 943 |LeoneIV
+        <lb/>|. 1768 | 0850 | Redonense | 14| 942 |LeoneIV
+        <lb/>| 1774 | 0850 | Regiaticinense seu Ticinensi | 14 | 930 | Leone IV
+        <lb/>| 1922 | 0850 | Romanum seu Lateranense | 14 | 943 | Leone IV
+        <lb/>| 2153 | 0850 | Senonense | 14 | 967 |LeoneIV
+        <lb/>| 2301 | 0850 | Ticinense | 14 | 930 |LeoneIV
+        <lb/>| M4 0851 | Kingesburiense | 14 | 963 |LeoneIV
+        <lb/>| 2227 | 0851 | Suessionense | 14| 96 |LeoneIV
+        <lb/>| 796 | 0852 | Cordubense Conciliabulum | 14 | 970 |LeoneIV
+        <lb/>| 1406 | 0852 | Moguntinum III | 14 | 970 |LeoneIV
+        <lb/>| 2302 | 0852 | Ticinense Conventus | 14 | 972 |LeoneIV
+        <lb/>| 530 | 0853 | Carisiacense II | 14 | 995 |LeoneIV
+        <lb/>| 1923 | 0853 | Romanum seu Lateranense | 14 | 998 | Leone IV
+        <lb/>| 1924 | 0853 | Romanum aliud seu Lateranense | 14 | 1009 | Leone IV
+      </ab>
+      <pb n="23" facs="conspectus_ratione_tempore_p0023.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>22/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus |Col EEG
+        <lb/>| 2154 | 0853 | Senonensis Conventus | 14 | 975 |LeoneIV
+        <lb/>| 2228 | 0853 | Suessionense II | 14 | 978 |LeoneIV
+        <lb/>| 2303 | 0853 | Ticinense Conventus | 14 | 975 |LeoneIV
+        <lb/>|| 2478 | 0853 | Vermeriense II | 14 | 997 |LeoneIV
+        <lb/>|| .735| 0854 | Constantinopolitanum | 14 | 1030 |LeoneIV
+        <lb/>| 1925 | 0855 | Romanum seu Lateranense | 15 | 27 | Benedicto III
+        <lb/>| 2555| 0855 | Wintoniense | 15 | 122 |Benedicto III
+        <lb/>| 409| 0855 | Bonoilense | 15| 21 |LeoneIV
+        <lb/>| 2304 | 0855 | Ticinense | 15 | 15 | Leone IV
+        <lb/>|| 2452 | 0855 | Valentinum III | 15 | 1 |LeoneIV
+        <lb/>| 736 | 0856 | Constantinopolitanum | 15 | 124 | Benedicto IH
+        <lb/>| 1926 | 0856 | Romanum seu Lateranense | 15 | 124 | Benedicto III
+        <lb/>|. 1407 | 0857 | Moguntinum | 15 | 140 | Benedicto III
+        <lb/>| 2576 | 0857 | Wormatiense | | | Benedicto III
+        <lb/>| 531| 0857 | Carisiacense | 15 | 126 |Bnedicto III
+        <lb/>| 737 | 0858 | Constantinopolitanum I Conciliabulum | 15 | 518 |NicolaoI
+        <lb/>|. 1408 | 0858 | Moguntinum | 15 | 529 |NicolaoI
+        <lb/>| 2229| 0858 | Suessionense | 15 | 523 |NicolaoI
+        <lb/>| 2424 | 0858 | Turonense | 15 | 523 |NicolaoI
+        <lb/>| 197 | 0859 | Lingonense | 15 | 546 |NicoaloI
+        <lb/>| 2120| 0859 | ad Saponarias | 15 | 527 |NicolaoI
+        <lb/>| 738| 0859 | Constantinopolitanum | 15 | 520 |NicolaoI
+        <lb/>| 740 | 0859 | Constantinopolitanum Conciliabulum | 15 | 546 | Nicolao I
+        <lb/>| 739 | 0859 | Constantinopolitanum II Conciliabulum | 15 | 543 |NicolaoI
+        <lb/>| 1301 | 0859 | Metense | 15 | 525 |NicolaoI
+        <lb/>| 241 | 0859 | Tullense I apud Saponarias | 15 | 527 |NicolaoI
+        <lb/>| 2204 | 0859 | Sistericense | 25 | 542 | Nicolao I
+        <lb/>|. 2443 | 0860 | ad Tusiacum | 15 | 557 |NicolaoI
+        <lb/>| 205| 0860 | Aquisgranensia Duo | 15 | 547 |NicolaoI
+        <lb/>| 666 | 0860 | Confluentinum | 15 | 549 |NicolaoI
+        <lb/>| 946 | 0860 |Gallicanus Conventus | 15 | 590 |NicolaoI
+        <lb/>| 1345 | 0860 | Mediolanense | 15 | 590 |NicolaoI
+        <lb/>| 2415 | 0860 | Tullense II apud Tusiacum | 15 | 557 |NicolaoI
+        <lb/>| 74 | 0861 | Constantinopolitanum III Conciliabulum | 15 | 595 |NicolaoI
+        <lb/>| 1927 | 0861 | Romanum I seu Lateranense | 15 | 598 | Nicolao I
+        <lb/>| 2230 | 0861 | Suessionense | 15 | 605 |NicolaoI
+        <lb/>| 2069 | 0862 | ad Sablonarias Conventus | 15 | 630 |NicolaoI
+        <lb/>| 206 | 0862 | Aquisgranense III | 15| 612 |NicolaoI
+        <lb/>| | 1346 | 0862 | Mediolanense | 15 | 609 |NicolaoI
+        <lb/>| 1692 | 0862 | Pistente | 15 | 663 |NicolaoI
+        <lb/>| 1928 | 0862 | Romana Duo seu Lateranense | 15 | 609 | Nicolao I
+      </ab>
+      <pb n="24" facs="conspectus_ratione_tempore_p0024.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>23/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus Col EEG
+        <lb/>| 1929 | 0862 | Romanum II seu Lateranense | 15 | 611 | Nicolao I
+        <lb/>| 2155 | 0862 | Senonense | 15 | 607 |NicolaoI
+        <lb/>| 2231 | 0862 | Suessionensia Duo | 15 | 638 |NicolaoI
+        <lb/>| 798 | 0863 | in Conuicino villa | 15 | 643 |NicoaloI
+        <lb/>|| 2479 | 0863 | Vermeriense | 15| 670 |NicoaoI
+        <lb/>| 210| 0863 | Aquitanicum incerti loci | 15 | 667 |NicolaoI
+        <lb/>| 139 | 0863 | Metense | 15 | 647 |NicolaoI
+        <lb/>| 1930 | 0863 | Romanum III seu Lateranense | 15 | 649 |NicolaoI
+        <lb/>| 1931 | 0863 | Romanum IV seu Lateranense | 15 | 661 | Nicolao I
+        <lb/>| 1932 | 0863 | Romanum V seu Lateranense | 15 | 661 | Nicolao I
+        <lb/>| 2129 | 0863 | Scirachauanense | 15 | 639 |NicolaoI
+        <lb/>| 2187 | 0863 | Siluanectense | 15 | 643 |NicolaoI
+        <lb/>| 1693 | 0864 | Pistente II | 15| 678 |NicolaoI
+        <lb/>| 1933 | 0864 | Romanum VI seu Lateranense | 15 | 675 | Nicolao I
+        <lb/>| 270 | 0865 | Attiniacensis Conventus | 15 | 680 |NicolaoI
+        <lb/>|. 1934 | 0865 | Romanum VII seu Lateranense | 15 | 680 |NicolaoI
+        <lb/>| 2232 | 0866 | Suessionense III | 15 | 703 |NicolaoI
+        <lb/>| 2305 | 0866 | Ticinense | 15 | 759 |NicolaoI
+        <lb/>| 2400 | 0867 | Tricassinum I | 15 | 790 |NicoaloI
+        <lb/>|. 743 | 0867 | Constantinopolitanum | 15 | 806 |NicolaoI
+        <lb/>| 742 | 0867 | Constantinopolitanum Conciliabulum | 15 | 803 | Nicolao I
+        <lb/>| 5m | 0868 | Carisiacensis Conventus | 15 | 862 | Hadriano II
+        <lb/>|094 | 0868 |Gallicanum incerti loci | 15 | 887 | Hadriano II
+        <lb/>| 16 | 0868 | Laudunense | 15 | 888 | Hadriano II
+        <lb/>| 1604 | 0868 | Pistentis Conventus | 15 | 886 | Hadriano II
+        <lb/>| 1935 | 0868 | Romanum seu Lateranense | 15 | 861 | Hadriano II
+        <lb/>|| 2577 | 0868 | Wormatiense | | | Hadriano II
+        <lb/>| 520 | 0868 | Caphartutae Iacobitarum | 15 | 895 | loanne VIII
+        <lb/>| 744 | 0869 | Constantinopolitanum IV Generale VIII | 16 | | Hadriano I
+        <lb/>|. 1393 | 0869 | Metense | 16 | 556 |Hadriano II
+        <lb/>| 1695 | 0869 | Pistente | 16 | 560 | Hadriano II
+        <lb/>| 2480 | 0869 | Vermeriense | 16 | 551 |Hadriano II
+        <lb/>|OMM| 0870 | Attiniacense | 16 | 562 | Hadriano II
+        <lb/>| 612| 0870 | Coloniense | 16 | 563 | Hadriano II
+        <lb/>| 2497 | 0870 | Viennense | 16 | 562 | Hadriano II
+        <lb/>| 8486| 0871 | Duziacense I | 16 | 570 | Hadriano II
+        <lb/>| 646 | 0872 | Compendiense | 17 | 1 | loanne VIII
+        <lb/>| 1936 | 0872 | Romanum seu Lateranense | 17 | 264 | loanne VIII
+        <lb/>| 2348 | 0873 | Tolosanum | 17 | 565 nne uu sen
+        <lb/>| 463| 0873 | Cabilonense | 17| 274 |loanne VIII
+        <lb/>| 613| 0873 | Coloniense | 17 | 275 |loanne VIII
+      </ab>
+      <pb n="25" facs="conspectus_ratione_tempore_p0025.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>24/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus Col EEG
+        <lb/>| 908 | 0873 | Francofordensis Conventus | 17 | 265 | loanne VIII
+        <lb/>|. 2188 | 0873 |Siluanectense | 17 | 282 |loanne VIII
+        <lb/>| 1558 | 0873 | Ouetense | 18 | 219 |Ioanne VIII
+        <lb/>|. 847 | 0874 | Duziacense II | 17 | 282 |Ioanne VIII
+        <lb/>|. 1744 | 0874 | Rauennatense | 17 | 298 |Ioanne VIII
+        <lb/>| 179| 0874 | Remense | . 187 | 298 |loanne VIII
+        <lb/>| 464 | 0875 | Cabilonensis Conventus | 17 | 299 | loanne VIII
+        <lb/>| 1937 | 0875 | Romanum seu Lateranense | 17 | 303 | loanne VIII
+        <lb/>| 1707 | 0876 | Pontigonense | 17 | 306 |loanne VIII
+        <lb/>| 1938 | 0876 | Romanum seu Lateranense | 17 | 306 | loanne VIII
+        <lb/>| 2306 | 0876 | Ticinense | 17 | 306 |Ioanne VIII
+        <lb/>| 614| 0877 | Coloniense | 17 | 332 |loanne VIII
+        <lb/>| 647 | 0877 | Compendiense Duélex | 17 | 332 | loanne VIII
+        <lb/>| 1503 | 0877 | Neustriacum | 17 | 343 | Ioanne VIII
+        <lb/>|. 1745 | 0877 | Rauennatense | 17 | 336 | Ioanne VIII
+        <lb/>| 1939 | 0877 | Romanum I seu Lateranense | 17 | 336 | loanne VIII
+        <lb/>| 1940 | 0878 | Romanum seu Lateranense | 17 | 343 | loanne VIII
+        <lb/>| 2401 | 0878 | Tricassinum II seu Trecense | 17 | 345 |loanne VIII
+        <lb/>| 1582 | 0878 | Papiense | 27 | 358 |Ioanne VIII
+        <lb/>| 745 | 0879 | Constantinopolitanum Conciliabulum in templo S. Sophiae | 16 | 550 | loanne VIII
+        <lb/>| 746 | 0879 | Constantinopolitanum Photianorum Conciliabulum | 17 | 366 | loanne VIII
+        <lb/>| 1309 | 0879 | Mantalense | 17| 829 |loanne VIII
+        <lb/>| 1941 | 0879 | Romanum II seu Lateranense | 17 | 359 | loanne VIII
+        <lb/>| 192 | 0879 | Romanum III seu Lateranense | 17 | 363 |Ioanne VIII
+        <lb/>[1347 | 0880 | Mediolanense | 17 | 535 |Ioanne VIII
+        <lb/>|. 1780 | 0880 | Remense | | | Ioanne VIII
+        <lb/>|. 1294 | 0881 | apud S. Macram | 17 | 537 |loanne VIII
+        <lb/>| 1943 | 0881 | Romanum IV seu Lateranense | 17 | 535 | loanne VIII
+        <lb/>| 1944 | 0882 | Romanum seu Lateranense | 17 | 555 | Martino I
+        <lb/>|. 1746 | 0882 | Rauennatensis Conventus | 17 | 555 |Martino II
+        <lb/>| 1099 | 0885 | Italicum incerti loci | 18 | 1 | Hadriano III
+        <lb/>|. 1136 | 0885 | Landauenses Synodi VII | 18| — 38|
+        <lb/>| 1496 | 0886 | Nemausense in Portu villa | 3| 685 |Siricio
+        <lb/>| — 465 | 0886 | Cabilonense | 18 | 51 |Stephano V
+        <lb/>| 1100| 0886 | Italicum incerti loci | 18 | 43 |Stephano V
+        <lb/>| 1708 | 0886 | Portuense in dioecesi Nemausensi | 18 | 43 | Stephano V
+        <lb/>| 466 | 0887 | Cabilonense | 18 | 51 |Stephano V
+        <lb/>| — 615 | 0887 | Coloniense | 18 | 45 |Stephano V
+        <lb/>| 893 | 0887 | Firmanum | 18 | 553 |Stephano V
+        <lb/>| 2307 | 0888 | Ticinense | 18| 91 |Stephano IV
+        <lb/>| 41 | 0888 | Agaunensis Conventus | 18 | 60 | Stephano V
+      </ab>
+      <pb n="26" facs="conspectus_ratione_tempore_p0026.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>25/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus Col EEG
+        <lb/>| 1137 | 0888 | Landauensia Duo | 18| 57 |Stephano V
+        <lb/>|| 1394 | 0888 | Metense | 18| 77 |Stephano V
+        <lb/>|. 1409 | 0888 | Moguntinum | 18| 61 |Stephano V
+        <lb/>| 2425 | 0888 | Turonense | 18| 60 |Stephano V
+        <lb/>| 2461 | 0889 | Varennense placitum | 18 | 89 | Stephano V
+        <lb/>| 905 | 0890 | Foracheimensis Synodus | 18 | 97 | Stephano V
+        <lb/>| 2578 | 0890 | Wormatiense | | | Stephano V
+        <lb/>| 2453 | 0890 | Valentinum | 18| 95 |StephanoV
+        <lb/>| 909 | 0891 | Francofordense | 18 | 112 | Formoso
+        <lb/>| 1304 | 0891 | Magdunense | 18 | 119 |Formoso
+        <lb/>| 109 | 0892 | Anglicanum | 18 | 112 | Formoso
+        <lb/>| 2498 | 0892 | Viennense | 18 | 121 |Formoso
+        <lb/>| 572 | 0893 | Catalaunensis Synodus | 18 | 125 | Formoso
+        <lb/>|| 1781 | 0893 | Remense | 18 | 123 |Formoso
+        <lb/>| 1945 | 0893 | Romanum seu Lateranense | 18 | 125 | Formoso
+        <lb/>| | 467 | 0894 | Cabilonense | 18 | 127 |Formoso
+        <lb/>| 747 | 0894 | Constantinopolitana Synodus Duplex | 18 | 129 | Formoso
+        <lb/>| 2396 | 0895 | Triburiense | 18 | 129 |Formoso
+        <lb/>| 948 | 0896 | Gallicana Synodus | 18 | 178 |Stepano VI
+        <lb/>| 1946 | 0897 | Romanum Conciliabulum seu Lateranense | 18 | 179 | Stephano VI
+        <lb/>| 197 | 0898 | Nemausense in Portu villa | 18 | 43 |Stephano V
+        <lb/>| 1709 | 0898 | Portuense in dioecesi Nemausensi | 18 | 179 | Stephano VI
+        <lb/>| 2075| 0899 | Salisburgensis Synodus | 21| 749 |loanneIX
+        <lb/>| 1947 | 0900 | Romanum seu Lateranense | 18 | 555 | loanne IX
+        <lb/>| 8| 0900 | Remense | 18 | 182 |Stephano VI
+        <lb/>| 661 | 0900 | Compostellanum | 28 | 182 |Stephano VI
+        <lb/>|. 1464 | 0900 | Namnetense | 18| 165 |
+        <lb/>| 748 | 0901 | Constantinopolitanum | 18 | 241 | Ioanne IX
+        <lb/>| 1559 | 0901 | Ouetense | 21| 131 |loanneIX
+        <lb/>| 1470 | 0902 | Narbonense | 18 | 220 |loanneIX
+        <lb/>| 1747 | 0904 | Rauennatense | 18 | 229 | loanne IX
+        <lb/>| 1948 | 0904 | Romanum seu Lateranense | 18 | 221 | loanne IX
+        <lb/>| 1949 | 0906 | Romanum seu Lateranense | 18 | 239 | Benedicto IV
+        <lb/>| 2130 | 0906 | Scoticum | 18 | 251 |Cristophoro
+        <lb/>| 330 | 0906 | Barcinonense | 18 | 253 | Sergio IH
+        <lb/>ES 0906 | Narbonense | 18 | 253 |Sergio III
+        <lb/>| 331 | 0907 | Barcinonense | 18 | 257 | Sergio IH
+        <lb/>| 368 | 0907 | Bergomensis Synodus | 18 | 259 | Sergio Hi
+        <lb/>| 1472 | 0907 | Narbonense apud S. Tiberium | 18 | 253 |Sergio III
+        <lb/>| 2298 | 0907 [S. Tiberii Narbonense prouinciale | 18 | 253 | Sergio II
+        <lb/>| 2499 | 0907 | Viennense | 18 | 259 |Sergio III
+      </ab>
+      <pb n="27" facs="conspectus_ratione_tempore_p0027.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>Cooperatorum Veritatis Societas
+        <lb/>26/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus Col EEG
+        <lb/>|. 104 | 0909 | Iuncariense | 18 | 261 |Sergio lI
+        <lb/>| 1296 | 0909 | Magalonense apud Iuncarias | 18 | 269 | Sergio IH
+        <lb/>| 1950 | 0909 | Romanum seu Lateranense | 18 | 309 |Sergio III
+        <lb/>|. 2408 | 0909 | Troslejanum | 18 | 263 |Sergio III
+        <lb/>| 904 | 0911 | apud Fontem coopertum | 18 | 313 | Anastasio IH
+        <lb/>| 1473 | 0911 | Narbonense apud fontem coopertum | 18 | 313 | Anastasio IH
+        <lb/>| 2426 | 0912 | Turonense | 18 | 313 |Landone
+        <lb/>| 468 | 0915 | Cabilonense | 18 | 325 |loanneX
+        <lb/>| 7| 0916 | Altheimense | 18 | 325 |Joanne X
+        <lb/>| 749 | 0920 | Constantinopolitana Synodus | 18 | 331 | Ioanne X
+        <lb/>| 2156 | 0920 | Senonense | 18 | 323 |loanneX
+        <lb/>| 2409 | 0921 | Troslejanum | 18 | 343 |loanne X
+        <lb/>| 667 | 0922 | Confluentinum ad Rhenum | 18 | 343 | loanne X
+        <lb/>| 1783 | 0923 | Remense | 18 | 346 |Ioanne X
+        <lb/>| 2410 | 0924 | Troslejanum | 18 | 346 |lIoanne X
+        <lb/>|| 2427 | 0925 | Turonense | 18 | 347 |loanne X
+        <lb/>|| 527 | 0926 | Carilocense | 18 | 347 |loanne X
+        <lb/>| 838 | 0927 | Duisbergense | 18 | 349 |loanneX
+        <lb/>| 2382 | 0927 | Treuirense | 18 | 349 | Ioanne X
+        <lb/>| 241 | 0927 | Troslejanum | 18 | 349 |loanneX
+        <lb/>| 1004 | 0928 |Grateleanum | 18 | 351 |Leone VI
+        <lb/>| 78| 0931 | Altheimense | 18 | 359 |Joanne XI
+        <lb/>| 880 | 0932 | Erfordiense | 18 | 362 |loanne XI
+        <lb/>| 1739 | 0932 | Ratisponense | 18 | 365 |loanne XI
+        <lb/>| 566 | 0933 | Castelli Theodorici | 18 | 374 |loanne XI
+        <lb/>|. 1583 | 0933 | Papiense | 18 | 374 |loanne XI
+        <lb/>| 2292 | 0935 | ad castellum S. Theodorici | 18 | 374 |Ioanne XI
+        <lb/>|. 1295 | 0935 | apud S. Macram | 18 | 374 |loanne XI
+        <lb/>|| 1674 | 0936 | Pictauense | 18 | 381 |Leone VII
+        <lb/>|. 31784 | 0936 | Remense | 18 | 379 |Leone VII
+        <lb/>| 2233 | 0941 | Suessionense | 18 | 391 |Stephano VIII
+        <lb/>| 2383 | 0942 | Treuirense | 18 | 429 | Agapito II
+        <lb/>| 1344 | 0942 | Mediolanense | 14 | 789 |Gregorio IV
+        <lb/>| 408 | 0942 | Bonnense | 18 | 394 |Stephano VIII
+        <lb/>| 432| 0943 | Bundense | 18 | 398 | Marino II
+        <lb/>| 750 | 0944 | Constantinopolitanum Conciliabulum | 18 | 405 | Marino II
+        <lb/>| 2376 | 0944 | Trenorcianum | 18 | 403 |Marino II
+        <lb/>|. 2368 | 0946 | apud monte Trago | 18 | 413 | Agapeto II
+        <lb/>| A474 | 0947 | Narbonense | 18 | 415 | Agapeto II
+        <lb/>|| 1017 | 0947 | Helenense | 18 | 415 | Agapito II
+        <lb/>| 2516 | 0947 | Virdunense | 18 | 417 | Agapito II
+      </ab>
+      <ab type="block" rend="full-width">
+        <lb/>Excerpta ex «Documenta Catholica Omnia»
+      </ab>
+      <pb n="28" facs="conspectus_ratione_tempore_p0028.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>Cooperatorum Veritatis Societas
+        <lb/>271/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus Col EEG
+        <lb/>| 616 | 0948 | Coloniense | 18 | 417 | Agapeto II
+        <lb/>| 1089 | 0948 | Ingilenheimense | 18 | 409 | Agapeto II
+        <lb/>| 1168 | 0948 | Laudunensis Conventus | 18 | 427 | Agapeto II
+        <lb/>|. 1208 | 0948 | Londoniense | 18 | 430 | Agapeto II
+        <lb/>| 1454 | 0948 | Mosomense | 18 | 417 | Agapito II
+        <lb/>| 865 | 0948 | Engilenheimense seu Ingilenheimense | | |
+        <lb/>| 1951 | 0949 | Romanum seu Lateranense | 18 | 431 | Agapeto II
+        <lb/>|. 1138 | 0950 | Landauensis Synodus | 18 | 432 | Agapeto II
+        <lb/>| 290 | 0952 | Augustanum | 18 | 435 | AgapetoI
+        <lb/>| 910 | 0952 | Francofordensis Conventus | 18 | 435 | Agapeto II
+        <lb/>| 2293 | 0953 | apud S. Theodoricum | 18 | 438 | Agapito II
+        <lb/>|. 1748 | 0954 | Rauennatense | 18 | 409 | Agapito II
+        <lb/>| — A8 | 0955 | Burgundicum incerti loci | 18 | 445 | Agapeto II
+        <lb/>|. 1139 | 0955 | Landauensis Synodus | 18 | 445 | Agapeto II
+        <lb/>| 1645 | 0955 | Patauina Synodus | 18 | — 442 |Ioanne XII
+        <lb/>| 1090 | 0958 | Ingilenheimense | 18 | 457 |Ioanne XII
+        <lb/>|. 2250 | 0961 | Tardanense | 18 | 457 |loanne XII
+        <lb/>| 139 | 0962 | ad Matronem fluuium | 18 | 459 |Ioanne XII
+        <lb/>|. 1364 | 0962 | Meldense | 18 | 459 |Ioanne XII
+        <lb/>| 1952 | 0962 | Romanum seu Lateranense | 18 | 460 | loanne XII
+        <lb/>| 751 | 0963 | Constantinopolitanum | 18 | 469 | loanne XII
+        <lb/>| 1953 | 0963 | Romanum Conciliabulum seu Lateranense | 18 | 465 | loanne XII
+        <lb/>| 1955 | 0964 | Romanum Conciliabulum seu Lateranense | 18 | 477 | Benedicto V
+        <lb/>| AM| 0964. | Brandanfordiae | 18 | 475 |loanne XII
+        <lb/>| 1954 | 0964 | Romanum seu Lateranense | 18 | 471 | loanne XII
+        <lb/>|. 1749 | 0967 | Rauennatense | 18 | 499 |Ioanne XIII
+        <lb/>| 1956 | 0967 | Romanum seu Lateranense | 18 | 529 | loanne XIII
+        <lb/>|. 2487 | 0967 | Veronense | 18 | 511 |Ioanne XIII
+        <lb/>| 1750 | 0967 | Rauennatensis Synodus | 19 | 1 | loanne XIII
+        <lb/>| 1751 | 0968 | Rauennatense | 19 | 3 | Ioanne XIII
+        <lb/>| 138 | 0969 | Mediolanense | 19 | 21 |loanne XIII
+        <lb/>| 1957 | 0969 | Romanum seu Lateranense | 19 | 19 | loanne XIII
+        <lb/>| 110 | 0969 | Anglicanum | | | loanne XIII
+        <lb/>| 1209 | 0970 | Londoniense | 19 | 23 |Ioanne XIII
+        <lb/>| 1958 | 0971 | Romanum seu Lateranense | 19 | 29 | loanne XIII
+        <lb/>| 2416 | 0971 | Tullensis Synodus | 19 | 30 |Ioanne XIII
+        <lb/>| 1959 | 0972 | Romanum seu Lateranense | 19 | 39 | Benedicto VI
+        <lb/>| 2251| 0972 | Tardanense | 19 | 31 |Benedicto VI
+        <lb/>| 662 | 0972 | Compostellanum | 19 | 39 |Benedicto VII
+        <lb/>| 1091 | 0972 | Ingilenheimense | 19| 35 |DonolIl
+        <lb/>| 1451 | 0972 | Montis S. Mariae Tardanensis | 19 | 31 | loanne XIII
+      </ab>
+      <ab type="block" rend="full-width">
+        <lb/>Excerpta ex «Documenta Catholica Omnia»
+      </ab>
+      <pb n="29" facs="conspectus_ratione_tempore_p0029.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>28/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus Col EEG
+        <lb/>| 343| 0973 | Bathonense | 19 | 45 |Benedicto VI
+        <lb/>|. 1324 | 0973 | Marzaliense | 19 | 42 |Benedicto VI
+        <lb/>| 1960 | 0973 | Romanum seu Lateranense | 19 | 45 | Benedicto VI
+        <lb/>| 1461 | 0973 | Mutinense | 19 | 42 | Bonifacio VI
+        <lb/>|| 792| 0975 | Constantinopolitanum | 19 | 59 |Benedicto VII
+        <lb/>| 1785 | 0975 | Remense | 19 | 56 |Benedicto VII
+        <lb/>| 1961 | 0975 | Romana Duo seu Lateranense | 19 | 57 | Benedicto VII
+        <lb/>| 2556 | 0975 | Wintoniense | 19 | 61 |Benedicto VII
+        <lb/>| 5| 0976 | Rauennatense | 19 | 59 |Benedicto VIII
+        <lb/>| 8| 0978 | Ambresbyriense | 19 | 65 |Benedicto VII
+        <lb/>| 49 | 0978 | Calnense | 19 | 63 |Benedicto VII
+        <lb/>| 16| 0978 | Kirlingtoniense | 19 | 63 |Benedicto VII
+        <lb/>| 1962 | 0979 | Romanum seu Lateranense | 19 | 71 | Benedicto VII
+        <lb/>| 1092 | 0980 | Ingilenheimense | 19 | 71 |Benedicto VII
+        <lb/>|. 2157 | 0980 | Senonense | 19 | 75 |Benedicto VII
+        <lb/>|. 1786 | 0981 | Remense | 19 | 715 |Benedicto VII
+        <lb/>| 1963 | 0983 | Romanum seu Lateranense | 19 | 73 | Benedicto VII
+        <lb/>| 1964 | 0983 | Romanum seu Lateranense | 19 | 77 | Benedicto VII
+        <lb/>| 99| 0986 | apud Galdonis villam | 19 | 87 |loanne XV
+        <lb/>| 140| 0988 | Landauensis Synodus | 19 | 87 |loanne XV
+        <lb/>| 108 | 0989 | Karrofense | 19 | 89 |loanne XV
+        <lb/>| 87| 0989 | Remense | 19 | 93 |loanne XV
+        <lb/>| 1965 | 0989 | Romanum seu Lateranense | 19 | 87 | loanne XV
+        <lb/>|o 130 | 0990 | Anfanum | 19 | 99 |Ioanne XIV
+        <lb/>| M75 0990 | Narbonense | 19 | 103 |loanne XV
+        <lb/>| 2189 | 0990 | Siluanectense | 19| 95 |Ioanne XV
+        <lb/>|. 1788 | 0991 | Remense | 19 | 107 |Ioanne XV
+        <lb/>| 1789 | 0991 | Remense Conciliabulum | 19 | 103 |Ioanne XV
+        <lb/>| 1790 | 0993 | Remense | 19 | 169 |Ioanne XV
+        <lb/>| 1966 | 0993 | Romanum seu Lateranense | 19 | 169 | Ioanne XV
+        <lb/>| 13: | 0994 | Anfanum | 19 | 177 |loanne XV
+        <lb/>| 949 | 0994 | Gallicana Synodus incerti loci | 19 | 173 | loanne XV
+        <lb/>| 1701| 0995 | Remense | 19 | 197 |loanne XV
+        <lb/>| 2488 | 0995 | Veronense | 19 | 195 |loanne XV
+        <lb/>| M55 | 0995 | Mosomense | 19 | 193 |loanne XVI
+        <lb/>| 1967 | 0996 | Romanum seu Lateranense | 19 | 207 | Gregorio V
+        <lb/>| 2158 | 0996 | Senonensis Synodus | 19 | 207 |Gregorio V
+        <lb/>| 823| 0997 | apud S. Diosysium | 19 | 221 |Gregorio V
+        <lb/>| 1599 | 0997 | Parisiense | 19 | 223 |Gregorio V
+        <lb/>|. 1753 | 0997 | Rauennatense | 19 | 219 |Gregorio V
+        <lb/>| 2107 | 0997 | San- Dionysianum | 19 | 807 |Gregorio V
+      </ab>
+      <pb n="30" facs="conspectus_ratione_tempore_p0030.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>29/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus ||Col EEG
+        <lb/>| 2308 | 0997 | Ticinense | 19 | 221 |Gregorio V
+        <lb/>| 1968 | 0998 | Romanum seu Lateranense | 19 | 223 | Gregorio V
+        <lb/>| 1297 | 0999 | Magdeburgense | 19 | 236 |Silvestro II
+        <lb/>| 1675 | 0999 | Pictauense | 19 | 265 |Sylvestro II
+        <lb/>| 1970 | 0999 | Romanum aliud seu Lateranense | 19 | 265 | Sylvestro II
+        <lb/>| 1969 | 0999 | Romanum I seu Lateranense | 19 | 237 | Sylvestro II
+        <lb/>| 970| 1000 | Germanica varia | 19 | 269 |Silvestro II
+        <lb/>| 981| 1000 |Gnesnae in Polonia | 19 | 269 |Silvestro II
+        <lb/>| 958 | 1000 | Gandesheimense | | | Silvestro II
+        <lb/>| 648 | 1000 | Compendiense | 19 | 267 |Sylvestro II
+        <lb/>| 1700 | 1000 | Polonicum | 19 | 268 |Sylvestro II
+        <lb/>| 207 | 1000 | Aquisgranense | | | Sylvestro II
+        <lb/>| 2412 | 1001 | Tudertinum | 19 | 275 |Silvestro II
+        <lb/>| 1971 | 1001 | Romanum II seu Lateranense | 19 | 271 | Sylvestro II
+        <lb/>| 950, 1002 |Gallicana varia | 19 | 277 |Silvestro II
+        <lb/>| 887 | 1002 | Fauentinum | 19 | 277 |SylvestroI
+        <lb/>| 1972 | 1002 | Romanum seu Lateranense | 19 | 275 | Sylvestro II
+        <lb/>| 237| 1005 | Tremoniense | 19 | 279 |Ioanne XVII
+        <lb/>| 9H| 1006 | Francofordense | 19 | 283 |Ioanne XVI
+        <lb/>| 1973 | 1007 | Romana Synodus seu Lateranense | 19 | 283 | loanne XVII
+        <lb/>| 184| 1007 | Aquileiense | 19 | 293 |Ioanne XVIII
+        <lb/>| 1600 | 1007 | Parisiense | 19 | 290 |Ioanne XVIII
+        <lb/>| 1106 | 1008 | Kalense | 19 | 293 |Ioanne XVII
+        <lb/>| 15 | 1009 | Aenhamense | 19 | 297 |loanne XVII
+        <lb/>| 332 | 1009 | Barcinonensis Conventus | 19 | 295 | loanne XVIII
+        <lb/>|. 1349 | 1009 | Mediolanense | 19 | 309 |Sergio IV
+        <lb/>|. 1410 | 1009 | Moguntinum | 19 | 311 |Sergio IV
+        <lb/>| 639| 1010 | Comense | 19 | 315 |Sergio IV
+        <lb/>| M74 | 1012 | Legionense | 19 | 335 | Benedicto VIII
+        <lb/>| 668 | 1012 | Synodus ad Confluentiam | 19 | 335 |Benedicto VIII
+        <lb/>| 36| 1012 | Bambergense | 19 | 316 |SergioIV
+        <lb/>| 154| 1014 | Rauennatense | 19 | 359 |Benedicto VIII
+        <lb/>| 1974 | 1014 | Romanum seu Lateranense | 19 | 359 | Benedicto VIII
+        <lb/>|. 2489 | 1014 | Veronense | 19 | 359 |Benedicto VIII
+        <lb/>| 185| 1015 | Aquileiense | 19 | 365 |Benedicto VIII
+        <lb/>| 9| 1015 | Remense | 19 | 365 |Benedicto VIII
+        <lb/>| 1975 | 1015 | Romana Synodus seu Lateranense | 19 | 361 | Benedicto VIII
+        <lb/>| 303| 1017 | Aurelianense | 19 | 373 | Benedicto VIII
+        <lb/>|. 1175 | 1017 | Legionensis Synodus | 19 | 379 |Benedicto VIII
+        <lb/>| 993 | 1018 | Goslariense | 19 | 381 |Benedicto VIII
+        <lb/>| 1533 | 1018 | Nouiomense | 19 | 381 | Benedicto VIII
+      </ab>
+      <pb n="31" facs="conspectus_ratione_tempore_p0031.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>30/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus |Col EEG
+        <lb/>| 917 | 1019 | Frideslariensis Conventus | 19 | 385 |Benedicto VIII
+        <lb/>| 980 | 1019 | Gerundensis Conventus | 19 | 381 |Benedicto VIII
+        <lb/>| A4 | 1020 | Airiacense | 19 | 387 |Benedicto VIII
+        <lb/>| 9| 1020 | Germanicum | 19 | 389 |Benedicto VIII
+        <lb/>| 2300 | 1020 | Ticinense | 19 | 343 | Benedicto VIII
+        <lb/>| 2349 | 1020 | Tolosanum Conventus | 19 | 389 |Benedicto VIII
+        <lb/>| 2070 | 1021 | Salegunstadiense | 19 | 393 | BendictoXIX
+        <lb/>| 951| 1021 |Gallicanum | 19 | 391 | Benedicto VIII
+        <lb/>| 1180 | 1021 | Lemouicense | 19 | 391 |Benedicto VIII
+        <lb/>| 2557 | 1021 | Wintoniense | 19 | 389 |Benedicto VIII
+        <lb/>| 208| 1022 | Aquisgranense | 19 | 405 | Benedicto VIII
+        <lb/>| 192| 1022 | Leyrense | 19 | 405 | Benedicto VIII
+        <lb/>| 2033 | 1022 | Rotensis Conventus | 19 | 407 |Benedicto VIII
+        <lb/>| MH | 1023 | Moguntinum | 19 | 411 | Benedicto VIII
+        <lb/>|. 1579 | 1023 | Pampilonense | 19 | 409 |Benedicto VIII
+        <lb/>| | 1676 | 1023 | Pictauensis Synodus | 19 | 413 | Benedicto VIII
+        <lb/>| 1601 | 1024 | Parisiense | 19 | 421 |Ioanne XIX
+        <lb/>|o 0133| 1025 | Anfanum | 19 | 423 |loanne XVIII
+        <lb/>| 259| 1025 | Atrebatensis Synodus | 19 | 423 |loanne XVIII
+        <lb/>| 753 | 1026 | Constantinopolitanum | 19 | 461 | Ioanne XIX
+        <lb/>| 2071 | 1026 | Salegunstadiense | 19 | 460 |loanne XIX
+        <lb/>| 2038 | 1026 | Rotomagense | 19 | 461 |loanne XVIII
+        <lb/>| 754| 1027 | Constantinopolitanum | 19 | 463 Ioanne XIX
+        <lb/>|| 912 | 1027 | Francofordense | 19 | 477 |loanne XIX
+        <lb/>| 1018 | 1027 | Helenense | 19 | 483 |loanne XIX
+        <lb/>| 755 | 1028 | Constantinopolitanum | 19 | 467 | Ioanne XIX
+        <lb/>|. .315| 1028 | Ausonense | 19 | 485 |Ioanne XVIII
+        <lb/>| 1412 | 1028 | Moguntinum | 19 | 485 |Ioanne XVIII
+        <lb/>| 1976 | 1028 | Romana Synodus seu Lateranense | 19 | 479 | loanne XVIII
+        <lb/>| 1109 | 1028 | Karrofense | 20 | 581 | loanne XVIII
+        <lb/>| 309| 1029 | Auscense | 19 | 491 |loanne XIX
+        <lb/>| 756 | 1029 | Constantinopolitanum | 19 | 491 | Ioanne XIX
+        <lb/>| 304 | 1029 | Aurelianensis Conventus | 19 | 489 | loanne XVIII
+        <lb/>| 1578 | 1029 |in Palithi | 19 | 491 loanne XVIII
+        <lb/>| M81 | 1029 | Lemouicense I | 19 | 489 |loanne XVIII
+        <lb/>| 1977 | 1029 | Romanum seu Lateranense | 19 | 491 | loanne XVIII
+        <lb/>| 1677 | 1030 | Pictauense | 19 | 405 |loanne XIX
+        <lb/>| 2500 | 1030 | Viennensis Synodus | 19 | 497 |Ioanne XVIII
+        <lb/>| 389 | 1031 | Bituricense | 19 | 507 |Ioanne XVIII
+        <lb/>| 9952 | 1031 |Gallicana varia | 19 | 549 |Ioanne XVIII
+        <lb/>| 182 | 1031 | Lemouicense II | 19 | 507 |Ioanne XVIII
+      </ab>
+      <pb n="32" facs="conspectus_ratione_tempore_p0032.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>31/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus |Col EE
+        <lb/>|. 2397 | 1031 | Triburiense | 19 | 553 |Ioanne XVIII
+        <lb/>| 1476 | 1032 | Narbonense | 19 | 553 |Benedicto VIII
+        <lb/>| 1678 | 1032 | Pictauense | 19 | 553 |loanne XIX
+        <lb/>| 1580 | 1032 | Pampilonense | 19 | 567 |loanne XVIII
+        <lb/>| 1827 | 1032 | Riuipullensis Conventus | 19 | 263 |loanne XVIII
+        <lb/>| 1978 | 1033 | Romanum seu Lateranense | 19 | 569 | loanne XIX
+        <lb/>| 390| 1034 | Bituricense | 19 | 571 |Benedicto IX
+        <lb/>| dA | 1034 | Landauensis Synodus | 19 | 573 |Benedicto IX
+        <lb/>| 2398 | 1035 | Triburiense | 19 | 575 |Benedicto IX
+        <lb/>| 799 | 1035 | Coxanensis Conventus | 19 | 573 |Benedicto XI
+        <lb/>| 1679 | 1036 | Pictauense | 19 | 570 |Benedicto IX
+        <lb/>| 2428 | 1036 | Turonensis Synodus | 19 | 571 |Benedicto IX
+        <lb/>| 1979 | 1037 | Romanum seu Lateranense | 19 | 579 | Benedicto IX
+        <lb/>| 816 | 1038 | Ausonensis Conventus | 19 | 581 |Benedicto IX
+        <lb/>| 981| 1038 | Gerundensis Conventus | 19 | 581 Benedicto IX
+        <lb/>|. 1201 | 1038 | Italicum | 19 | 587 |Benedicto IX
+        <lb/>| 1477 | 1038 | Narbonensis Galliae conventus | 19 | 581 | Benedicto IX
+        <lb/>| 1980 | 1038 | Romanum seu Lateranense | 19 | 587 |Benedicto IX
+        <lb/>| 2473 | 1040 | Venetum | 19 | 591 |Benedicto IX
+        <lb/>|. 2515 | 1040 | Vindoirensis Convenus | 19 | 589 |Benedicto IX
+        <lb/>| 2530 | 1040 | Vrgellense | 19 | 581 |Benedicto IX
+        <lb/>| 3| 1041 | Besuntina Synodus | 19 | 595 |Benedicto IX
+        <lb/>|| 0972 | 1041 | Germanicum | 19 | 593 |Benedicto IX
+        <lb/>| 953 | 1041 | Gallicana varia | 19 | 591 |Bnedicto IX
+        <lb/>| 486 | 1042 | Caesenatense | 19 | 597 |Benedicto IX
+        <lb/>| 670| 1044 | Constantiense | 19 | 603 | Benedicto IX
+        <lb/>| 1981 | 1044 | Romana Synodus seu Lateranense | 19 | 605 | Benedicto IX
+        <lb/>| 0478 | 1045 | Narbonensis Duo | 19 | 599 |Benedicto IX
+        <lb/>| 1397 | 1045 | apud S. Michaelem Fluuianensem Conuentum | 19 | 611 | Gregorio IV
+        <lb/>| 1982 | 1046 | Romanum seu Lateranense | 19 | 617 | Clemente I
+        <lb/>| 249 | 1046 | Arulensis Conventus | 19 | 613 Gregorio VI
+        <lb/>|| 2244 | 1046 | Sutrinum | 19 | 617 |Gregorio VI
+        <lb/>| 2310 | 1046 | Ticinense | 19 | 615 |Gregorio VI
+        <lb/>| 1983 | 1047 | Romanum seu Lateranense | 19 | 627 | Clemente I
+        <lb/>| 973 | 1048 | Germanicum | 19 | 627 |Clemente II
+        <lb/>| 8| 1048 | Amalphitanum | 19 | 631 |Damaso ll
+        <lb/>|. 2159 | 1048 | Senonense | 19 | 629 | Damaso ll
+        <lb/>| 2579 | 1048 | Wormatiense | | | Damaso II
+        <lb/>| 2190 | 1048 | Siluanectense | 19 | 631 |Sede vacante
+        <lb/>| 043 | 1049 | Moguntinum | 19 | 749 |LeoneIX
+        <lb/>| 1793 | 1049 | Remense | 19 | 724 |LeoneIX
+      </ab>
+      <pb n="33" facs="conspectus_ratione_tempore_p0033.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>itati ietas
+        <lb/>Cooperatorum Veritatis Socie
+        <lb/>Tomus Col EEG
+        <lb/>SS Papa
+        <lb/>32/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>^» m [ 19 | 727 |LeoneIX
+        <lb/>1985 | 1049 | Romnum aliud seu Lateranense | 19 | 721 |LeoneIX
+        <lb/>1984 | 1049 | Romanum I seu Lateranense |. 19| 725 |LeoneIX
+        <lb/>2311 | 1049 | Ticinense 19 | 773 | Leone IX
+        <lb/>421 | 1050 | Briotnensis Conventus | 19 | 785 |Leone IX
+        <lb/>800 | 1050 | Coyacense | 19| 781 |LeoneIX
+        <lb/>1602 | 1050 | Parisiense | 19 | 1050 |Leone IX
+        <lb/>1986 | 1050 | Romanum II seu Lateranense | T | 7l [Leone IX
+        <lb/>2039 | 1050 | Rotomagense | 19 | 793 | LeoneIX
+        <lb/>2299 | 1050 |S. Tiberi [ 19 | 793 |LeoneIX
+        <lb/>2198 | 1050 | Sipontinum | 19 | 773 | Leone IX
+        <lb/>2476 | 1050 | Vercellense | 19 | 795 | Leone IX
+        <lb/>1987 | 1051 | Romanum III seu Lateranense | — 49| 799 |Leone IX
+        <lb/>757 | 1052 | Constantinopolitanum | — 19| 805 |LeoneIX
+        <lb/>1183 | 1052 | Lemouicensis Conventus | 19 | 799 | Leone IX
+        <lb/>1312 | 1052 | Mantuanum | 19 | 811 |Leone IX
+        <lb/>38 | 1053 | Africanum [ 19 | 809 | Leone IX
+        <lb/>1988 | 1053 | Romanum seu Lateranense | | | Leone IX
+        <lb/>2108 | 1053 |San- Dionysianum Conventus | — 19| 807 |Leone IX
+        <lb/>824 | 1054 | apud S. Diosysium Conventus | 19 | 831 | Leone IX
+        <lb/>333 | 1054 | Barcinonensis Conventus |. 19| 833 |LeoneIX
+        <lb/>1414 | 1054 | Moguntinum | 19 | 827 |Leone IX
+        <lb/>1479 | 1054 | Narbonense | 19 | — 811 [Victore II
+        <lb/>758 | 1054 | Constantinopolitanum | 19 | 841 | Victore II
+        <lb/>232 | 1055 | Arelatense | 19 | — 935 | Victore II
+        <lb/>894 | 1055 |Florentinum | 19 | — 837 | Victore II
+        <lb/>1190 | 1055 |Lexouiense | 19 | 837 | Victore II
+        <lb/>1283 | 1055 | Lugdunensis Galliae | 19 | 841 | Victore II
+        <lb/>2040 | 1055 |Rotomagense | 19 | — 839 | Victore II
+        <lb/>2429 | 1055 | Turonense | 19 | 843 | Victore II
+        <lb/>469 | 1056 | Cabilonense | 19 | — 841 | Victore II
+        <lb/>617 | 1056 | Coloniense | 19 | — 855 | Victore II
+        <lb/>663 | 1056 | Compostellanum |. 19 | 845 | Victore TI
+        <lb/>1142 | 1056 | Landauensis Synodus 19 | — 847 | Victore II
+        <lb/>2350 | 1056 | Tolosanum | 19 | 1039 | Vittore II
+        <lb/>10 | 1056 | in S. Aegidii villa | 19 | — 865 |Stephano IX
+        <lb/>903 | 1057 |ad Fontanetum | 19 | 865 | Stephano IX
+        <lb/>1528 | 1057 | Nouariense | 19 | 857 |Victore II
+        <lb/>1989 | 1057 | Romanum seu Lateranense [ — 49 | 865 |Victore II
+        <lb/>1990 | 1057 | Romanum aliud seu Lateranense | 19 | 877 | Nicolao I
+        <lb/>327 | 1058 | Bambergensis Synodus | — 19| 879 |Nicolao II
+      </ab>
+      <ab type="block" rend="full-width">
+        <lb/>Excerpta ex «Documenta Catholica Omnia»
+        <lb/>334 | 1058 | Barcinonensis Conventus
+      </ab>
+      <pb n="34" facs="conspectus_ratione_tempore_p0034.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>33/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus |Col EEG
+        <lb/>| 1019 | 1058 | Helenensis Conventus | 19 | 877 | Nicolao II
+        <lb/>| 2351| 1058 | Tolosanum | 19 | 877 |Stephano IX
+        <lb/>| 759 | 1059 | Constantinopolitanum | 19 | 859 |Nicoalo II
+        <lb/>| 82 | 1059 | Amalphitanum | 19 | 919 | Nicolao II
+        <lb/>| || 353 | 1059 | Beneventanum | 19 | 921 |Nicolao II
+        <lb/>| 1991 | 1059 | Romanum seu Lateranense | 19 | 895 | Nicolao II
+        <lb/>| 2245 | 1059 |Sutrinum | 19 | 885 |Nicolaoll
+        <lb/>| 1350 | 1059 | Mediolanense | 19 | 885 |Nicolao III
+        <lb/>| 1794 | 1059 | Remensis Conventus | 19 | 923 | Nicolao III
+        <lb/>| 2x5| 1060 | Aueinonense | 19 | 929 |Nicolao II
+        <lb/>| 473 | 1060 | Cadomensis Synodus | 19 | 937 | Nicolao II
+        <lb/>| 1074 | 1060 |laccetanum | 19 | 929 |Nicolao II
+        <lb/>| 1992 | 1060 | Romanum seu Lateranense | 19 | 935 | Nicolao II
+        <lb/>|. 2430 | 1060 | Turonense | 19 | 925 |Nicolao II
+        <lb/>| 2501 | 1060 | Viennense | 19 | 925 |Nicolao II
+        <lb/>| 2205 | 1060 | Sleuicense | 24 | 933 | Nicolao II
+        <lb/>| | 340 | 1061 | Basileense Conciliabulum | 19 | 995 | Alexandro II
+        <lb/>|| 354 | 1061 | Beneventanum | 19 | 935 |Nicolao II
+        <lb/>| 212| 1062 | Aragoniense | 19 | 1019 | Alexandro II
+        <lb/>| 8355| 1062 | Beneventanum | 19 | 999 | Alexandro II
+        <lb/>| 1522 | 1062 | Osboriense | 19 | 1001 | Alexandro II
+        <lb/>| 164 | 1062 | Parmense | 19 | 1021 | Alexandro II
+        <lb/>| 1993 | 1062 | Romanum seu Lateranense | 19 | 997 | Alexandro II
+        <lb/>| 8| 1063 | Ambianensis Synodus | 19 | 1029 | Alexandro II
+        <lb/>| 40| 1063 | Cabilonense | 19 | 1025 | Alexandro II
+        <lb/>| 476 | 1063 | in Cadurcis | 19 | 1029 | Alexandro II
+        <lb/>| 1457 | 1063 | Moyssiciacensis conventus | 19 | 1929 | Alexandro II
+        <lb/>| 1994 | 1063 | Romanum I seu Lateranense | 19 | 1023 | Alexandro II
+        <lb/>| 204 | 1063 | Rotomagense | 19 | 1027 | Alexandro II
+        <lb/>|. .335| 1064 | Barcinonense | 19 | 1035 | Alexandro II
+        <lb/>| 1313 | 1064 | Mantuanum | 19 | 1029 | Alexandro II
+        <lb/>| 8 | 1065 | Aeduense | 19 | 1039 | Alexandro II
+        <lb/>| 293| 1065 | Augustodunense | 19 | 1039 | Alexandro II
+        <lb/>| 860 | 1065 | Eduense | 19 | 1039 | Alexandro II
+        <lb/>| 1996 | 1065 | Romanum seu Lateranense | 19 | 1039 | Alexandro II
+        <lb/>| 1995 | 1065 | Romanum II seu Lateranense | 19 | 1037 | Alexandro II
+        <lb/>| 247 | 1065 |Tulugiense seu Helenense | 19 | 1021 | Alexandro II
+        <lb/>| 1020 | 1065 | Helenense | 19 | 1041 | Alexandro II
+        <lb/>| 649 | 1066 | Compendientis Conventus | 19 | 1057 | Alexandro II
+        <lb/>| 760 | 1066 | Constantinopolitanum | 19 | 1053 | Alexandro II
+        <lb/>|| 97 | 1066 | Germanicum | 19 | 1057 | Alexandro II
+      </ab>
+      <pb n="35" facs="conspectus_ratione_tempore_p0035.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>34/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus |Col EEG
+        <lb/>| 2535 | 1066 | Westmonasteriensis Conventus | | | Alexandro II
+        <lb/>| 761 | 1067 | Constantinopolitanum | 19 | 1059 | Alexandro II
+        <lb/>|. 1375 | 1067 | Melphiensis Synodus | 24 | 1063 | Alexandro II
+        <lb/>| 2072 | 1067 | Salertinatum | | | Alexandro II
+        <lb/>| 310| 1068 | Auscense | 19 | 1063 | Alexandro II
+        <lb/>| 3| 1068 | Ausonense | 19 | 1063 | Alexandro II
+        <lb/>| 4M | 1068 | Burdegalense | 19 | 1067 | Alexandro II
+        <lb/>| 982 | 1068 | Gerundense | 19 | 1069 | Alexandro II
+        <lb/>| 2352 | 1068 | Tolosanum | 19 | 1065 | Alexandro II
+        <lb/>| M5 | 1069 | Moguntinum | 19 | 1075 | Alexandro II
+        <lb/>| 13 | 1070 | Anfanum | 19 | 1077 | Alexandro II
+        <lb/>| 2558 | 1070 | Wintoniense | 19 | 1080 | Alexandro II
+        <lb/>|| 1210 | 1070 | Londoniense | 20 | 4 | Alexandro II
+        <lb/>| 1997 | 1070 | Romanum seu Lateranense | 20 | 1 | Alexandro II
+        <lb/>| 2384 | 1070 | Treuirensis Synodus | 20 | 2 | Alexandro II
+        <lb/>| 2523 | 1070 | Volaterranum | 20 | 7 | Alexandro II
+        <lb/>| 2550 | 1070 | Windleshorense | 20 | 4 | Alexandro II
+        <lb/>| 146 | 1071 | Moguntinum II | 20 | 7 | Alexandro II
+        <lb/>| 1650 | 1071 | Pedredanum in Anglia | 20 | 7 | Alexandro II
+        <lb/>| 2160 | 1071 | Senonense | 20 | 18 | Alexandro II
+        <lb/>| 2234 | 1071 | Suessionense | 20 501 | Alexandro II
+        <lb/>|o dIPb| 1072 | Anglicanum | 20 | 7 | Alexandro II
+        <lb/>| 0| 1072 | Cabilonense | 20 | 49 | Alexandro II
+        <lb/>| 954| 1072 |Gallicanum | 20 | 19 | Alexandro II
+        <lb/>| 95| 1072 | Germanicum incerti loci | 20 | 19 | Alexandro II
+        <lb/>| 1603 | 1072 | Parisiense | 20 | 50 | Alexandro II
+        <lb/>| 2042 | 1072 | Rotomagense | 20 | 34 | Alexandro II
+        <lb/>| 881| 1073 | Erfordiense Conciliabulum | 20 | 50 | Alexandro II
+        <lb/>| 1529 | 1073 | Nouempopulanum | 20 | 394 | Alexandro II
+        <lb/>| 472 1073 | Cabilonense | 20 | 391 Gregorio VII
+        <lb/>EEVIS 1073 | Pragense | 20 | 394 Gregorio VII
+        <lb/>| 1998 | 1073 | Romanum seu Lateranense | 20 | 55 | Gregorio VII
+        <lb/>| 2043 | 1073 | Rotomagense | 20 | 395 Gregorio VIII
+        <lb/>| 882 | 1074 | Erfordiensis Synodus | 20 | 439 | Alexandro II
+        <lb/>| 2| 1074 | Anglicanum | 20 439 Gregorio VII
+        <lb/>| 961| 1074 | apud S.Genesium | 20 438 Gregorio VII
+        <lb/>| 1604 | 1074 | Parisiense | 20 | 437 Gregorio VII
+        <lb/>|. 1795 | 1074 | Remense | 20| 441 |Gregorio VII
+        <lb/>| 2000 | 1074 | Romanum aliud seu Lateranense | 20 | 435 | Gregorio VH
+        <lb/>| 1999 | 1074 | Romanum I seu Lateranense | 20 | 401 | Gregorio VII
+        <lb/>| 2044 | 1074 | Rotomagense | 20 | 398 |Gregorio VIII
+      </ab>
+      <pb n="36" facs="conspectus_ratione_tempore_p0036.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>35/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus ||Col EEG
+        <lb/>| 2045 | 1074 | Rotomagensis Synodus | 20 | 441 | Gregorio VIII
+        <lb/>|. 1331 | 1075 | ad S. Maxentium | 20 | 447 Gregorio VII
+        <lb/>| 356 | 1075 | Beneventanum | 20 | 445 Gregorio VII
+        <lb/>| 10211 | 1075 | Londoniense | 20 | 449 Gregorio VII
+        <lb/>[1417 | 1075 | Moguntinum | 20 | 455 Gregorio VII
+        <lb/>| 2001 | 1075 | Romanum II seu Lateranense | 20 | 443 | Gregorio VII
+        <lb/>| 2105| 1075 | Salonitanum | 20 | 473 |Gregorio VII
+        <lb/>| 2209 | 1075 | Spalatinum | 20 | 457 |Gregorio VII
+        <lb/>| 2353 | 1075 | Tolosanum | 20 | 457 |Gregorio VII
+        <lb/>| 2106 | 1076 | Salonitanum | 19 | 221 |Gregorio VII
+        <lb/>| 135| 1076 | Anfanum | 20 | 481 |Gregorio VII
+        <lb/>| 1549 | 1076 | apud Oppenheim | 20 | 475 Gregorio VII
+        <lb/>|. 827| 1076 | Diuionense | 20 | 481 Gregorio VII
+        <lb/>| 1584 | 1076 | Papiense Conciliabulum | 20 | 477 Gregorio VII
+        <lb/>| 1680 | 1076 | Pictauense | 20 | 449 Gregorio VII
+        <lb/>| 2002 | 1076 | Romanum III seu Lateranense | 20 | 467 | Gregorio VII
+        <lb/>| 2111 | 1076 | Santonense | 20 | 445 Gregorio VII
+        <lb/>| 2131 | 1076 | Scotica Duo | 20 | 479 |Gregorio VII
+        <lb/>| 2399 | 1076 | Triburiense | 20 467 |Gregorio VII
+        <lb/>| 2580 | 1076 | Wormatiense Conciliabulum | | | Gregorio VH
+        <lb/>| 2559 | 1076 | Wintoniense | 20 | 459 |Grgeorio VII
+        <lb/>|. 294| 1077 | Augustodunense | 20 | 483 |Gregorio VII
+        <lb/>| 35| 1077 | Bifuldunense | 20 | 491 |Gregorio VII
+        <lb/>| 595 | 1077 | Claromontanum | 20 | 481 | Gregorio VH
+        <lb/>| 99 | 1077 | Synodus in Graecia | 20 491 Gregorio VII
+        <lb/>| | 2536 | 1077 | Westmonasteriense | 20 | 606 |Gregorio VII
+        <lb/>|. 435 | 1078 | Burdegalense | 20 | 506 Gregorio VII
+        <lb/>| 983 | 1078 | Gerundensis Synodus | 20 | 518 |Gregorio VII
+        <lb/>|. 1212 | 1078 | Londoniense | 20 | 605 Gregorio VII
+        <lb/>| 1681 | 1078 | Pictauense | 20 | | Gregorio VII
+        <lb/>| 2003 | 1078 | Romanum IV seu Lateranense | 20 | 503 |Gregorio VII
+        <lb/>| 2004 | 1078 | Romanum V seu Lateranense | 20 | 507 | Gregorio VII
+        <lb/>| 428 | 1079 | Britannicum in minore Britannia seu Aremoricum | 20 | 527 | Gregorio VII
+        <lb/>| 436 | 1079 | Burdegalense | 20| 527 |Gregorio VII
+        <lb/>| 2005 | 1079 | Romanum VI seu Lateranense | 20 | 517 | Gregorio VII
+        <lb/>| 193 | 1080 | apud Lillebonam | 20 | 575 |Gregorio VII
+        <lb/>| 276| 1080 | Aueinonense | 20 | 553 |Gregorio VII
+        <lb/>|. 430 | 1080 | Brixiense Conciliabulum | 20 | 547 Gregorio VII
+        <lb/>[0437 | 1080 | Burdegalense | 20 | 551 |Gregorio VII
+        <lb/>| 445 | 1080 | Burgense | 20 | 573 Gregorio VII
+        <lb/>| 1103 | 1080 | Iuliobonense | 20 | 555 Gregorio VII
+      </ab>
+      <pb n="37" facs="conspectus_ratione_tempore_p0037.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>36/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus | Col EEG
+        <lb/>|. 1284 | 1080 | Lugdunense | 20 | 551 |Gregorio VII
+        <lb/>| 1365 | 1080 | Meldense I | 20| 573 |Gregorio VII
+        <lb/>| 1418 | 1080 | Moguntinus conventus Schismaticorum | 20 | 539 | Gregorio VII
+        <lb/>| 2006 | 1080 | Romanum VII seu Lateranense | 20 | 531 |Gregorio VII
+        <lb/>| 2112 | 1080 | SantonenseI | 20 | 589 Gregorio VII
+        <lb/>| 2161 | 1080 | Senonense | 20 | 553 |Gregorio VII
+        <lb/>| 2584 | 1080 | Wurzeburgense | | | Gregorio VII
+        <lb/>| 1198 | 1080 | Lingonense | 20 | 570 |Gregoriuo VII
+        <lb/>| 1490 | 1080 | Nauarricum incerti loci | | | Paulo V
+        <lb/>| 885| 1081 | Exoldunense | 20| 578 |Gregorio VII
+        <lb/>| 2007 | 1081 | Romanum VIII seu Lateranense | 20| 578 |Gregorio VII
+        <lb/>| 1285 | 1082 | Lugdunense | 20 | 587 Gregorio VII
+        <lb/>| 1366 | 1082 | Meldense II | 20| 583 | Gregorio VII
+        <lb/>| 1561 | 1082 | Oxellensis Conventus | 21 | 1147 | Gregorio VH
+        <lb/>|. 11100 | 1082 | Karrofense | | | Gregorio VII
+        <lb/>|. 13 | 1083 | Anglicana Quinque | 20| 603 |Gregorio VII
+        <lb/>| 2008 | 1083 | Romanum IX seu Lateranense | 20 | 587 |Gregorio VII
+        <lb/>| 213 | 1083 |Santonense II | | | Gregorio VII
+        <lb/>| 2010 | 1084 | Romanum Conciliabulum seu Lateranense | 20 | 593 | Gregorio VII
+        <lb/>| 2009 | 1084 | Romanum X seu Lateranense | 20 | 589 | Gregorio VII
+        <lb/>| 8366 | 1085 | Berbacensis Conventus | 20 | 605 Gregorio VII
+        <lb/>| 650 | 1085 | Compendiense | 20| 610 |Gregorio VII
+        <lb/>| 988 | 1085 |Glocestriense | 20 | 603 |Gregorio VII
+        <lb/>| 149 | 1085 | Moguntinum Conciliabulum | 20, 603 Gregorio VII
+        <lb/>| 173| 1085 |Quintilineburgense | 20 | 607 Gregorio VII
+        <lb/>| | 573| 1085 | Catalaunense | 20| 591 |Gregorio VIII
+        <lb/>|. 1755 | 1086 | Rauennatense Conciliabulum | 20| 615 |Gregorio VII
+        <lb/>|. 2337 | 1086 | Toletanum | 20| 615 | Gregorio VII
+        <lb/>|. 1420 | 1086 | Moguntinum Conciliabulum | 20 | 635 |Victore III
+        <lb/>|. .357| 1087 | Beneventanum | 20 | 639 | Victore III
+        <lb/>| 93| 1087 | Capuanum | 20 | 638 | Victore III
+        <lb/>| 956! 1088 | Fusselense | 20| 717 |Urbanoll
+        <lb/>| 1376 | 1089 | Melphitanum | 20| 722 | Urbanoll
+        <lb/>| 1652 | 1089 | Perestadensis Conventus | 20| 602 | Urbanoll
+        <lb/>| 214 | 1089 |Santonense | 20| 721 Urbano ll
+        <lb/>|. 2354 | 1089 | Tolosanum | 20 | 734 | Urbano II
+        <lb/>| 2404 | 1089 | Trojanum | 20| 721 Urbano Il
+        <lb/>|. 2440 | 1089 | Turritanum | 20| 717 | Urbano II
+        <lb/>| 2011 | 1089 | Romanum I seu Lateranense | 20 | 719 | Urbano VII
+        <lb/>|. 1480 | 1090 | Narbonense | 19 | 729 | Urbano II
+        <lb/>|. 1176 | 1091 | Legionense | 20 | 735 | Urbano II
+      </ab>
+      <pb n="38" facs="conspectus_ratione_tempore_p0038.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>37/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+        <lb/>| A.D. Concilium seu Synodum Tomus |Col REG
+        <lb/>1796 | 1091 | Remense | 20 | 745 |Urbano II
+        <lb/>2046 | 1091 | Rotomagense | 20 | 739 |Urbano II
+        <lb/>358 | 1091 | Beneventanum | 20 | 738 | Verbano II
+        <lb/>1605 | 1092 | Parisiense | 20| 751 | Urbano II
+        <lb/>1797 | 1092 | Remense | 20 | 755 | Urbano II
+        <lb/>2213 | 1092 | Stampense | 20 | 750 |Urbanoll
+        <lb/>2235 | 1092 | Suessionense | 20| 742 | Urbano II
+        <lb/>2249 | 1092 | Szabolchensis Synodus | 20| 751 |Urbanoll
+        <lb/>2548 | 1092 | Wigorniense | 20| 754 |Urbano II
+        <lb/>114 | 1093 | Anglicanum Conventus | 20| 791 |Urbano II
+        <lb/>438 | 1093 | Burdegalense | 20| 786 | Urbano Il
+        <lb/>2405 | 1093 | Trojanum | 20 | 789 |Urbano II
+        <lb/>9| 1094 | Aeduense | 20 | 799 | Urbanoll
+        <lb/>295 | 1094 | Augustodunense seu Eduense | 20| 794 | Urbano ll
+        <lb/>339 | 1094 | Barense | 20 | 947 |Urbano II
+        <lb/>429 | 1094 | Briuatense | 20| 798 |Urbano I
+        <lb/>671 | 1094 | Constantiense | 20| 795 |Urbano II
+        <lb/>830 | 1094 | Dolense colloquium | 20| 799 |Urbano II
+        <lb/>861 | 1094 | Eduense seu Augustodunense | 20 | 799 | Urbano II
+        <lb/>1798 | 1094 | Remense | 20 | 795 Urbano II
+        <lb/>1828 | 1094 | Rochingamense | 20 | 791 |Urbano II
+        <lb/>115 | 1095 | Anglicanum | 20| 919 | Urbano II
+        <lb/>596 | 1095 | Claromontanum | 20 | 810 |Urbano II
+        <lb/>1184 | 1095 | Lemouicense | 20| 919 | Urbano II
+        <lb/>1697 | 1095 | Placentinum | 20 | 801 |Urbano II
+        <lb/>1498 | 1096 | Nemausense | 18 | — 179 |Urbano II
+        <lb/>260 | 1096 | Atrebatensis Synodus | 20| 932 Urbano I
+        <lb/>651 | 1096 | Compendiense | 20| 921 | Urbano I
+        <lb/>1799 | 1096 | Remense | 20| 941 | Urbano II
+        <lb/>2047 | 1096 | Rotomagense | 20| 921 Urbano II
+        <lb/>2115 | 1096 | Santonense | 20 | 931 |Urbano Il
+        <lb/>2431 | 1096 | Turonense | 20| 925 Urbano II
+        <lb/>261 | 1097 | Atrebatensis Synodus Duplex | 20 | 942 | Urbano I
+        <lb/>984 | 1097 | Gerundense | 20 | 953 | Urbano II
+        <lb/>1030 | 1097 | Hibernicum | 20| 951 | Urbano II
+        <lb/>262 | 1098 | Atrebatensis Synodus | 20 | 955 | Urbanoll
+        <lb/>439 | 1098 | Burdegalense | 20| 955 | Urbano II
+        <lb/>1351 | 1098 | Mediolanense | 20| 958 |UrbanoIl
+        <lb/>2012 | 1098 | Romanum Conciliabulum seu Lateranense | 20 | 958 | Urbano VII
+        <lb/>2013 | 1098 | Romanum II seu Lateranense | 20| 954 | Urbano VII
+        <lb/>139 | 1099 | ad pontem Ansillae | 20 | 974 |Paschale II
+      </ab>
+      <pb n="39" facs="conspectus_ratione_tempore_p0039.png"/>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D Concilium seu Synodum Tomus |Col EEG
+        <lb/>|. 762 | 1099 | Constantinopolitanum | 20 | 1103 |Paschale II
+        <lb/>| 2214 | 1099 | Stampense | 20 | 1101 | Paschale II
+        <lb/>|. 273| 1099 | Audomarense | 20 | 977 Urbano II
+        <lb/>| 1052 | 1099 | Hierosolymitanum | 20| 975 | Urbano II
+        <lb/>| 2014 | 1099 | Romanum III seu Lateranense | 20 | 961 | Urbano VII
+        <lb/>| 136 | 1100 | Anfanum | 20 | 1127 | Paschale II
+        <lb/>| 369 | 1100 | Bertrandi villae Conventus | 20 | 1127 | Paschale II
+        <lb/>| 137 | 1100 | Melphitanum | 20 | 1131 | Paschale II
+        <lb/>| 1682 | 1100 | Pictauense I | 20 | 1118 | Paschale II
+        <lb/>| 2236 | 1100 | Suessionense | 20 | 1162 |Paschale II
+        <lb/>|| 2454 | 1100 | Valentinum | 20 | 1115 | Paschale II
+        <lb/>| 263| 1101 | Atrebatensis Synodus | 20 | 1146 | Paschale II
+        <lb/>| 985 | 1101 | Gerundense | 20 | 1134 | Paschale II
+        <lb/>|. 1353 | 1101 | Mediolanense | 20 | 1146 | Paschale II
+        <lb/>|. 1352 | 1101 | Mediolanense Conventiculum | 20 | 1135 | Paschale II
+        <lb/>| 2015 | 1101 | Romanum seu Lateranense | 20 | 1135 | Paschale II
+        <lb/>| 2551| 1101 | Windleshorense | 20 | 1143 | Paschale II
+        <lb/>| 151| 1102 | Lateranense I | 20 | 147 | Paschale II
+        <lb/>| 1213 | 1102 | Londoniense I | 20 | 1150 |Paschale II
+        <lb/>| 2512 | 1102 | Villaebertrandi Conventus | 20 | 1127 | Paschale II
+        <lb/>| 132] 1103 | Marsiliense | 20 | 1161 |Paschale II
+        <lb/>| 2016 | 1103 | Romanum seu Lateranense | 20 | 1159 | Paschale II
+        <lb/>| 3| 1104 | Balgenciacense | 20 | 1184 | Paschale II
+        <lb/>|o03E)| 1104 | Belgenciacense | 20 | 1184 | Paschale II
+        <lb/>| 9x | 1104 | Fusselense | 20 | 1185 |Paschale II
+        <lb/>|. 1152 | 1104 | Lateranense II | 20 | 1184 | Paschale II
+        <lb/>| 1683 | 1104 | Pictauense | 20 | 1186 | Paschale II
+        <lb/>|. 1740 | 1104 | Ratisponense | 20 | 1186 | Paschale II
+        <lb/>| 2017 | 1104 | Romanum seu Lateranense | 20 | 1183 | Paschale II
+        <lb/>| 2182 | 1104 | Senonense | 20 | 1187 | Paschale II
+        <lb/>| 2372| 1104 | Trecense | 20 | 1179 | Paschale II
+        <lb/>| 895| 1105 | Florentinum | 20 | 1195 | Paschale II
+        <lb/>| 1595| 1105 | Northusense | 20 | 1190 |Paschale II
+        <lb/>| 1606 | 1105 | Parisiense | 20 | 1194 | Paschale II
+        <lb/>| 7| 1105 | Quintilineburgense | 20 | 1195 | Paschale II
+        <lb/>| 1800 | 1105 | Remense | 20 | 1191 |Paschale II
+        <lb/>| am 1105 | Moguntinus conventus | 20 | 1197 |Paschalell
+        <lb/>| 1005 | 1106 | Guastallense | 20 | 1209 | Paschale II
+        <lb/>|. M91 | 1106 | Lexouiense | 20 | 1209 | Paschale II
+        <lb/>|. 1462 | 1106 | Mutinense | 20 | 1205 | Paschale II
+        <lb/>| 1684 | 1106 | Pictauense II | 20 | 1205 | Paschale II 38/64
+      </ab>
+      <pb n="40" facs="conspectus_ratione_tempore_p0040.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>39/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus |Col EEG
+        <lb/>| 2208 | 1107 | ad ponte de Sorga | 20 | 1228 | Paschale II
+        <lb/>| 901 | 1107 | Floriascensis Conventus | 20 | 1215 | Paschale II
+        <lb/>| 1053 | 1107 | Hierosolymitanum | 20 | 1205 | Paschale II
+        <lb/>| 1189 | 1107 | Leftatensis Synodus | 20 | 1225 | Paschale II
+        <lb/>| 1199 | 1107 | Lingonensis Synodus | 20 | 1225 | Paschale II
+        <lb/>| 1214 | 1107 | Londoniense II | 20 | 1228 | Paschale II
+        <lb/>| 1608 | 1107 | Placentina Synodus | 20 | 1225 |Paschale II
+        <lb/>| 2373| 1107 | Trecense | 20 | 1218 | Paschale II
+        <lb/>| 52| 1108 | apud Capi Castellem Synodus | 20 | 1231 | Paschale II
+        <lb/>| 8359 | 1108 | Beneventanum I | 20 | 1231 |Paschale II
+        <lb/>| 1215 | 1108 | Londoniense III | 20 | 1229 |Paschale II
+        <lb/>| 2048 | 1108 | Rotomagense | 20 | 1231 |Paschale II
+        <lb/>|. 1216 | 1109 | Londoniense IV | 20 | 1233 | Paschale II
+        <lb/>| 888 | 1109 | Ferrariense Synodi Duaae | 21 | 7 | Paschale II
+        <lb/>|. 173 | 1109 | Lausdunense | 21 | 1 | Paschale II
+        <lb/>| 1801 | 1109 | Remense | 21 | 5 | Paschale II
+        <lb/>| 597 | 1110 | Claromontanum | 21 | 9 | Pachale II
+        <lb/>| 894| 1110 | Capuanum | 21 | 15 | Paschale II
+        <lb/>| 538 | 1110 | Cariionense | 21 | 13 | Paschale II
+        <lb/>| 763 | 1110 | Constantinopolitana Duo | 21 | 17 | Paschale II
+        <lb/>| 90 | 1110 | Floriascense Floridi | 21 | 10 | Paschale II
+        <lb/>| 154| 1110 | Lateranense III | 21 | 39 | Paschale II
+        <lb/>| 2355 | 1110 | Tolosanum | 21 | 12 | Paschale II
+        <lb/>| 1153 | 1110 | Lateranense | | | Paschale II
+        <lb/>| 1054 | 1111 | Hierosolymitanum | 21 | 47 | Paschale II
+        <lb/>|. 2491 | 1111 | Verulensis Synodus | 21 | 49 | Paschale II
+        <lb/>|o 0A37 | 1112 | Anfanum | 21 | 77 | Paschale II
+        <lb/>| 360 | 1112 | Beneventanum II | 21 | 81 | Paschale II
+        <lb/>| 866 | 1112 | Engolismensis et Vasatensis Synodus | 21 | 73 | Paschale II
+        <lb/>| 1055 | 1112 | Hierosolymitanum | 21 | 71 | Paschale II
+        <lb/>| 155 | 1112 | Lateranense IV | 21 | 49 | Paschale II
+        <lb/>| 180 | 1112 | Remense | 21 | 69 |Paschale II
+        <lb/>| 2531 | 1112 | Vfneacense in Hibernia | 21 | 71 | Paschale II
+        <lb/>| 6| 1112 | Aquense | 26 | 73 | Paschale II
+        <lb/>| 2215 | 1112 | Stampense fictitium | | | Paschale II
+        <lb/>| 54| 1113 | Catalaunensis Synodus | 21 | 87 |Paschale II
+        <lb/>| 1808 | 1113 | Remense | 21 | 83 |Paschale II
+        <lb/>| 2502 | 1113 | Viennense | 21 | 73 | Paschale II
+        <lb/>| 2552| 1113 | Windleshorensis Synodus | 21 | 91 | Paschale II
+        <lb/>| 807| 1114 | apud Cyperanum | 21 | 93 | Paschale II
+        <lb/>| 349 | 1114 | Bellouacense | 21 | 121 | Paschale II
+      </ab>
+      <pb n="41" facs="conspectus_ratione_tempore_p0041.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>40/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus || Col EEG
+        <lb/>| 664 | 1114 | Compostellanum | 21 | 119 | Paschale II
+        <lb/>| 177 | 1114 | Legionense | 21 | — 114 | Paschale II
+        <lb/>| 1573 | 1114 | Palentinum | 21| — 114 | Paschale II
+        <lb/>| 2220 | 1114 | Strigoniensis Synodus | 21 | 97 | Paschale II
+        <lb/>| 2312 | 1114 | Ticinense | 21 | 97 | Paschale II
+        <lb/>| 10 | 1114 | Helenensis Synodus | 21 | 91 | Paschale II
+        <lb/>| 2248 | 1115 | Syriacum | 21 | 139 |Pachale II
+        <lb/>| 1560 | 1115 | Ouetense | 20 | 579 |Paschale II
+        <lb/>| 2237 | 1115 | Suessionense | 20. 127 |Paschale II
+        <lb/>| 54 1115 | Castri Radulphi | 21 | 129 | Paschale II
+        <lb/>| 8575 1115 | Catalaunense | 21 | 135 |Paschale II
+        <lb/>| 618 | 1115 | Coloniense | 21 | 135 |Paschale II
+        <lb/>| 1804 | 1115 | Remense | 21 | 129 |Paschale II
+        <lb/>|| 2377 | 1115 | Trenorcianum | 21 | 139 |Paschale II
+        <lb/>|. 2406 | 1115 | Trojanum | 21 | 139 | Paschale II
+        <lb/>| 619 | 1116 | Coloniense | 21 | 143 | Paschale II
+        <lb/>| 828| 1116 | Diuionense | 21 | 159 |Paschale II
+        <lb/>| 1156 | 1116 | Lateranense V | 21 | 145 | Paschale II
+        <lb/>| 1200 | 1116 | Lingonensis Synodus | 21 | 157 |Paschale II
+        <lb/>| 2018 | 1116 | Romanum seu Lateranense | 21 | 151 | Paschale I
+        <lb/>| 2181 | 1116 | Serberianus Conventus | 21 | 153 |Paschale II
+        <lb/>| 360| 1117 | Beneventanum III | 21 | 161 |Paschale II
+        <lb/>| 2378| 1117 | Trenorcianum | 21 | 161 |Paschale II
+        <lb/>| 918| 1118 | Frideslariense | 21| — 177 |GelasioI
+        <lb/>| 895| 1118 | Capuanum | 21| 175 |Gelasio II
+        <lb/>| 620| 1118 | Coloniense | 21| 175 |Gelasio II
+        <lb/>| 867 | 1118 | Engolismense | 21| 183 |Gelasio II
+        <lb/>| 2049 | 1118 | Rotomagense | 21| 185 |Gelasio II
+        <lb/>| 2356 | 1118 | Tolosanum | 21| 183 |Gelasio II
+        <lb/>| 2581| 1118 | Wormatiense | | | Gelasio II
+        <lb/>| 350| 1119 | Bellouacense | 21 | 259 |Callisto II
+        <lb/>| 39 | 1119 | Beneventanum | 21 | 257 |Callisto II
+        <lb/>| 49 | 1119 | Callisti II Papae Concilia | 21 | 228 |Callisto I1
+        <lb/>| 1805 | 1119 | Remense | 21 | 253 |Callisto II
+        <lb/>| 2050 | 1119 | Rotomagense | 21 | 257 |Callisto II
+        <lb/>| 2357 | 1119 | Tolosanum | 21 | 225 |Callisto II
+        <lb/>| 2508 | 1119 | Viennense | 21 | 187 |Gelasio II
+        <lb/>|. 1493 | 1120 | Neapolitanum in Samaria | 21 | 1145 | Alexandro III
+        <lb/>|. 1494 | 1120 | Neapolitanum | 21 | 261 |Callisto II
+        <lb/>| 2238 | 1120 | Suessionense | 21 | 265 |Callisto II
+        <lb/>| 2019 | 1121 | Romanum seu Lateranense | 20 | 269 | Callisto II
+      </ab>
+      <pb n="42" facs="conspectus_ratione_tempore_p0042.png"/>
+      <ab type="column" n="1">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+        <lb/>| | A.D. Concilium seu Synodum Tomus ||Col EEG
+        <lb/>|. 1725 | 1121 |Quintilineburgensis Conventus | 21 | 265 |Callisto II
+        <lb/>| 989 | 1122 |Glocestriensis Synodus | 21 | 277 |Callisto II
+        <lb/>| 2020 | 1122 | Romanum I seu Lateranense | 21 | 271 | Callisto II
+        <lb/>| 2582 | 1122 | Wormatiensis Conventus | | | Callsito II
+        <lb/>|| 391 | 1123 | Bituricense | 21 | 303 |Callisto II
+        <lb/>| 157| 1123 | Lateranense I Generale IX | 21 | 227 |Callisto II
+        <lb/>| 2021 | 1123 | Romanum II seu Lateranense | 21 | 303 | Callisto II
+        <lb/>| 995| 1123 | Gradense | 21 | 771 |Calllisto II
+        <lb/>| 350| 1124 | Bellouacense | 21 | 305 |Callisto II
+        <lb/>| 32| 1124 | Besuntimun | 21 | 325 |Callisto II
+        <lb/>| 535| 1124 |Carnotense | 21 | 305 |Callisto II
+        <lb/>| 598| 1124 |Claromontanum | 21 | 305 |Callisto II
+        <lb/>| 2358 | 1124 | Tolosanum | 21 | 303 |Callisto II
+        <lb/>| 2504 | 1124 | Viennense | 21 | 317 |Callisto II
+        <lb/>| 955 | 1124 | Gallicana Quatuor | 21 | 305 |Honorio II
+        <lb/>| 2066 | 1124 | Roxburgense | 21 | 327 |Honorio II
+        <lb/>| 0217 | 1125 | Londoniense I | 21 | 327 |Honorio II
+        <lb/>| 1286 | 1125 | Lugdunense | 21 | 335 |Honorio Il
+        <lb/>| 122| 1125 | Moguntinum | 21 | 341 | Honorio II
+        <lb/>| 240 | 1126 | Argentinensis Conventus | 21 | 347 | Honorio II
+        <lb/>| 336 | 1126 | Barcinonensia Concilia | 21 | 341 | Honorio II
+        <lb/>| 2022 | 1126 | Romanum seu Lateranense | 21 | 343 | Honorio II
+        <lb/>| 1218 | 1127 | Londoniense II | 21 | 353 |Honorio HI
+        <lb/>| 1465 | 1127 | Namnetense | 21 | 350 |Honorio ll
+        <lb/>| 2023 | 1127 | Romanum seu Lateranense | 21 | 349 | Honorio II
+        <lb/>| 2365 | 1127 | Torcellense | 21 | 347 | Honorio II
+        <lb/>|. 2407 | 1127 | Trojanum | 21 | 358 |Honorio II
+        <lb/>| 2585 | 1127 | Wurzeburgense | | | Honorio II
+        <lb/>| 1756 | 1128 | Rauennatense | 21 | 375 | Honorio I
+        <lb/>| 264 | 1128 | Atrebatense | 21 | 371 | Honorio II
+        <lb/>| 8576| 1128 | Catalaunense | 21 | 337 |Honorio Il
+        <lb/>| 881| 1128 | Dolense | 21 | 377 |Honorio II
+        <lb/>| 1585 | 1128 | Papiense | 21 | 373 |Honorio II
+        <lb/>| 2051 | 1128 | Rotomagense | 21 | 375 |Honorio ll
+        <lb/>| 2374 | 1128 | Trecense seu Tricassinum | 21 | 358 | Honorio II
+        <lb/>| 1078 | 1129 | Ilerdense | 23 | 205 |720
+        <lb/>| 1574 | 1129 | Palentinum | 21 | 386 |Honorio II
+        <lb/>| 305| 1129 | Aurelianense | 21 | 387 |Honorio II
+        <lb/>|. 1219 | 1129 | Londoniense III | 21 | 383 | Honorio II
+        <lb/>| 1607 | 1129 | Parisiense | 21| 379 | Honorio II
+        <lb/>| 2359 | 1129 | Tolosanum | | | Honorio II 41/64
+      </ab>
+      <pb n="43" facs="conspectus_ratione_tempore_p0043.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>42/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus Col EEG
+        <lb/>|. 1378 | 1130 | Melphitanum | 21 | 445 |Innocen tio II
+        <lb/>|. 129 | 1130 | Aniciense | 21 | 436 | Innocentio II
+        <lb/>| 599 | 1130 | Claromontanum | 21 | 437 | Innocentio II
+        <lb/>| 1022 | 1130 | Herbipolense | 21 | 443 | Innocentio II
+        <lb/>| 11 | 1130 |in S. Aegidii villa | 21 | 445 |Innocentio II
+        <lb/>| 1095 | 1130 |lotrense | 21 | 445 Innocentio II
+        <lb/>| 1806 | 1130 | Remense | 21 | 443 |Innocentio II
+        <lb/>| 2216 | 1130 | Stampense | 21 | 441 | Innocentio IH
+        <lb/>| 1186 | 1131 | Leodiense | 21 | 473 | Innocentio II
+        <lb/>| 123 | 1131 | Moguntinum | 21 | 477 |Innocentio II
+        <lb/>| 1807 | 1131 | Remense | 21 | 453 |Innocentio II
+        <lb/>| 187 | 1132 | Leodiense | 21 | 767 |Eugenio III
+        <lb/>| 6| 1132 | Coloniense | 21 | 479 | Innocentio II
+        <lb/>| 802 | 1132 | Creissanus Conventus | 21 | 481 | Innocentio II
+        <lb/>| 1699 | 1132 | Placentinum | 21 | 479 |Innocentio II
+        <lb/>| 1516 | 1133 | Northamptoniense | 21 | 497 | Innocentio II
+        <lb/>| 1718 | 1133 | Prouinciale | 21 | 488 | Innocentio II
+        <lb/>| MA | 1134 | Montispessulani | 21 | 495 Innocentio II
+        <lb/>| 1689 | 1134 | Pisanum | 21 | 485 |Innocentio II
+        <lb/>| ABl | 1134 | Narbonense | 20 | 731 |Urbanoll
+        <lb/>| 219| 1135 | apud Ardeam | 21 | 499 Innocentio II
+        <lb/>| 178| 1135 | Legionense | 21 | 497 Innocentio II
+        <lb/>|| 1354 | 1135 | Mediolanense | 21 | 499 |Innocentio II
+        <lb/>| 169 | 1136 | Antiochenum | 21 | 503 | Innocentio II
+        <lb/>| 446 | 1136 | Burdegalense | 21 | 503 |Innocentio II
+        <lb/>| 1056 | 1136 | Hierosolymitanum | 21 | 505 | Innocentio II
+        <lb/>| 2459 | 1137 | Vallisoletanum | 21 | 507 |Innocentio II
+        <lb/>| 8622 | 1138 | Coloniense | 21 | 519 |Innocentio II
+        <lb/>|. 1107 | 1138 | Karleolense | 21 | 519 |Innocentio II
+        <lb/>|. 1220 | 1138 | Londoniense I | 21 | 507 |Innocentio II
+        <lb/>| 2544 | 1138 | Weticensis Synodus | 21 | 521 |Innocentio II
+        <lb/>| 896 | 1139 | Florentina Synodus | 21 | 549 Innocentio II
+        <lb/>| 1158 | 1139 | Lateranense II Generale X | 21 | 523 | Innocentio II
+        <lb/>| 2560 | 1139 | Wintoniense I | 21 | 545 Innocentio II
+        <lb/>| 764 | 1140 | Constantinopolitanum | 21 | 551 | Innocentio II
+        <lb/>| 1808 | 1140 | Remense seu Senonense | 21 | 573 | Innocentio II
+        <lb/>| 2163 | 1140 | Senonense | 21 | 559 Innocentio II
+        <lb/>| 2385 | 1140 | Treuirense | 21 | 551 | Innocentio II
+        <lb/>|. 2492 | 1140 | Verulensis Synodus | | | Innocentio II
+        <lb/>| 1221 | 1141 | Londoniense | 21 | 571 |Innocentio II
+        <lb/>| 1772 | 1141 | Regiensis Synodus | 21 | 569 |Innocentio II
+      </ab>
+      <pb n="44" facs="conspectus_ratione_tempore_p0044.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>43/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+        <lb/>| Id | A.D Concilium seu Synodum Tomus Col EEG
+        <lb/>| 2024 | 1141 | Romanum seu Lateranense | 21 | 619 | Innocentio II
+        <lb/>| 2505 | 1141 | Viennense | 21 | 571 |Innocentio II
+        <lb/>|| 170 | 1142 | Antiochenum | 21 | 577 | Innocentio II
+        <lb/>| 1057 | 1142 | Hierosolymitanum | 21 | 583 |Innocentio II
+        <lb/>| 1163 | 1142 | Latiniacense | 21 | 581 |Innocentio II
+        <lb/>| 2537 | 1142 | Westmonasteriense | 21 | 579 | Innocentio II
+        <lb/>| 2561 | 1142 | Wintoniense II | 21 | 573 |Innocentio II
+        <lb/>| 986 | 1143 | Gerundensis Conventus | 21 | 603 | Coelestino I
+        <lb/>| 766 | 1143 | Constantinopolitana Synodus | 21 | 597 | Coelestino II
+        <lb/>| 2M 1143 | Moguntinum | 21| 595 |Coelestino II
+        <lb/>| 2562| 1143 | Wintoniense | 21 | 597 |Coelestino II
+        <lb/>| 765 | 1143 | Constantinopolitanum | 21 | 583 | Innocentio II
+        <lb/>|. 1194 | 1143 | Lincolniense | 21| 603 | Innocentio II
+        <lb/>| 1222 | 1143 | Londoniense | | | Innocentio II
+        <lb/>| 2514 | 1144 | Vindeforensis Conventus | 22 | 493 |Lucio II
+        <lb/>| 392 | 1145 | Bituricensis Conventus | 21 | 691 |Eugenio III
+        <lb/>| 536 | 1146 | Carnotense | 21 | 697 |Eugenio III
+        <lb/>| 95! 1146 | Fulginatense | 21 | 695 | Eugenio III
+        <lb/>| 1012 | 1146 | Hallense | 21 | 701 |Eugenio III
+        <lb/>| 1169 | 1146 | Laudunensis Conventus | 21 | 697 | Eugenio IH
+        <lb/>| 2255 | 1146 | Tarraconense | 21 | 699 | Eugenio III
+        <lb/>| 244 | 1146 | Turritanum | 21 | 691 | Eugenio III
+        <lb/>| 2517 | 1146 | Vizeliacum | 21 | 691 | Eugenio III
+        <lb/>| 767 | 1147 | Constantinopolitanum | 21 | 701 |Eugenio III
+        <lb/>| 976| 1147 | Germanicum | 21 | 711 | Eugenio III
+        <lb/>| 1608 | 1147 | Parisiense | 21 | 707 |Eugenio III
+        <lb/>| 2217 | 1147 | Stampensis Conventus | 21 | 707 |Eugenio III
+        <lb/>| 1195 | 1148 | Lincopense | 21 | 743 |Eugenio III
+        <lb/>| 1321 | 1148 | Marsicanus conventus | 21 | 745 | Eugenio Il
+        <lb/>| 1809 | 1148 | Remense | 21 | 711 |Eugenio III
+        <lb/>| 2386 | 1148 | Treuirense | 21 | 737 |Eugenio III
+        <lb/>| 883 | 1149 | Erfordiense | 21 | 749 |Eugenio III
+        <lb/>| 1575 | 1150 | Palentinus Conventus | 21 | 711 | Eugenio IH
+        <lb/>| 2076 | 1150 |Salisburgensia Duo | 22 | 122 |Eugenio III
+        <lb/>| 325 | 1151 | Balgenciacense | 21 | 751 | Eugenio II
+        <lb/>| 1081 | 1151 | Hibernicum | 21 | 767 | Eugenio III
+        <lb/>| 123| 1151 | Londoniense | 21 | 749 |Eugenio III
+        <lb/>| 1113 | 1152 | apud Kenanain Synodus | 21 | 767 | Eugenio Il
+        <lb/>| 265| 1152 | Atrebatense | 21 | 769 | Eugenio III
+        <lb/>| 823| 1152 | Coloniense | 21 | 763 |Eugenio III
+        <lb/>| 1395 | 1152 | Metense | 21 | 761 |Eugenio III
+      </ab>
+      <pb n="45" facs="conspectus_ratione_tempore_p0045.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>44/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus |Col EEG
+        <lb/>||| 2474 | 1152 | Venetum | 21| 754 |Eugenio III
+        <lb/>| 2518 | 1152 | Vimentis Conventus | 21 | 765 |Eugenio III
+        <lb/>|. 1224 | 1154 | Londoniense | 21 | 785 | Anastasio IV
+        <lb/>|. 1453 | 1154 | ad Moretum | 21 | 830 Hadriano IV
+        <lb/>| 1539 | 1154 | Nugaroliense | 21| 785 | Hadriano IV
+        <lb/>[0A | 1155 | Burguliense | 21 | 833 | Hadriano IV
+        <lb/>| 768 | 1155 | Constantinopolitanum | 21 | 883 | Hadriano IV
+        <lb/>| 2239 | 1155 | Suessionense | 21 | 857 | Hadriano IV
+        <lb/>| 769 | 1156 | Constantinopolitanum | 21 | 837 | Hadriano IV
+        <lb/>| 250| 1157 | Arulensis Conventus | 21 | 857 | Hadriano IV
+        <lb/>| 888 | 1157 | Cicestrense | 21 | 849 | Hadriano IV
+        <lb/>| 770 | 1157 | Constantinopolitana Synodus | 21 | 839 | Hadriano IV
+        <lb/>| 1517 | 1157 | Northamptoniense | 21 | 859 | Hadriano IV
+        <lb/>| 1810 | 1157 | Remense | 21 | 843 Hadriano IV
+        <lb/>| 76 | 1158 | Alterfordiae Synodus | 21 | 861 Hadriano IV
+        <lb/>| 1006 | 1158 | Guaterfordiense | 21| 861 Hadriano IV
+        <lb/>| 811 | 1158 | Remensis Conventus | 21 | 863 Hadriano IV
+        <lb/>| 202 | 1158 | Roscomaniense | 21 | 863 | Hadriano IV
+        <lb/>| 125| 1159 | Moguntinum | 21 | 1111 | Alexandro II
+        <lb/>| 86 | 1160 | Anagninum | 21 | 1149 | Alexandro III
+        <lb/>| 94| 1160 | Andegauense | 21 | 1149 | Alexandro III
+        <lb/>| 803 | 1160 | Cremonense Concilaibulum | 21 | 1149 | Alexandro IH
+        <lb/>| 1586 | 1160 | Papiense Conciliabulum | 21 | 1111 | Alexandro III
+        <lb/>| 1562 | 1160 | Oxoniense | 22 | 1147 | Alexandro III
+        <lb/>| 93| 1160 | Frisacense | 26 | 1143 | Alexandro III
+        <lb/>|. 1492 | 1160 | Nazarenum | 26 | 733 Urbano VI
+        <lb/>| 352| 1161 | Bellouacense | 21 | 1155 | Alexandro III
+        <lb/>|. 1166 | 1161 | Laudense Conciliabulum | 21 | 1155 | Alexandro III
+        <lb/>|. 1537 | 1161 | Noui Mercatus | 21 | 1153 | Alexandro III
+        <lb/>| 2067 | 1161 | Ruthenense | 21 | 1153 | Alexandro III
+        <lb/>| 2360 | 1161 | Tolosanum | 21 | 1155 | Alexandro III
+        <lb/>| 219 | 1162 | ad Saonam Conventus | 21 | 1161 | Alexandro II
+        <lb/>| 601| 1162 | Cleonadense | 21 | 1167 | Alexandro III
+        <lb/>| 125| 1162 | Londoniense | 21 | 1159 | Alexandro III
+        <lb/>| 1445 | 1162 | Montispessulani | 21 | 1159 | Alexandro III
+        <lb/>| 2432 | 1163 | Turonense | 21 | 1167 | Alexandro III
+        <lb/>| 594 | 1164 | Clarendonense Conciliabulum | 21 | 1187 | Alexandro IH
+        <lb/>| 956 | 1164 | Gallicanus Conventus | 21 | 1201 | Alexandro III
+        <lb/>| 1518 | 1164 | Northamptoniense | 21 | 1195 | Alexandro III
+        <lb/>| 1519 | 1164 | Northamptoniense Conciliabulum | 21 | 1203 | Alexandro IH
+        <lb/>| 1812 | 1164 | Remense | 21 | 1201 | Alexandro III
+      </ab>
+      <pb n="46" facs="conspectus_ratione_tempore_p0046.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>45/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D Concilium seu Synodum Tomus |Col EEG
+        <lb/>| 2506 | 1164 | Viennense | 21 | 1201 | Alexandro III
+        <lb/>| 2164 | 1165 | Senonense | 21 | 1211 | Alexandro III
+        <lb/>| 2564 | 1165 | apud Wodestoch | 22 | 144 | Alexandro III
+        <lb/>| 1023 | 1166 | Herbipolense Conciliabulum | 21 | 1213 | Alexandro III
+        <lb/>| 582 | 1166 | Cenomanensis Conventus | 22 | 32 | Alexandro II
+        <lb/>| 771 | 1166 | Constantinopolitanum | 22 | 2 | Alexandro IH
+        <lb/>| 772 | 1166 | Constantinopolitanum Conciliabulum | 22 | 12 | Alexandro IH
+        <lb/>| 6| 1167 | Anglicanum Conciliabulum | 21 | 22 | Alexandro III
+        <lb/>| 587 | 1167 | Chinonensis Conventus | 22 | 6 | Alexandro III
+        <lb/>| 773 | 1168 | Constantinopolitanum | 22 | 32 | Alexandro IH
+        <lb/>| 159 | 1168 | Lateranense | 22 | 34 | Alexandro III
+        <lb/>| 156 1169 | Norwicensis Synodus | 21 | 38 | Alexandro III
+        <lb/>| 2221| 1169 | Strigoniensis Synodus | 22 | 36 | Alexandro III
+        <lb/>| 83 | 1170 | ad S. Amantii Buxensi Conventus | 22 | 121 | Alexandro III
+        <lb/>|. 449 | 1170 | Buxiensis Conventus | 22 | 121 | Alexandro III
+        <lb/>| 868 | 1170 | Engolismense | 22 | 122 | Alexandro IH
+        <lb/>| 1609 | 1170 | Parisiense | 22 | 120 | Alexandro III
+        <lb/>| I| 1171 | Ardmachiense | 22 | 123 | Alexandro III
+        <lb/>| 7| 1171 | Constantinopolitanum | 22 | 127 | Alexandro III
+        <lb/>| 2077| 1171 | Salisburgense | 22 | 1104 | Alexandro III
+        <lb/>| 565| 1172 | Cassiliense | 20 | 132 | Alexandro III
+        <lb/>| 1| 1172 | Abricantense | 23 | 136 | Alexandro III
+        <lb/>| 44| 1173 | Cadomense | 22 | 141 | Alexandro III
+        <lb/>| 2538 | 1173 | Westmonasteriense | 23 | 142 | Alexandro II
+        <lb/>| 1013 | 1175 | Hallensis Synodus | 22 | 154 | Alexandro IH
+        <lb/>|. 1226 | 1175 | Londoniense | 22 | 146 | Alexandro III
+        <lb/>| 2093 | 1175 | Salmanticense | 22 | 590 | Alexandro III
+        <lb/>| 2553 | 1175 | Windleshorense | 22 | 156 | Alexandro III
+        <lb/>| 1520 | 1176 | Northamptoniense | 21 | 156 | Alexandro IH
+        <lb/>|. 833| 1176 | Dublinense | 22 | 167 | Alexandro III
+        <lb/>| 1014 | 1176 | Hallense | 22 | 168 | Alexandro III
+        <lb/>| 1769 | 1176 | Redonense | 22 | 169 | Alexandro III
+        <lb/>| 2539 | 1176 | Westmonasteriense | 22 | 158 | Alexandro II
+        <lb/>| 775 | 1177 | Constantinopolitana Synodus | 22 | 207 | Alexandro III
+        <lb/>| A9 | 1177 | Northamptoniense | 22 | 170 | Alexandro III
+        <lb/>| 2132 | 1177 | Scoticum | 22 | 173 | Alexandro III
+        <lb/>| 2475 | 1177 | Venetum | 22 | 174 | Alexandro III
+        <lb/>| 2540 | 1177 | Westmonasteriense seu Londinense | 22 | 172 | Alexandro III
+        <lb/>| 2281| 1177 | Tarsense | 23 | 198 | Alexandro III
+        <lb/>| 1073 | 1178 | Hohenauiense | 22 | 208 | Alexandro III
+        <lb/>| 1160 | 1179 | Lateranense III Generale XI | 22 | 210 | Alexandro II
+      </ab>
+      <ab type="block" rend="full-width">
+        <lb/>Excerpta ex «Documenta Catholica Omnia»
+      </ab>
+      <pb n="47" facs="conspectus_ratione_tempore_p0047.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>46/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D Concilium seu Synodum Tomus Col EEG
+        <lb/>| 1185 | 1180 | Lemouicense | 22 | 468 | Alexandro III
+        <lb/>| 2256 | 1180 | Tarraconense | 22 | 471 | Alexandro III
+        <lb/>| 186 | 1181 | Aquileiense | 22 | 472 | Alexandro III
+        <lb/>|| 475 | 1181 | Cadomense | 22 | 484 |Lucio III
+        <lb/>|. 1307 | 1181 | apud Malebergiam | 27 | 484 |Lucio III
+        <lb/>EEETA 1183 | Anglicanum Synodus | 22 | 485 |Lucioll
+        <lb/>| 8M | 1183 | Dublinense | 22 | 485 |Lucio lI
+        <lb/>| 187 | 1184 | Aquileiense | 2| 492 |Lucio lI
+        <lb/>| 2490 | 1184 | Veronense | 22 | 488 |Lucio lI
+        <lb/>| 1227 | 1185 | Londoniense conventus | 22 | 494 | Lucio II
+        <lb/>|. 1456 | 1186 | Mosomense | 22 | 509 Urbano Il
+        <lb/>| 869 | 1186 | apud Enogenesham | 22 | 512 | Urbano IH
+        <lb/>| 776 | 1186 | Constantinopolitanum | 22 | 504 | Urbano IH
+        <lb/>|. 1032 | 1186 | Hibernicum | 22 | 524 | Urbano III
+        <lb/>| d | 1186 | Karrofense | 22 | 509 | Urbano III
+        <lb/>| 1610 | 1186 | Parisiense | 22 | 508 |Urbano III
+        <lb/>|. 1644 | 1187 | Parmense | 22 | 537 |Gregorio VII
+        <lb/>| 146 | 1187 | Moguntinus conventus | 22 | 583 |Gregorio VIII
+        <lb/>| 8| 1188 | Anglicanum | 22 | 577 |Clemente III
+        <lb/>| 583 | 1188 | Cenomanensis Conventus | 22 | 576 | Clemente II
+        <lb/>| 987 | 1188 | Gisortianus Conventus | 22 | 574 |Clemente III
+        <lb/>|o 127| 1188 | Lanciciense | 22 | 581 |Clemente III
+        <lb/>| 1611 | 1188 | Parisiense | 22 | 588 |Clemente III
+        <lb/>| 508| 1189 | Cantuariense | 22 | 582 |Clemente III
+        <lb/>| 801| 1189 | Cracouiense | 22 | 582 |Clemente III
+        <lb/>| 1688 | 1189 | Pippewellense | 22| 528 |Clemente III
+        <lb/>| 2052 | 1189 | Rotomagense | 22 | 590 |Clemente III
+        <lb/>|. M9| 1190 | Anglicanum | 22 | 592 |Clemente III
+        <lb/>| 2541 | 1190 | Westmonasteriensia Duo | 22 | 591 | Clemente III
+        <lb/>| 2094 | 1190 | Salmanticense | 25 | 297 | Clemente III
+        <lb/>| 2092 | 1190 |Salisburgense | 22 | 145 |Innocentio VIII
+        <lb/>| 128 | 1191 | Londoniense | 22 | 646 |Coelestino III
+        <lb/>| 504| 1193 | Cantuariense | 22 | 651 |Coelestino III
+        <lb/>| 1446 | 1195 | Montispessulani | 22 | 668 | Clemente III
+        <lb/>| 88| 1195 | Eboracense | 22 | 652 |Coelestino III
+        <lb/>| 913 | 1195 | Francofordensis Conventus | 22 | 665 | Coelestino IH
+        <lb/>| 1813 | 1195 | Remense Conciliabulum | 22 | 667 |Coelestino III
+        <lb/>| 1612 | 1196 | Parisiense | 22 | 672 |Coelestino III
+        <lb/>| 140 | 1197 | Antibarense | 22 | 706 |Coelestino III
+        <lb/>| 919 | 1197 | Frideslariense | 22 | 705 |Coelestino III
+        <lb/>|. 1128 | 1197 | Lanciciense | 22 | 673 |Coelestino III
+      </ab>
+      <pb n="48" facs="conspectus_ratione_tempore_p0048.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+        <lb/>47/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus ||Col EEG
+        <lb/>| 2165 | 1198 | Senonense | 22 | 689 Innocentio III
+        <lb/>| 813| 1199 | Dalmatiae ac Dioeliae | 22 | 700 |Innocentio III
+        <lb/>| 829 | 1199 | Diuionense | 22 | 708 |Innocentio III
+        <lb/>| 2507 | 1199 | Viennense | 22 | 708 | Innocentio III
+        <lb/>|. 1229 | 1200 | Londoniense | 22| 714 |Innocentio III
+        <lb/>| 1513 | 1200 | Nigellense seu Niuigellense | 22 | 722 | Innocentio Il
+        <lb/>| 2240 | 1201 | Suessionense | 22 | 738 |Innocentio II
+        <lb/>| 849 | 1201 | Eboracense seu Scoticum | 22 | 743 | Innocentio II
+        <lb/>| 1613 | 1201 | Parisiense | 22 | 740 |Innocentio III
+        <lb/>| 1661 | 1201 |Perthusanum | 22 | 740 |Innocentio III
+        <lb/>| 2133 | 1201 |Scoticum | 22 | 744 |Innocentio III
+        <lb/>| 1367 | 1204 | Meldense | 22 | 746 |Innocentio III
+        <lb/>| a7 | 1205 | Antiochenum | 22 | 749 |Innocentio III
+        <lb/>| 1118 | 1206 | Lambethense | 22 | 752 | Innocentio II
+        <lb/>|| 1732 | 1206 | Radingense | 23 | 753 |Innocentio III
+        <lb/>|. 1482 | 1207 | Narbonense | 21| 497 |Innocentio II
+        <lb/>| 1230 | 1207 | Londoniense | 22 | 758 |Innocentio III
+        <lb/>[0147 | 1207 | Montispessulani | 22 | 776 |Innocentio III
+        <lb/>| 2182 | 1208 | ad S. Seuerum in capit. Gasconide | 22 | 758 | Innocentio Hi
+        <lb/>| 1008 | 1208 |apud vallem Guidonis | 22 | 758 |Innocentio III
+        <lb/>| 220| 1208 | Ardeatrinum in Sardinia | 22 | 756 |Innocentio III
+        <lb/>| 166 | 1208 | Perthusanum | 22 | 758 |Innocentio III
+        <lb/>[027 | 1209 | Aueinonense | 22 | 784 |Innocentio III
+        <lb/>|o 148 | 1209 | Montiliense | 22 | 768 |Innocentio III
+        <lb/>| 1614 | 1209 | Parisiense | 22 | 807 |Innocentio III
+        <lb/>|. 233| 1210 | Arelatense | 22 | 816 |Innocentio III
+        <lb/>|. 278 | 1210 | Aueinonense | 22 | 808 |Innocentio III
+        <lb/>| 992 | 1210 | Gnesnae in Polonia | 22 | 797 | Innocentio II
+        <lb/>| 12 | 1210 |in S. Aegidii villa | 22 | 812 |Innocentio III
+        <lb/>| 112 | 1210 | Kelmoellocense | 22 | 817 |Innocentio III
+        <lb/>| 1483 | 1210 | Narbonense | 22 | 754 | Innocentio III
+        <lb/>| 2025 | 1210 | Romanum seu Lateranense | 22 | 814 | Innocentio II
+        <lb/>| 2053 | 1210 | Rotomagense | 22 | 814 |Innocentio III
+        <lb/>| 192 1211 | Northamptoniense | 22 | 817 |Innocentio III
+        <lb/>| m4 1212 | Apamiensis Conventus | 22 | 856 |Innocentio III
+        <lb/>| 1615 | 1212 | Parisiense | 22 | 818 |Innocentio III
+        <lb/>| 2465 | 1213 | Vaurense | 20 | 864 |Innocentio III
+        <lb/>| 45 | 1213 | ad S. Albanum in Anglia | 22 | 897 |Innocentio III
+        <lb/>|. 393 | 1213 | Bituricense | 22 | 891 |Innocentio III
+        <lb/>|. 1165 | 1213 | Lauauiense | 22 | 864 |Innocentio III
+        <lb/>|. 1459 | 1213 | Murellanum seu Murellum | 22 | 894 | Innocentio III
+      </ab>
+      <pb n="49" facs="conspectus_ratione_tempore_p0049.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>48/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus Col EEG
+        <lb/>|. 394 | 1214 | Bituricense | 22 | 932 Innocentio III
+        <lb/>| 84 | 1214 | Dunstapliense | 22 | 896 Innocentio III
+        <lb/>| 1231 | 1214 | Londoniense | 22 | 934 Innocentio III
+        <lb/>| | 395| 1215 | Bituricense | 22 | 593 Innocentio III
+        <lb/>|. 161 | 1215 | Lateranense IV Generale XII | 22 | 953 Innocentio III
+        <lb/>| 148 | 1215 | Montispessulani | 22 | 936 |Innocentio III
+        <lb/>| 184 | 1215 | Rigense | 22 | 593 |Innocentio III
+        <lb/>| 2078 | 1216 | Salisburgense | 22 | 1132 | Alexandro III
+        <lb/>| 42:| 1216 | Bristoliense | 22 | 1085 | Honorio III
+        <lb/>| 963| 1216 | Genuense | 23 | 1086 | Honorio III
+        <lb/>| 188 | 1216 | Aquileiense | 22 | 1036 |Innocentio III
+        <lb/>| A3 | 1216 | Melodunense | 23 | 1088 Innocentio III
+        <lb/>| 2125 | 1217 | Sarumentis Synodus | 23 | 1103 | Honorio III
+        <lb/>| 2079 | 1219 | Salisburgense | 24 | — 135 | Honorio III
+        <lb/>|. 1701 | 1219 | Polonicum | | | Honorio III
+        <lb/>| 2402 | 1219 | Tridentina Synodus | 24 | 321 | HonorioIII
+        <lb/>| 1000 | 1220 | Graecorum incerti loci | 22 | 1138 | Honorio IH
+        <lb/>| 2026 | 1220 | Romanum seu Lateranense | 22 | 1137 | Honorio III
+        <lb/>| 505| 1221 | Cantuariense | 22 | 1147 | Honorio III
+        <lb/>| 130| 1222 | Aniciense | 22 | 1193 | Honorio III
+        <lb/>| 84| 1222 | Coloniense | 22 | 1181 | Honorio III
+        <lb/>| 1507 | 1222 | Nicaenum Graecorum Schismaticorum seu Constantinopolitanum | 22 | 1181 | Honorio IH
+        <lb/>| 1663 | 1222 | Perthusanum | 22 | 1147 | Honorio III
+        <lb/>| 2206 | 1222 | Sleuicense | 22 | 1198 | Honorio III
+        <lb/>| 1563 | 1222 | Oxoniense | 23 | 550 | Honorio III
+        <lb/>| 884| 1223 | Erfordiense | 22 | 1205 | Honorio III
+        <lb/>| 1616 | 1223 | Parisiense | 22 | 1202 | Honorio III
+        <lb/>| 2054 | 1223 | Rotomagense | 23 | 1198 | Honorio III
+        <lb/>| 1059 | 1224 | Hildeseimensis Synodus | 22 | 1212 | Honorio III
+        <lb/>|. 1449 | 1224 | Montispessulani | 22 | 1206 | Honorio III
+        <lb/>|| 1617 | 1224 | Parisiensia Duo | 22 | 1201 | Honorio III
+        <lb/>| 185| 1224 | Rigense | 22 | 1206 | Honorio III
+        <lb/>| 2457 | 1224 | Vallis coloris | 22 | 1210 | Honorio III
+        <lb/>| 396 | 1225 | Bituricense | 22 | 1214 | Honorio III
+        <lb/>| 1| 1225 | Londoniense | 22 | 1220 | Honorio III
+        <lb/>| 1372] 1225 | Melodunense | 22 | 1214 | Honorio III
+        <lb/>| 1618 | 1225 | Parisiensia Duo | 22 | 1212 | Honorio III
+        <lb/>| 2134 | 1225 | Scoticum | 22 | 1221 | Honorio III
+        <lb/>| 2166 | 1225 | Senonense | 22 | 1212 | Honorio IH
+        <lb/>| 625 | 1225 | Coloniense | 23 | 1 | Honorio III
+        <lb/>|| 97 | 1225 | Germanicum | 23 | 2 | Honorio III
+      </ab>
+      <pb n="50" facs="conspectus_ratione_tempore_p0050.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>49/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus ||Col EEG
+        <lb/>| 804| 1226 | Cremonense | 23 | 12 |Honorio III
+        <lb/>| 928 | 1226 | Fuxense | 23 | 18 |Honorio III
+        <lb/>| 1188 | 1226 | Leodiense | 23 | 12 |Honorio III
+        <lb/>| 1233 | 1226 | Londoniense | 23 | 16 | Honorio III
+        <lb/>| 1619 | 1226 | Parisiensia Duo | 23 | 10 | Honorio III
+        <lb/>| 2542 | 1226 | Westmonasteriense | 23 | 18 | Honorio II
+        <lb/>| 2387 | 1227 | Treuirense | 23 | 26 |Gregorio IX
+        <lb/>| M8 1227 | Narbonense | 22 | 813 |Innocentio III
+        <lb/>|. 342| 1228 | Bassegiensis Conventus | 23 | 163 |Gregorio IX
+        <lb/>| 397 | 1228 | Bituricense | 23 | 192 Gregorio IX
+        <lb/>| 1620 | 1228 | Parisiensis Conventus | 23 | 163 |Gregorio IX
+        <lb/>| 2027 | 1228 | Romanum I seu Lateranense | 23 | 162 | Gregorio IX
+        <lb/>| 1368 | 1228 | Meldensis conventus | 23 | 163 |Gregorio XI
+        <lb/>| 217 | 1229 | Arausicanum C1842 | 23 | 205 |Gregorio IX
+        <lb/>| 1001 | 1229 | Graecorum Schismaticorum | 23 | 175 | Gregorio IX
+        <lb/>| 2361 | 1229 | Tolosanum | 23 | 192 Gregorio IX
+        <lb/>| 2418 | 1229 | Turiasonense | 23 | 205 |Gregorio IX
+        <lb/>| 2055 | 1230 | Rotomagense | 23 | 214 | Gregorio IX
+        <lb/>| 2257 | 1230 | Tarraconense | 23 | 213 |Gregorio IX
+        <lb/>| 0567| 1231 | Castri Gonterii | 23 | 224 Gregorio IX
+        <lb/>| 124 | 1231 | Londoniense | 23 | 242 Gregorio IX
+        <lb/>| 1814 | 1231 | Remense | 23 | 228 Gregorio IX
+        <lb/>| 2388 | 1231 | Treuirenses Synodi | 23 | 241 |Gregorio IX
+        <lb/>| 100 | 1232 | Graecorum | 23 | 246 Gregorio IX
+        <lb/>| 70| 1232 | Laudunense | 23 | 250 Gregorio IX
+        <lb/>| 1373 | 1232 | Melodunensis conventus | 23 | 264 | Gregorio IX
+        <lb/>|. 1534 | 1232 | Nouiomense | 23 | 250 |Gregorio IX
+        <lb/>|. 1726 | 1232 |S. Quintini Duo | 23 | 250 |Gregorio IX
+        <lb/>| 377 | 1233 | Londoniense Arianorum Conciliabulum | 23 | 270 | Gregorio IX
+        <lb/>|. 1428 | 1233 | Moguntinum | 23 | 327 Gregorio IX
+        <lb/>[0127 | 1233 | Moguntinus conventus | 23 | 322 Gregorio IX
+        <lb/>| 1548 | 1233 | Nynphacense in Bitynia | 23 | 278 Gregorio IX
+        <lb/>|| 234 | 1234 | Arelatense | 23 | 336 |Gregorio IX
+        <lb/>| 914 | 1234 | Francofordense | 23 | 333 | Gregorio IX
+        <lb/>| 2028 | 1234 | Romanum II seu Lateranense | 23 | 344 | Gregorio IX
+        <lb/>| 2212 | 1234 | Spoletanum ( quod Romanum falso dicitur) | 23 | 343 | Gregorio IX
+        <lb/>| 2258 | 1234 | Tarraconense | 23 | 330 | Gregorio IX
+        <lb/>| 652| 1235 | Compendiense | 23 | 368 Gregorio IX
+        <lb/>| 1003 | 1235 | Graecorum in Oriente | 23 | 406 |Gregorio IX
+        <lb/>|. 1429 | 1235 | Moguntinum Conciliabulum | 23 | 344 |Gregorio IX
+        <lb/>| 1815 | 1235 | Remense | 23 | 365 Gregorio IX
+      </ab>
+      <pb n="51" facs="conspectus_ratione_tempore_p0051.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>50/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+        <lb/>| | A.D. Concilium seu Synodum Tomus ||Col REG
+        <lb/>| 1816 | 1235 | Remense apud S. Quintinum | 23 | 368 |Gregorio IX
+        <lb/>| 0727 | 1235 | S. Quintini | 23 | 365 Gregorio IX
+        <lb/>| 2191 | 1235 |Siluanectense | 23 | 369 Gregorio IX
+        <lb/>|. 1485 | 1235 | Narbonense | 23 | . 20 |Honorio III
+        <lb/>|. 418| 1236 | Bremense | | | Clemente IV
+        <lb/>| 506 | 1236 | Cantuariense | 23 | 416 | Gregorio IX
+        <lb/>|| 1817 | 1236 | Remense Compendii | 23 | 410 | Gregorio IX
+        <lb/>| 1728 | 1236 | S. Quintini | 23 | 410 Gregorio IX
+        <lb/>|| 2433 | 1236 | Turonense | 23 | 412 Gregorio IX
+        <lb/>| 584 | 1237 | Cenomanense | 23 | 477 | Gregorio IX
+        <lb/>|. 1235 | 1237 | Londoniense | 23 | 441 |Gregorio IX
+        <lb/>| 798 | 1237 | Couentrensis Synodus | | | Gregorio IX
+        <lb/>| 498 | 1238 | Campinacense | 23 | 485 Gregorio IX
+        <lb/>| 2259 | 1238 | Tarraconense | 23 | 497 | Gregorio IX
+        <lb/>| 2389 | 1238 | Treuirense | 23 | 478 |Gregorio IX
+        <lb/>| 398 | 1239 | Bituricense | 23 | 520 Gregorio IX
+        <lb/>| 487 | 1239 | Cairi Synodus lacobitarum | 23 | 506 |Gregorio IX
+        <lb/>| 858 | 1239 | Edimburgense | 23 | 506 Gregorio IX
+        <lb/>|. 1236 | 1239 | Londoniense | 23 | 511 |Gregorio IX
+        <lb/>| 1430 | 1239 | Moguntina Synodus | 23 | 501 Gregorio IX
+        <lb/>| 1431 | 1239 | Moguntinum | 23 | 511 |Gregorio IX
+        <lb/>|| 1729 | 1239 |S. Quintini | 23 | 502 Gregorio IX
+        <lb/>|| 2187 | 1239 | Senonense | 23 | 509 Gregorio IX
+        <lb/>| 2207 | 1239 | Sodorense | 23 | 508 Gregorio IX
+        <lb/>| 2219 | 1239 | Straubigense | 23 | 517 Gregorio IX
+        <lb/>| 2260 | 1239 | Tarraconense | 23 | 514 | Gregorio IX
+        <lb/>| 2:34 | 1239 | Turonense | 23 | 498 Gregorio IX
+        <lb/>| 2534 | 1239 | Wezfordensis Synodus | 23 | 518 |Gregorio IX
+        <lb/>| 2192 | 1240 | Siluanectense | 23 | 522 | Gregorio IX
+        <lb/>| 261| 1240 | Tarraconense | 23 | 521 |Gregorio IX
+        <lb/>| 2549 | 1240 | Wigorniense | 23 | 524 Gregorio IX
+        <lb/>|. 1360 | 1240 | Meldense | 23 | 522 Gregorio XI
+        <lb/>| 1564 | 1241 | Oxoniense | 23 | 798 |
+        <lb/>| 1664 | 1242 | Perthusanum | 23 | 601 |Coelestino IV
+        <lb/>| 2458 | 1242 | apud vallem Guidonis | 23 | 550 | Sede vacante
+        <lb/>| 2262 | 1242 | Tarraconense | 23 | 544 | Sede vacante
+        <lb/>| 2263 | 1242 | Tarraconense aliud | 23 | 560 | Sede vacante
+        <lb/>| 1287 | 1243 | Lugdunense I Oecumenicum | 23 | 606 | Innocentio IV
+        <lb/>[1432 | 1243 | Moguntinum | 23 | 687 |Innocentio IV
+        <lb/>| 2264 | 1244 | Tarraconense | 23 | 604 | Innocentio IV
+        <lb/>| 2563 | 1244 | Witslariense | 23 | 603 |Innocentio IV
+      </ab>
+      <pb n="52" facs="conspectus_ratione_tempore_p0052.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+        <lb/>51/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus ||Col EEG
+        <lb/>|. 1557 | 1245 | Othoniense | 17 | 265 |Innocentio IV
+        <lb/>| 1079 | 1246 | Ilerdense | 23 | 729 |926
+        <lb/>| 235 | 1246 | Arelatense | 23 | 731 |Innocentio IV
+        <lb/>|. 378| 1246 | Biterrense | 23 | 690 |Innocentio IV
+        <lb/>| 1129 | 1246 | Lanciciense | 23 | 689 |Innocentio IV
+        <lb/>| a8 | 1246 | Parisiense | 23 | 765 |Innocentio IV
+        <lb/>| 2265 | 1246 | Tarraconense | 23 | 723 | Innocentio IV
+        <lb/>| 86| 1247 | Coloniense | 23 | 733 |Innocentio IV
+        <lb/>| 2266 | 1247 | Tarraconense | 23 | 734 | Innocentio IV
+        <lb/>| 2128 | 1248 | Scheningense | 23 | 768 |Innocentio IV
+        <lb/>| 2267 | 1248 | Tarraconense | 23 | 778 | Innocentio IV
+        <lb/>| 2455 | 1248 | Valentinum | 23 | 770 |Innocentio IV
+        <lb/>| 2525 | 1248 | Vratislauiense | 23 | 778 |Innocentio IV
+        <lb/>|. 1458 | 1249 | Muldorfense | 23 | 779 |Innocentio IV
+        <lb/>| 850, 1250 | Eboracense | 23 | 790 |Innocentio IV
+        <lb/>| 1565 | 1250 | Oxoniense Synodus | 24 | 717 |Innocentio IV
+        <lb/>| 1093 | 1251 | Insulanum | 23 | 794 |Innocentio IV
+        <lb/>[OO 1251 | Pruuinense | 23 | 794 |Innocentio IV
+        <lb/>| 851| 1252 | Eboracense | 23 | 791 |Innocentio IV
+        <lb/>| 2168 | 1252 | Senonense | 23 | 803 |Innocentio IV
+        <lb/>| 568 | 1253 | Castri Gonterii | 23 | 819 |Innocentio IV
+        <lb/>| 182 | 1253 | Parisiense | 23 | 803 |Innocentio IV
+        <lb/>| VS | 1253 | Rauennatense | 23 | 808 |Innocentio IV
+        <lb/>| 2268 | 1253 | Tarraconense | 23 | 806 |Innocentio IV
+        <lb/>| 2543 | 1253 | Westmonasteriense | 23 | 820 | Innocentio IV
+        <lb/>| 2100 | 1253 | Salmuriense | 24 | 459 |Innocentio IV
+        <lb/>| 2583 | 1253 | Wormatiense | | | Innocentio IV
+        <lb/>| 46 | 1254 | Albiense | 23 | 829 | Alexandro IV
+        <lb/>|. 1730 | 1254 | S. Quintini | 23 | 856 | Alexandro IV
+        <lb/>| 379 | 1255 | Biterrense | 23 | 870 | Alexandro IV
+        <lb/>| 4400 | 1255 | Burdegalense | 23 | 855 | Alexandro IV
+        <lb/>| 792 | 1255 | Copriniacense | 23 | 865 | Alexandro IV
+        <lb/>| 839 | 1255 | Dunelmensis Synodus | 23 | 903 | Alexandro IV
+        <lb/>| 1527 | 1255 | Norwicensis Synodus | 23 | 913 | Alexandro IV
+        <lb/>| 1623 | 1255 | Parisiense | 23 | 855 | Alexandro IV
+        <lb/>| 2545 | 1256 | apud Wegle in Dania | 23 | 922 | Alexandro IV
+        <lb/>| 920| 1256 | Frideslariense | 23 | 726 | Alexandro IV
+        <lb/>| 2056 | 1256 | Rotomagensis Conventus | 23 | 916 | Alexandro IV
+        <lb/>| 2126 | 1256 | Sarumentis Synodus | 23 | 903 | Alexandro IV
+        <lb/>| 2169 | 1256 | Senonensia Duo | 23 | 914 | Alexandro IV
+        <lb/>| 2222 | 1256 | Strigoniensis Synodus | 23 | 920 | Alexandro IV
+      </ab>
+      <pb n="53" facs="conspectus_ratione_tempore_p0053.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>52/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus |Col EEG
+        <lb/>| 814| 1257 | Danicum | 23 | 946 | Alexandro IV
+        <lb/>| 1080 | 1257 | Ilerdensis conventus | 23 | 926 | Alexandro IV
+        <lb/>|. 1237 | 1257 | Londoniense | 23 | 948 | Alexandro IV
+        <lb/>|. 1130 | 1258 | Lanciciense | 23 | 948 | Alexandro IV
+        <lb/>|. 1383 | 1258 | Mertonense | 23 | 973 | Alexandro IV
+        <lb/>| 1850 | 1258 | Montispessulani | 23 | 990 | Alexandro IV
+        <lb/>| 1829 | 1258 | Roffiacense | 23 | 983 | Alexandro IV
+        <lb/>| 1433 | 1259 | Moguntinum | 23 | 998 | Alexandro IV
+        <lb/>| 1758 | 1259 | Rauennatense | 23 | 994 | Alexandro IV
+        <lb/>| 2135 | 1259 | Scoticum | 23 | 944 | Alexandro IV
+        <lb/>| 236 | 1260 | Arelatense | 23 | 1002 | Alexandro IV
+        <lb/>| 4A| 1260 | Burdegalense | 23 | 1045 | Alexandro IV
+        <lb/>| 87 | 1260 | Coloniense | 23 | 1012 | Alexandro IV
+        <lb/>| 793 | 1260 | Copriniacense | 23 | 1032 | Alexandro IV
+        <lb/>| 809 | 1260 | Cyprium | 23 | 104 | Alexandro IV
+        <lb/>| 1624 | 1260 | Parisiense | 23 | 1029 | Alexandro IV
+        <lb/>|| 374| 1261 | Beuerlacense | 23 | 1073 | Alexandro IV
+        <lb/>| 665| 1261 | Concilia ubique terrarum | 23 | 1074 | Alexandro IV
+        <lb/>| 119| 1261 | Lambethense | 23 | 1059 | Alexandro IV
+        <lb/>| 1238 | 1261 | Londoniense | 23 | 1073 | Alexandro IV
+        <lb/>| MM | 1261 | Moguntinum | 23 | 1074 | Alexandro IV
+        <lb/>| 135 | 1261 | Moguntinum aliud | 23 | 1080 | Alexandro IV
+        <lb/>| 0| 1261 | Pontanum in Hibernia | 23 | 1049 | Urbano IV
+        <lb/>| 04M 1261 | Britannica Duo seu Anglicum | | | Urbano IV
+        <lb/>| 4m2| 1262 | Burdegalense | 23 | 1110 | Urbano IV
+        <lb/>| 794 | 1262 | Copriniacense | 23 | 1106 | Urbano IV
+        <lb/>| 407 | 1263 | Bonarcardense | 23 | 1116 | Urbano IV
+        <lb/>| 1323 | 1263 | Marsiliensis Synodus | 23 | 1114 | Urbano IV
+        <lb/>| 1625 | 1263 | Parisiense | 23 | 1112 | Urbano IV
+        <lb/>|. 40 | 1264 | Bononiense in Gallia | 23 | 122 Urbano IV
+        <lb/>| 1466 | 1264 | Namnetense | 23 | 1117 | Urbano IV
+        <lb/>| 1626 | 1264 | Parisiense | 23 | 1122 | Urbano IV
+        <lb/>| 1239 | 1265 | Londoniense | 23 | 1128 | Clemente IV
+        <lb/>| 88| 1266 | Coloniense | 23 | 1132 | Clemente IV
+        <lb/>| 2269 | 1266 | Tarraconense | 23 | 1130 | Urbano IV
+        <lb/>| 85| 1267 | Danicum | 23 | 1180 | Clemente IV
+        <lb/>| 88| 1267 | Digniensis Synodus | 23 | 1181 | Clemente IV
+        <lb/>| 1523 | 1267 | Northamptoniense | 23 | 1168 | Clemente IV
+        <lb/>| 2140 | 1267 | Sedenense | 23 | 1180 | Clemente IV
+        <lb/>| 2508 | 1267 | Viennense | 23 | 1168 | Clemente IV
+        <lb/>| 2511 | 1267 | Viennense in Austria | 23 | 1168 | Clemente IV
+      </ab>
+      <pb n="54" facs="conspectus_ratione_tempore_p0054.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>53/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>Cooperatorum Veritatis Societas Excerpta ex «Documenta Catholica Omnia»
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus |Col EEG
+        <lb/>| 2526 | 1267 | Vratislauiense | 23 | 1168 | Clemente IV
+        <lb/>|. 1704 | 1267 | ad Pontem Audomari | 24 | 219 |Clemente IV
+        <lb/>| 569 | 1268 | Castri Gonterii | 23 | 1264 | Clemente IV
+        <lb/>|. 1240 | 1268 | Londoniense | 23 | 1213 | Clemente IV
+        <lb/>| 1665 | 1268 | Perthusanum | 23 | 1259 | Clemente IV
+        <lb/>| 777 | 1268 | Constantinopolitanum | 23 | 1130 | Sede vacante
+        <lb/>| 600 | 1268 | Claromontana Synodus | 23 | 1185 |Urbano II
+        <lb/>| 95 | 1269 | Andegauense | 24 | 1 | Clemente IV
+        <lb/>| 2170| 1269 | Senonense | 24 | 1 | Clemente IV
+        <lb/>| 1020| 1269 | Anglicanum | 24 | 7 |Sede vacante
+        <lb/>| 507 | 1269 | Cantuariense | 24 | 9 | Sede vacante
+        <lb/>| 219| 1270 | Aueinonense | 24 | 17 | Clemente IV
+        <lb/>| 653 | 1270 | Compendiense | 24 | 13 | Clemente IV
+        <lb/>|. 1759 | 1270 | Rauennatense | 24 | 11 | Clemente IV
+        <lb/>|| 1731 | 1271 | S. Quintini | 24 | 17 | Clemente IV
+        <lb/>|| 1733 | 1271 | Radingense | 24 | 19 | Gregorio X
+        <lb/>| A21 | 1271 | Anglicanum | 24 | 31 | Sede vacante
+        <lb/>| 170| 1273 | Redonense | 24 | 35 |Gregorio X
+        <lb/>| 2080 | 1274 | Salisburgense | 21 | 395 |Gregorio X
+        <lb/>| 778 | 1274 | Constantinopolitanum | 24 | 35 | Gregorio X
+        <lb/>| 1288 | 1274 | Lugdunense II Oecumenicum | 24 | 37 | Gregorio X
+        <lb/>| 237| 1275 | Arelatense | 24 | — 147 | Gregorio X
+        <lb/>| 1666 | 1275 | Perthusanum | 24 | 152 |Gregorio X
+        <lb/>| 399 | 1276 | Bituricense | 24 | 265 | Hadriano V
+        <lb/>| 80 | 1276 | Dunelmensis Synodus | 24 | 155 | Hadriano V
+        <lb/>| 2101 | 1276 | Salmuriense | 24 | 1122 | Hadriano VI
+        <lb/>| 654 | 1277 | Compendiense | 24 | 183 | Ioanne XIX
+        <lb/>| 779| 1277 | Constantinopolitanum I | 24 | 183 Ioanne XIX
+        <lb/>| 780 | 1277 | Constantinopolitanum II | 24 | 189 Ioanne XIX
+        <lb/>| 2533 | 1277 | Weddelense in Dania | 24 | 209 |Nicoalo III
+        <lb/>|o IMI| 1277 | Londoniense | 24 | 205 | Nicolao III
+        <lb/>| 2390 | 1277 | Treuirense | 24 | 91 | Nicolao III
+        <lb/>| 2554 | 1277 | Windleshorense | 24 | 209 | Nicolao III
+        <lb/>| 306 | 1278 | Aurelianense | 24 | 210 | Nicolao III
+        <lb/>| 1438| 1278 | Langesiense | 24 | — 211 | Nicolao III
+        <lb/>| 2270 | 1279 | Tarraconense | 24 | 390 | Nicoalao IH
+        <lb/>| 142 | 1279 | Monasteriense | 24 | — 311 | Nicoalo III
+        <lb/>|. 274| 1279 | Audomarense | 24 | — 219 | Nicolao III
+        <lb/>| 280 | 1279 | Aueinonense | 24 | 230 | Nicolao III
+        <lb/>| 3| 1279 | Auscense | 24 | 217 | Nicolao III
+        <lb/>| 380 | 1279 | Biterrense | 24 | 245 | Nicolao III
+      </ab>
+      <pb n="55" facs="conspectus_ratione_tempore_p0055.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>Cooperatorum Veritatis Societas
+        <lb/>54/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus |Col EEG
+        <lb/>|| 43 | 1279 | Budense | 24 | 269 |Nicolao III
+        <lb/>| 669 | 1279 | Conseranensis Synodus | 24 | 329 | Nicolao Il
+        <lb/>| 1242 | 1279 | Londoniense | 24 | — 217 | Nicolao III
+        <lb/>| 1667 | 1279 | Perthusanum | 24 | 533 | Nicolao III
+        <lb/>| 1703 | 1279 | Pontefractensis Synodus | 24 | 269 | Nicolao I
+        <lb/>EEV 1279 | Radingense | 24 | 257 |Nicolao III
+        <lb/>EVE 1279 | Senonense | 24 | 333 | Nicolao III
+        <lb/>| 2527| 1279 | Vratislauiense | 24 | 327 | Nicolao III
+        <lb/>| 96| 1279 | Andegauense | | | Nicolao III
+        <lb/>| 380| 1280 | Biterrense | 24 | 363 | Nicolao III
+        <lb/>| 400| 1280 | Bituricense | 24 | 365 | Nicolao III
+        <lb/>| 9| 1280 | Coloniensis Synodus | 24 | 353 | Nicolao III
+        <lb/>| 78 | 1280 | Constantinopolitanum | 24 | 365 |Nicolao III
+        <lb/>| 1120 | 1280 | Lambethense | 24 | 363 | Nicolao III
+        <lb/>| 1685 | 1280 | Pictauensis Synodus | 24 | 381 | Nicolao III
+        <lb/>| 1760 | 1280 | Rauennatense | 24 | 375 | Nicolao III
+        <lb/>| 2116 | 1280 | Santonensis Synodus | 24 | 377 | Nicolao III
+        <lb/>| 189 | 1281 | Aquileiense | 24 | — 427 | Martino II
+        <lb/>EETVR 1281 | Lambethense | 24 | 403 | Martino II
+        <lb/>| 2081 | 1281 | Salisburgense | 24 | 945 | Martino II
+        <lb/>| 508| 1281 | Cantuariense | 24 | 423 Martino IV
+        <lb/>| 238 | 1282 | Arelatense seu Auenionense | 24 | 437 | Martino II
+        <lb/>| 281| 1282 | Aueinonense | 24 | 437 | Martino II
+        <lb/>| 217 | 1282 | Santonensis Synodus | 24 | 465 | Martino II
+        <lb/>| 2435 | 1282 | Turonense | 24 | 467 | Martino II
+        <lb/>| 782 | 1282 | Constantinopolitanum Schismaticum | 24 | 493 | Martino IV
+        <lb/>|. 1243 | 1282 | Londoniense | 24 | 259 Martino IV
+        <lb/>| 2271 | 1282 | Tarraconense | 24 | 489 | Martino IV
+        <lb/>| 1535 | 1282 | Nouiomense | 24 | 373 | Nicolao III
+        <lb/>|. 1379 | 1284 | Melphitanum | 24 | 569 | Martini IV
+        <lb/>| 1499 | 1284 | Nemausensis Synodus | 20 | 932 | Martino II
+        <lb/>| 1060 | 1284 | ad S. Hippolytum | 24 | 503 Martino II
+        <lb/>| 187 | 1284 | Parisiense | 24 | 519 | Martino II
+        <lb/>| 1646 | 1284 | Patauinum | 24 | 519 | Martino II
+        <lb/>| 1686 | 1284 | Pictauensis Synodus | 24 | 567 | Martino Il
+        <lb/>| 783 | 1285 | Constantinopolitanum | 24 | 595 | Honorio IV
+        <lb/>| 1310 | 1285 | Lanciciense | 24 | 595 | Honorio IV
+        <lb/>|| 1773 | 1285 | Regiense | 24 | 575 | Martino II
+        <lb/>|. 1298 | 1286 | Magdeburgensis Synodus | 23 | 1161 | Honorio IV
+        <lb/>| 509| 1286 | Cantuariense | 24 | 647 | Honorio IV
+        <lb/>|. 1328 | 1286 | Matisconense | 24 | — 611 | Honorio IV
+      </ab>
+      <ab type="block" rend="full-width">
+        <lb/>Excerpta ex «Documenta Catholica Omnia»
+      </ab>
+      <pb n="56" facs="conspectus_ratione_tempore_p0056.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>55/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus | Col EEG
+        <lb/>| 1761 | 1286 | Rauennatense I | 24 | 615 | Honorio IV
+        <lb/>|. 401 | 1286 | Bituricense | | | Honorio IV
+        <lb/>| 2586 | 1287 | Wurzeburgense | | | Nicolao IV
+        <lb/>| 886 | 1287 | Exoniensis Synodus | 24 | 783 |Sede vacante
+        <lb/>|. 1024 | 1287 | Herbipolense | 24 | — 849 |Sede vacante
+        <lb/>| 1355 | 1287 | Mediolanense | 24 | 867 | Sede vacante
+        <lb/>| 1818 | 1287 | Remense apud S. Quintinum | 24 | 847 | Sede vacante
+        <lb/>| 1094 | 1288 |Insulanum | 24 | 951 | Nicolao IV
+        <lb/>| 2082 | 1288 |Salisburgense | 24 | 1075 | Nicolao IV
+        <lb/>| 2509 | 1289 | Viennense | 24 | 1063 |Nicoalao IV
+        <lb/>| 589 | 1289 |Cicestrense | 24 | 1055 | Nicolao IV
+        <lb/>| 1515 | 1290 | apud Nobilianum | 24 | 1073 | Nicolao IV
+        <lb/>| 856 | 1290 | Ebreduense | 24 | 1063 | Nicolao IV
+        <lb/>| 1540 | 1290 | Nugaroliense | 24 | 1069 | Nicolao IV
+        <lb/>| 1628 | 1290 | Parisiense | 24 | 1071 | Nicolao IV
+        <lb/>| 2528 | 1290 | Vratislauiense | 24 | 1071 | Nicolao IV
+        <lb/>| 2520 | 1291 | Vlatrjectina Synodus | 24 | 1101 | Nicoalo IV
+        <lb/>| 964| 1291 | Genuense | 24 | 1103 | Nicolao IV
+        <lb/>| nA| 1291 | Londoniense | 24 | 1079 | Nicolao IV
+        <lb/>|. 1356 | 1291 | Mediolanense | 24 | 1079 | Nicolao IV
+        <lb/>| 2083 | 1291 | Salisburgense | 24 | 1143 | Nicolao IV
+        <lb/>| 2223 | 1291 |Strigoniensis Synodus | 24 | 1103 | Nicolao IV
+        <lb/>| 1061 | 1292 |ad S. Hippolytum | 24 | 1115 |Sede vacante
+        <lb/>| 251 | 1292 | Aschaffenburgense | 24 | 1082 | Sede vacante
+        <lb/>| 419 | 1292 | Bremense | 24 | 1093 | Sede vacante
+        <lb/>| 590 | 1292 | Cicestrense | 24 | 1097 |Sede vacante
+        <lb/>| 1647 | 1292 | Patauina Synodus | 24 | 1113 | Sede vacante
+        <lb/>| 2210 | 1292 | palatinum | 24 | 1113 | Sede vacante
+        <lb/>| 2272 | 1292 | Tarraconense | 24 | 1105 | Sede vacante
+        <lb/>| 996 | 1294 | Gradense | 24 | 1163 | Bonifacio VIII
+        <lb/>| 2224 | 1294 |Strigoniensis Synodus | 24 | 1144 | Bonifacio VIII
+        <lb/>| 2366 | 1294 |Torcellensis Synodus | 24 | 1163 | Bonifacio VIII
+        <lb/>| 2084 | 1294 |Salisburgense | 25 | 8525 |Bonifacio VIII
+        <lb/>| 0307| 1294 | Aurelianense | 24 | 1118 | Coelestino V
+        <lb/>| 210 | 1294 |Salmuriense | 25 | 553 |Coelestino V
+        <lb/>| 1072| 1296 |Hispanicum incerti loci | 22 | 1090 |Bonifacio VIII
+        <lb/>| 1245 | 1297 | Londoniense | 24 | 1177 | Bonifacio VIII
+        <lb/>| 1289 | 1297 | Lugdunense fichtium | 24 | 1183 | Bonifacio VIII
+        <lb/>| 234 | 1297 | Traiectense | 24 | 1181 | Bonifacio VIII
+        <lb/>| 1025 | 1298 | Herbipolense | 24 | 1187 | Bonifacio VIII
+        <lb/>| 2118 | 1298 | Santonensis Synodus | 24 | 1185 | Bonifacio VIII
+      </ab>
+      <pb n="57" facs="conspectus_ratione_tempore_p0057.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>56/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>Id A.D. Concilium seu Synodum Tomus Col Imper inte
+        <lb/>138 1299 | Anfanum 24 | 1217 rio
+        <lb/>| 38 | 1299 | Biterrense | 24 | 1213 | Bonifacio VIII
+        <lb/>| 784| 1299 | Constantinopolitanum | 24 | 1231 | Bonifacio VIII
+        <lb/>| 2057 | 1299 | Rotomagense | 24 | 1203 |Bonifacio VIII
+        <lb/>| 3| 1300 | Baiocensis Synodus | 25 | 57 |Bonifacio VIII
+        <lb/>| 510| 1300 | Cantuariense | 25 | 87 |Bonifacio VIII
+        <lb/>| 630 | 1300 | Coloniensis Synodus | 25 | 15 |Bonifacio VIII
+        <lb/>| A34| 1300 | Melodunense | 25 | 1 | Bonifacio VIII
+        <lb/>|. 1384 | 1300 | Mertonense | 25 | 5 | Bonifacio VIII
+        <lb/>| 312| 1301 | Auscense | 25 | 81 | Bonifacio VIII
+        <lb/>| 1819 | 1301 | Remense | 25 | 91 | Bonifacio VIII
+        <lb/>|. 1651 | 1302 | ad Pennam fidelem | 25 | 99 | Bonifacio VIII
+        <lb/>| 655 | 1302 | Compendiense | 25 | 87 | Bonifacio VIII
+        <lb/>| 1629 | 1302 | Parisiensis Conventus | 25 | 95 |Bonifacio VIII
+        <lb/>| 2029 | 1302 | Romanum seu Lateranense | 25 | 97 | Bonifacio VIII
+        <lb/>| 1541 | 1303 | Nugaroliense | 25 | 111 | Benedicto XI
+        <lb/>| 1820| 1303 | Remense | 25 | 93 |Benedicto XI
+        <lb/>| 656 | 1304 | Compendiense | 25 | 117 |Benedicto IX
+        <lb/>| 1687 | 1305 |apud Pinteruillam | 25 | 117 |Benedicto XI
+        <lb/>| 1705| 1305 | ad Pontem Audomari | 25 | 127 |Clemente V
+        <lb/>| 190 1307 | Aquileiense | 25 | 147 |Clemente V
+        <lb/>|. 1762 | 1307 | Rauennatense | 25 | 149 |Clemente V
+        <lb/>| 2203 | 1307 | Sisense Armeniorum | 25 | 139 | Clemente V
+        <lb/>| 313| 1308 | Auscense | 25 | 197 Clemente V
+        <lb/>| 1265 | 1308 | Lucana Synodus | 25 | 173 |Clemente V
+        <lb/>| 1696 | 1308 | Pistoriense | 25 | 169 Clemente V
+        <lb/>| 1246 | 1309 | Londoniense | 25 | 201 | Clemente V
+        <lb/>| 1710 | 1309 | Poloniense in Hungaria | 25 | 213 |Clemente V
+        <lb/>| 2468 | 1309 | Vdwardense | 25 | 213 |Clemente V
+        <lb/>| | 383 | 1310 | Biterrense | 25 | 359 Clemente V
+        <lb/>| 5H | 1310 | Cantuariense | 25 | 355 | Clemente V
+        <lb/>| 63 | 1310 | Coloniense | 25 | 229 Clemente V
+        <lb/>| 852| 1310 | Eboracense | 25 | — 353 Clemente V
+        <lb/>|. .957 | 1310 |Gallicanum | 25 | — 353 |Clemente V
+        <lb/>|. 1436 | 1310 | Moguntinum | 25 | 297 Clemente V
+        <lb/>| 1630 | 1310 | Parisiense | 25 | 297 |Clemente V
+        <lb/>|. 1763 | 1310 | Rauennatensia Duo | 25 | 293 Clemente V
+        <lb/>| 2095 | 1310 | Salmanticense | 25 | 521 |Clemente V
+        <lb/>| 2172 | 1310 | Senonense seu Parisiense | 25 | 297 | Clemente V
+        <lb/>| 2301 | 1310 | Treuirense | 25 | 247 |Clemente V
+        <lb/>| 2532 | 1310 | Vtinense | 25 | 389 |Clemente V
+      </ab>
+      <pb n="58" facs="conspectus_ratione_tempore_p0058.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>57/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus |Col REG
+        <lb/>| 2086 | 1310 | Salisburgense II | 26 | 725 |Clemente V
+        <lb/>| 2085 | 1310 | Salisburgense I | | | Clemente V
+        <lb/>| 512 | 1311 | Cantuariense | 25 | 435 | Clemente V
+        <lb/>| 853| 1311 | Eboracense | 25 | 437 | Clemente V
+        <lb/>| 1247 | 1311 | Londoniense | 25 | 425 | Clemente V
+        <lb/>| 1653 | 1311 | Pergamena synodus | 25 | 475 | Clemente V
+        <lb/>| 1764 | 1311 | Rauennatense II | 25 | 449 | Clemente V
+        <lb/>| 2510 | 1311 | Viennense Oecumenicum | 25 | 367 | Clemente V
+        <lb/>| 1248 | 1312 | Londoniensia Duo | 25 | 517 |Clemente V
+        <lb/>| 1299 | 1312 | Magdeburgense | 25 | 823 |Clemente V
+        <lb/>| 2096 | 1312 | Salmanticense | 25 | 1047 | Clemente V
+        <lb/>| 2273 | 1312 | Tarraconense | 25 | 515 | Clemente V
+        <lb/>|. 1318 | 1313 | apud b. Mariam de Prato | 25 | 525 |Clemente V
+        <lb/>| 1631 | 1314 | Parisiense | 25 | 529 |Sede vacante
+        <lb/>| 1765 | 1314 | Rauennatense II | 25 | 535 | Sede vacante
+        <lb/>| 2173 | 1315 | Senonense | 25 | 551 | Clemente V
+        <lb/>| 2436 | 1315 | Turonense seu Salmuriense | 25 | 553 | Clemente V
+        <lb/>| 2103 | 1315 | Salmuriense | 10 | 470 | Sede vacante
+        <lb/>| 402 | 1315 | Bituricense | 25 | 551 | Sede vacante
+        <lb/>| 1542 | 1315 | Nugaroliense | 25 | 557 | Sede vacante
+        <lb/>| 2193 | 1315 | Siluanectense | 25 | 559 |Sede vacante
+        <lb/>| 2274| 1317 | Tarraconense | 25 | 627 Ioanne XII
+        <lb/>| 1766 | 1317 | Rauennatense IV | 25 | 599 Ioanne XX
+        <lb/>| 2194 | 1318 | Siluanectense | 25 | 629 |Ioanne XII
+        <lb/>| 2275 | 1318 | Tarraconense | 25 | 637 | loanne XII
+        <lb/>| 480 | 1318 | Caefaraugustanum | 25 | 637 |loanne XXII
+        <lb/>|| 1437 | 1318 | Moguntinum | 25 | 635 |Ioanne XXII
+        <lb/>| 2362 | 1319 | Tolosanum | 25 | 639 |Ioanne XX
+        <lb/>| 5| 1320 | Adauense | 25 | 655 |Ioanne XX
+        <lb/>| 274 | 1320 | Senonense | 25 | 647 |loanne XX
+        <lb/>| 1669 | 1320 | Perusina Synodus | 25 | 639 |Ioanne XXII
+        <lb/>| au 1320 | Pragensis Synodus | 25 | 687 Ioanne XXII
+        <lb/>| 1249 | 1321 | Londoniense | 25 | 669 |Ioanne XX
+        <lb/>| 2058 | 1321 | Rotomagense | 25 | 683 |Ioanne XX
+        <lb/>| 1668 | 1321 | Perthusanum | 25 | 683 |Ioanne XXII
+        <lb/>| 63| 1322 | Coloniense | 25 | 723 |loanne XX
+        <lb/>|| 1576 | 1322 | Palentinum seu Vallisoletanum | 25 | 695 |Ioanne XX
+        <lb/>| 2460 | 1322 | Vallisoletanum | 25 | 695 | Ioanne XX
+        <lb/>| 4| 1322 | Borgoliense | 25 | 689 |Ioanne XXII
+        <lb/>| 1300 | 1322 | Magdeburgense | 25 | 685 |Ioanne XXII
+        <lb/>| 2276 | 1323 | Tarraconense | 25 | 727 | loanne XII
+      </ab>
+      <pb n="59" facs="conspectus_ratione_tempore_p0059.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>58/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus | Col EEG
+        <lb/>|. 1632 | 1323 | Parisiense | 25 | — 727 |loanne XX
+        <lb/>| 2175 | 1324 | Senonense seu Parisiense | 25 | 727 | loanne XX
+        <lb/>| 2338 | 1324 | Toletanum | 25 | 729 |loanne XX
+        <lb/>|. 2136 | 1324 | Scoticum | 25 | 729 |Ioanne XXIII
+        <lb/>| 2195 | 1326 | Siluanectense | 25 | 799 Ioanne XII
+        <lb/>| 658 | 1326 | Complutense | 25 | 801 |Ioanne XX
+        <lb/>| 1315 | 1326 | Marciacense | 25 | 775 |loanne XX
+        <lb/>| 282 | 1326 | Aueinonense | 25 | 739 Ioanne XX
+        <lb/>| 1830 | 1327 |Roffiacense | 25 | 805 Ioanne XX
+        <lb/>| 283 | 1327 | Aueinonense | 25 | 807 | loanne XX
+        <lb/>| 2363 | 1327 | Tolosanum | 25 | 807 Ioanne XXI
+        <lb/>| 1250 | 1328 | Londoniense | 25 | 827 Ioanne XX
+        <lb/>| 252 | 1328 | Aschaffenburgense | 25 | 835 | Ioanne XXII
+        <lb/>| 2277 | 1329 | Tarraconense | | | Ioanne XII
+        <lb/>| 657 | 1329 | Compendiense | 25 | 817 | Ioanne XX
+        <lb/>| 1633 | 1329 | Parisiensis Conventus | 25 | 883 |loanne XX
+        <lb/>| 997 | 1329 | Gradense | 25 | 651 |loanne XXII
+        <lb/>| 314 | 1330 | Auscense apud Marcianum | 25 | 887 | loanne XX
+        <lb/>| 122| 1330 | Lambethense | 25 | 891 |Ioanne XX
+        <lb/>| 1316 | 1330 | Marciacense | 25 | 887 loanne XX
+        <lb/>| 998 | 1330 | Gradense | 25 | 881 |Ioanne XXII
+        <lb/>| 2278 | 1331 | Tarraconensia Duo | | | loanne XII
+        <lb/>| 363| 1331 | Beneventanum | 25 | 939 |Ioanne XXII
+        <lb/>| 1305 | 1332 | Maghfeldense | 25 | 975 Ioanne XX
+        <lb/>| 889 | 1332 | Ferrariense | 25 | 301 |Ioanne XXII
+        <lb/>| 659| 1333 | Complutense | 25 | 981 |loanne XXII
+        <lb/>|. 1634 | 1333 | Parisiensis Conventus | 25 | 981 |Ioanne XXII
+        <lb/>| 1438 | 1333 | Moguntinus conventus | | | loanne XXII
+        <lb/>| 2059 | 1335 | Rotomagense | 25 | 1037 | Benedicto XII
+        <lb/>| 2097 | 1335 | Salmanticense | | | Benedicto XII
+        <lb/>| 2279 | 1335 | Tarraconense | | | Benedicto XII
+        <lb/>| 570| 1336 | Castri Gonterii | 25 | 1069 | Benedicto XII
+        <lb/>| 284 | 1337 | Aueinonense | 25 | 1085 | Benedicto XII
+        <lb/>| 408| 1337 | Bituricense | 25 | 1059 | Benedicto XII
+        <lb/>| 239 | 1337 | Treuirense | 25 | 1081 | Benedicto XII
+        <lb/>| 921 | 1338 | Frideslariensis Conventus | 25 | 1107 | Benedicto XII
+        <lb/>| 915 | 1338 | Francofordensis Conventus | | | Benedicto XII
+        <lb/>|| 337| 1339 | Barcinonense | 25 | 1147 | Benedicto XII
+        <lb/>|. 2339 | 1339 | Toletanum | 25 | 1143 | Benedicto XII
+        <lb/>|. 1511 | 1340 | Nicosiense | 26 | 311 | Benedicto XII
+        <lb/>|. 122| 1341 | Anglicanum | 25 | 1149 | Benedicto XII
+      </ab>
+      <pb n="60" facs="conspectus_ratione_tempore_p0060.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>59/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| | A.D Concilium seu Synodum Tomus |Col EEG
+        <lb/>|. 513 | 1341 | Cantuariense | 25 | 1149 | Benedicto XII
+        <lb/>| 785 | 1341 | Constantinopolitanum Conciliabulum | 25 | 1147 | Benedicto XII
+        <lb/>|. 244 | 1342 | Armenum | 25 | 1185 | Clemente VI
+        <lb/>|. 1251 | 1342 | Londoniensia Duo | 25 | 1157 | Clemente VI
+        <lb/>| 2060 | 1342 | Rotomagense | 25 | 269 Clemente VI
+        <lb/>| 1301 | 1344 | Magdeburgense | 26 | 13 | Clemente VI
+        <lb/>| 1536 | 1344 | Nouiomense | 26 | 1 | Clemente VI
+        <lb/>| 897 | 1346 | Florentinum | 26 | 15 | Clemente VI
+        <lb/>| 1635 | 1346 | Parisiense | 26 | 15 | Clemente VI
+        <lb/>| 1713 | 1346 | Pragense | 26 | 75 | Clemente VI
+        <lb/>| 786 | 1347 | Constantinopolitanum Conciliabulum | 26 | 105 | Clemente VI
+        <lb/>| 2340 | 1347 | Toletanum | 26 | 123 |Clemente VI
+        <lb/>| 835| 1348 | Dublinense | 26 | 109 Clemente VI
+        <lb/>| 239| 1350 | Aretina Synodus | 26 | 213 |Clemente VI
+        <lb/>| 787 | 1350 | Constantinopolitanum Conciliabulum | 26 | 127 | Clemente VI
+        <lb/>|. 1570 | 1350 | Paduanum | 26 | 127 |Clemente VI
+        <lb/>| 1648 | 1350 | Patauinum | 26 | 221 |Clemente VI
+        <lb/>| 1571 | 1350 | Palamitica pseudo-synodus | | |
+        <lb/>| 384| 1351 | Biterrense | 26 | 237 |Clemente VI
+        <lb/>| 836 | 1351 | Dublinense | 26 | 119 |Clemente VI
+        <lb/>| 1123 | 1351 | Lambethense | 26 | 295 | Clemente VI
+        <lb/>| 1067 | 1352 | Hispalense | 26 | 307 |Clemente VI
+        <lb/>| OMM 1355 | Pragense | 26 | 381 |Innocentio VI
+        <lb/>| 2341 | 1355 | Toletanum | 26 | 313 Innocentio VI
+        <lb/>| 1052| 1356 | Londoniense | 26 | 413 |Innocentio VI
+        <lb/>| 2 | 1362 | Lambethense | 26 | 419 | Innocentio VI
+        <lb/>| 1306 | 1362 | Maghfeldense | 26 | — 417 | Innocentio VI
+        <lb/>| 97 | 1365 | Andegauense | 26 | 425 |Urbano V
+        <lb/>|. 175 | 1365 | Aptense | 26 | — 445 | Urbano V
+        <lb/>| 42 | 1366 | Agennenses | 26 | 459 | Urbano V
+        <lb/>| 1266 | 1366 | Lucana Synodus | 26 | 251 |Urbano V
+        <lb/>| 854 | 1367 | Eboracense | | | Urbano V
+        <lb/>| 2466 | 1368 | Vaurense | 26 | 473 |Urbano V
+        <lb/>| 130 | 1370 | Magdeburgense | 25 | 567 Urbano V
+        <lb/>| 1486 | 1374 | Narbonense | 23 | 354 Gregorio IX
+        <lb/>| 2592| 1375 | Vnjeiouiense | 26 | 607 Gregorio XI
+        <lb/>| 364| 1378 | Beneventanum | 26 | 319 Urbano VI
+        <lb/>| 990 | 1378 | Glocestriense | 26 | 617 |Urbano VI
+        <lb/>| 660 | 1379 | Complutense | 26 | 655 Urbano VI
+        <lb/>| 2342 | 1379 | Toletanum | 26 | 657 Urbano VI
+        <lb/>| 1334 | 1380 | Medinensis conventus seu Salmenticensis conventus | 26 | 659 | Urbano VI
+      </ab>
+      <pb n="61" facs="conspectus_ratione_tempore_p0061.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>60/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus |Col EE
+        <lb/>| 1715 | 1381 | Pragense | 26 | 689 |Urbano VI
+        <lb/>| 2098 | 1381 | Salmanticense | | | Urbano VI
+        <lb/>| 1566 | 1382 | Oxoniense | 26 | 1031 | Urbano VI
+        <lb/>| 2225 | 1382 | Strigoniensis Synodus | 26 | 723 |Urbano VI
+        <lb/>| 1253 | 1382 | Londoniense | | | Urbano VI
+        <lb/>| — 495 | 1383 | Cameracense | 26 | 723 Urbano VI
+        <lb/>| 338 | 1386 | Barcinonensis Conventus | 26 | 733 | Urbano VI
+        <lb/>| 2087 | 1386 | Salisburgense | 26 | 733 | Urbano VI
+        <lb/>|. 1491 | 1387 | Nauarricus conventus | 20 | 549 Gregorio VII
+        <lb/>|| 1577 | 1388 | Palentinum | 26 | 735 | Urbano VI
+        <lb/>|. 1581 | 1388 | Panormitanum | 26 | 745 | Urbano VI
+        <lb/>| 2088 | 1388 | Salisburgense | 28 | 977 | Urbano VI
+        <lb/>| 1719 | 1389 | Prouinciae apud S. Tiberium | 26 | 753 | Bonifacio IX
+        <lb/>| 0254 | 1391 | Londoniense | 26 | 767 |Bonifacio IX
+        <lb/>| 2521 | 1392 | Vlatrjectina Synodus | 26 | 769 | Bonifacio IX
+        <lb/>| 1636 | 1394 | Parisiense | 26 | 773 |Bonifacio VIII
+        <lb/>|. 218 | 1396 | Arbogense | 26 | 807 |Bonifacio IX
+        <lb/>|. 1255 | 1396 | Londoniense | 26 | 809 |Bonifacio IX
+        <lb/>| 285 | 1397 | Aueinonensis Conventus | 26 | 819 | Bonifacio IX
+        <lb/>|. 1256 | 1398 | Londoniense | 26 | 913 |Bonifacio IX
+        <lb/>| 54 | 1399 | Cantuariense | 26 | 917 |Bonifacio IX
+        <lb/>|| 1257 | 1399 | Londoniense | 26 | 914 | Bonifacio IX
+        <lb/>|. 2467 | 1400 | in Vastenensi Monasterio in Suecia | 26 | 935 |Bonifacio IX
+        <lb/>|o 0123 | 1400 | Anglicanum | 26 | 917 |Bonifacio IX-VIII
+        <lb/>| 1258 | 1401 | Londoniense | 26 | 937 |Bonifacio IX
+        <lb/>| 2300 | 1401 | S. Tiberii | 26 | 835 | Bonifacio IX
+        <lb/>| 124 | 1402 | Anglicanum | 26 | 917 | Bonifacio IX
+        <lb/>| 286 | 1403 | Aueinonense | 26 | 967 |Bonifacio IX
+        <lb/>| 125 | 1404 | Anglicanum | 26 | 917 | Bonifacio IX
+        <lb/>|. 1637 | 1404 | Parisiense | 26 | 999 |Bonifacio VIII
+        <lb/>| 126 | 1405 | Anglicanum seu Britannica | | | Innocentio VII
+        <lb/>|| 1716 | 1405 | Pragense | 26 | 1011 |Innocentio VIII
+        <lb/>| 1016 | 1406 | Hamburgense | 26 | 1017 |Gregorio XII
+        <lb/>| 1638 | 1407 | Parisiense | 26 | 1017 |Gregorio XII
+        <lb/>|. 1567 | 1408 | Oxoniense | 12 | 890 Gregorio XII
+        <lb/>EEEON 1408 | Aquileiense | 26 | 1085 |Gregorio XII
+        <lb/>| — 213 | 1408 | Aragoniense (AD 1408-1409) seu Perpinianense Conciliabulum | 26 | 1097 |Gregorio XII
+        <lb/>| 1259 | 1408 | Londoniense | 26 | 1029 Gregorio XII
+        <lb/>| 1639 | 1408 | Parisiense | 26 | 1029 Gregorio XII
+        <lb/>| 1654 | 1408 | Perpinianense Conciliabulum | 26 | 1097 | gregorio XII
+        <lb/>| 1821 | 1408 | Remense | 26 | 1047 Gregorio XII
+      </ab>
+      <pb n="62" facs="conspectus_ratione_tempore_p0062.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>61/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D Concilium seu Synodum Tomus | Col EEG
+        <lb/>[0177 | 1409 | Aquense | 26 | 1123 | Alexandro V
+        <lb/>| 922 | 1409 | Frideslariensis Conventus | 26 | 1131 | Alexandro V
+        <lb/>| 916 | 1409 | Francofordensis Conventus | 26 | 1131 | Gregorio XII
+        <lb/>| 1690 | 1409 | Pisanum Universale | 26 | 1131 | Gregorio XII
+        <lb/>| 2099 | 1412 | Salmanticense | 23 | 808 |Ioanne XXIII
+        <lb/>| 1068 | 1412 | Hispalense | 27 | 505 |Ioanne XXIII
+        <lb/>| 1260 | 1413 | Londoniense | 27 | 505 |Ioanne XXIII
+        <lb/>| 82| 1414 | Constantiense Generale | 27 | 515 |Ioanne XXIII
+        <lb/>| 515 | 1415 | Cantuariense | 27 | 511 | Sede vacante
+        <lb/>| 1538 | 1415 | Nonogradense | 28 | 969 | Sede vacante
+        <lb/>| 516 | 1419 | Cantuariense | | | Martino V
+        <lb/>| 481| 1420 | Calischiensis Synodus | 28 | 1029 | Martino III-V
+        <lb/>| 2089 | 1420 | Salisburgense | 28 | 1007 | Martino III-V
+        <lb/>| 2090 | 1420 | Salisburgensis Synodus | | | Martino III V
+        <lb/>| 517 | 1421 | Cantuariense | 28 | 1033 | Martino V
+        <lb/>|. 2483 | 1422 |apud Vernonium | 28 | 1045 | Martino V
+        <lb/>|. 633| 1423 | Coloniensis Synodus | 28 | 1049 | Martino III
+        <lb/>| 2149 | 1423 | Senense | 28 | 1057 | Martino III
+        <lb/>| 1| 1423 | Lanciciense | 28 | 1048 | Martino V
+        <lb/>| 1439 | 1423 | Moguntinum | 28 | 1048 | Martino V
+        <lb/>| 2313| 1423 |Ticinense | 28 | 1081 | Martino V
+        <lb/>| 2393 | 1423 | Treuirense | 28 | 1048 | Martino V
+        <lb/>| 100 | 1425 | Hafniense | 28 | 1083 | Martino III
+        <lb/>| 1640 | 1428 | Parisiensis congregatio praelatorum | 28 | 1091 | Martino V
+        <lb/>| 816| 1429 | Dertusanum | 23 | 1117 | Martino III
+        <lb/>| 1826 | 1429 | Rigense | 28 | 1115 | Martino III
+        <lb/>| 2176 | 1429 | Senonense seu Parisiense | 28 | 1091 | Martino TII
+        <lb/>| 1641 | 1429 | Parisiense | 28 | 1095 | Martino V
+        <lb/>|. 1487 | 1430 | Narbonense | 26 | 587 | Gregorio XI
+        <lb/>| 341 | 1431 | Basileense Oecumenicum | 29 | 1 | Eugenio IV
+        <lb/>| 2587 | 1432 | Zeugmatense | Suppl | | Sixto IH
+        <lb/>|. 404 | 1438 | Bituricense | 31 | 283 |Eugenio IV
+        <lb/>| 898 | 1438 | Florentinum Generale | 31 | 459 |Eugenio IV
+        <lb/>| 890 | 1438 | Ferrariense seu Florentinum | | |
+        <lb/>| 518| 1439 |Cantuariense | Suppl | | Eugenio IV
+        <lb/>| 253 | 1440 | Aschaffenburgense | Suppl | | Eugenio IV
+        <lb/>| 9A4| 1440 | Frisingense | Suppl | | Eugenio IV
+        <lb/>| 2030 | 1442 | Romanum seu Lateranense | 27 | 505 | loanne XXI
+        <lb/>| 2061 | 1445 | Rotomagense | Suppl | | Eugenio IV
+        <lb/>| 98 | 1448 | Andegauense seu Turonense | Suppl | | Nicolao V
+        <lb/>| 2437 | 1448 | Turonense | Suppl | | Nicolao V
+      </ab>
+      <pb n="63" facs="conspectus_ratione_tempore_p0063.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>62/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D. Concilium seu Synodum Tomus EEG
+        <lb/>EEIVU 1449 | Laudunense |. Suppl | | Nicolao V
+        <lb/>| 1290 | 1449 | Lugdunense |. Suppl | | Nicolao V
+        <lb/>| 788 | 1450 | Constantinopolitanum Conciliabulum | Suppl | | Nicolao V
+        <lb/>|. 1440 | 1451 | Moguntinum |. Suppl | | Nicolao V
+        <lb/>| 634 | 1452 | Coloniense | Suppl | | Nicolao V
+        <lb/>| 2091 | 1456 | Salisburgense |. Suppl | | Callisto III
+        <lb/>| 2241 | 1456 | Suessionense |. Suppl | | Callisto III
+        <lb/>| 287 | 1457 | Aueinonense | Suppl | | Callisto III
+        <lb/>| 1314 | 1459 | Mantuanus conventus | Suppl | | Pio II
+        <lb/>| 217 | 1460 | Senonense | Suppl | | Pio II
+        <lb/>| 519 | 1463 | Cantuariense | Suppl | | Pio II
+        <lb/>| 855 | 1466 | Eboracense | Suppl | | Paulo II
+        <lb/>| 635 | 1470 | Coloniense |. Suppl | | Paulo II
+        <lb/>| 214 | 1473 | Arandense | Suppl | | Sixto IV
+        <lb/>| 2343 | 1473 | Toletanum |. Suppl | | Sixto IV
+        <lb/>| 308 | 1479 | Aurelianensis Conventus | Suppl | | Sixto IV
+        <lb/>| 1261 | 1480 | Londoniense | Suppl | | Sixto IV
+        <lb/>| 2178 | 1485 | Senonense | Suppl | | Innocentio VIII
+        <lb/>| 1262 | 1486 | Londoniense | Suppl | | Innocentio VIII
+        <lb/>|. 1303 | 1489 | Magdeburgense |. Suppl | | Innocentio VIII
+        <lb/>| 1263 | 1501 | Londoniense | Suppl | | Alexandro VI
+        <lb/>| 288 | 1509 | Aueinonense |. Suppl | | Iulio II
+        <lb/>| 2438 | 1510 | Turonense | Suppl | | Iulio II
+        <lb/>| 1601 | 1511 | Pisanum Conciliabulum | Suppl | | Iulio III
+        <lb/>| 1162 | 1512 | Lateranense V Generale XVII | Suppl | iulio IL et Leone
+        <lb/>| 2062 | 1514 | Rotomagense | Suppl | | Leone X
+        <lb/>| 899 | 1517 | Florentinum Provinciale | Suppl | | Leone X
+        <lb/>| 837 | 1518 | Dublinense | Suppl | | Leone X
+        <lb/>| 2063 | 1522 | Rotomagense | Suppl | | Hadriano VI
+        <lb/>| 405| 1528 | Bituricense || Suppl | | Clemente VI
+        <lb/>| 1642 | 1528 | Parisiense seu Senonense | Suppl | | Clemente VH
+        <lb/>| 2179 | 1528 | Senonense seu Parisiense | Suppl | | Clemente VII
+        <lb/>| 636 | 1536 | Coloniense | Suppl | | Paulo III
+        <lb/>| 2403 | 1545 | Tridentinum Generale | Suppl | MM Tulio TII
+        <lb/>| 2901| 1548 | Augustana Synodus | Suppl | | Paulo III
+        <lb/>| 2394 | 1548 |Treuirense I | Suppl | | Paulo III
+        <lb/>| 637 | 1549 | Coloniense | Suppl | | Paulo III
+        <lb/>| IA | 1549 | Moguntinum | Suppl | | Paulo III
+        <lb/>|| 2137 | 1549 | Scoticum |. Suppl | | Paulo III
+        <lb/>| 2395 | 1549 |Treuirense II | Suppl | | Paulo III
+        <lb/>|. 2138 | 1551 | Scoticum |. Suppl | | Iulio III
+      </ab>
+      <pb n="64" facs="conspectus_ratione_tempore_p0064.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>63/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>| Id | A.D Concilium seu Synodum Tomus |Col EEG
+        <lb/>| 1488 | 1551 | Narbonense | 28 | 1159 | Martino V
+        <lb/>| 2139 | 1552 |Scoticum |. Suppl | | Iulio III
+        <lb/>| 1264 | 1556 | Loutiense in Polonia | Suppl | | Paulo IV
+        <lb/>| 1822 | 1564 | Remense |. Suppl | | Pio IV
+        <lb/>| 789 | 1565 | Constantinopolitanum | Suppl | | Pio IV
+        <lb/>| 1357 | 1565 | Mediolanense I | Suppl | | Pio IV
+        <lb/>| 2344 | 1565 | Toletanum | Suppl | | Pio IV
+        <lb/>| 1332 | 1566 | Mechliniense | Suppl | |Pio V
+        <lb/>| 2199 | 1567 | Sipontinum | Suppl | |Pio V
+        <lb/>| 496 | 1568 | Cameracense | Suppl | | Pio IV
+        <lb/>| 1767 | 1568 | Rauennatense Provinciale | Suppl | | Pio V
+        <lb/>| 1358 | 1569 | Mediolanense II | Suppl | | Pio IV
+        <lb/>| 900 | 1573 | Florentinum |. Suppl | | Gregorio XIII
+        <lb/>| 1359 | 1573 | Mediolanense III |. Suppl | | Gregorio XIII
+        <lb/>| 1360 | 1576 | Mediolanense IV |. Suppl | | Gregorio XIII
+        <lb/>|. 1361 | 1579 | Mediolanense V |. Suppl | | Gregorio XIII
+        <lb/>| 2064 | 1581 | Rotomagense |. Suppl | | Gregorio XIII
+        <lb/>| 136 | 1582 | Mediolanense VI | Suppl | | Gregorio XIII
+        <lb/>| 1380 | 1582 | Memphiticum | Suppl | | Gregorio XIII
+        <lb/>| 443 | 1583 | Burdegalense | Suppl | | Gregorio XIII
+        <lb/>| 183| 1583 | Remense | Suppl | | Gregorio XIII
+        <lb/>| 2439 | 1583 | Turonense | Suppl | | Gregorio XIII
+        <lb/>| 406 | 1584 | Bituricense | Suppl | | Gregorio XIII
+        <lb/>| 178 | 1585 | Aquense in Provincia | Suppl | | Gregorio XIII
+        <lb/>| 1396 | 1585 | Mexicanum | Suppl | | Sixto V
+        <lb/>| 497 | 1586 | Cameracense | Suppl | | Sixto V
+        <lb/>| 859| 1589 | Edimburgense |. Suppl | | Sixto V
+        <lb/>| 2364 | 1590 | Tolosanum |. Suppl | | Sixto V
+        <lb/>| 289 | 1594 | Aueinonense | Suppl | | Clemente VIII
+        <lb/>| 2073 | 1596 | Salertinatum | 14 | 15 | Clemente VIII
+        <lb/>| 192 | 1596 | Aquileiense | Suppl | | Clemente VIII
+        <lb/>| 807| 1599 | Diainperiense | Suppl | | Clemente VIII
+        <lb/>| 1333 | 1607 | Mechliniense | Suppl | | Paulo V
+        <lb/>| 1489 | 1609 | Narbonense | Suppl | | Iulio III
+        <lb/>| 179| 1612 | Aquense | Suppl | | Paulo V
+        <lb/>| 2180 | 1612 | Senonense | Suppl | | Paulo V
+        <lb/>| 444 | 1624 | Burdegalense | Suppl | | Urbano VII
+        <lb/>| 790 | 1642 | Constantinopolitanum Patriarcha Parthenio | Suppl | | Urbano VII
+        <lb/>| 1058 | 1672 | Hierosolymitanum | Suppl | | Alexandro VII
+        <lb/>| 2068 | 1720 | Ruthenense | Suppl | | Clemente XI
+        <lb/>| 857| 1725 | Ebreduense |. Suppl | | Benedicto XIII
+      </ab>
+      <pb n="65" facs="conspectus_ratione_tempore_p0065.png"/>
+      <ab type="block" rend="full-width">
+        <lb/>Cooperatorum Veritatis Societas
+        <lb/>Tomus Col S5 Papa
+        <lb/>Id
+        <lb/>Imperante
+        <lb/>Suppl Benedicto XIII
+        <lb/>2031 1725 | Romanum
+        <lb/>64/64
+      </ab>
+      <ab type="column" n="1">
+        <lb/>Excerpta ex «Documenta Catholica Omnia»
+        <lb/>A.D. Concilium seu Synodum
+      </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

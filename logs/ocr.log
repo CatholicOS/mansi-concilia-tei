@@ -1,0 +1,180 @@
+2026-11-25T08:40:03Z START volumes=57 already_done=0 workers=24
+2026-11-25T08:40:54Z VOL 1/57 conspectus rc=0 secs=51 {"pages": 0, "lines": 0, "chars": 0, "conf": [], "mean_conf": 0.0}
+    [conspectus_ratione_littera] TEI -> /mnt/d/MANSI/TEI/conspectus_ratione_littera.tei.xml {"pages": 0, "lines": 0, "chars": 0, "conf": [], "mean_conf": 0.0}
+2026-11-25T08:46:14Z START volumes=57 already_done=2 workers=24
+2026-11-25T08:47:12Z VOL 1/57 conspectus rc=0 secs=58 {"pages": 65, "lines": 2772, "chars": 143472, "mean_conf": 81.8}
+    [conspectus_ratione_littera] TEI -> /mnt/d/MANSI/TEI/conspectus_ratione_littera.tei.xml {"pages": 65, "lines": 2772, "chars": 143472, "mean_conf": 81.8}
+2026-11-25T08:48:13Z VOL 2/57 conspectus rc=0 secs=60 {"pages": 65, "lines": 2763, "chars": 144158, "mean_conf": 82.3}
+    [conspectus_ratione_tempore] TEI -> /mnt/d/MANSI/TEI/conspectus_ratione_tempore.tei.xml {"pages": 65, "lines": 2763, "chars": 144158, "mean_conf": 82.3}
+2026-11-25T09:09:22Z VOL 3/57 001 rc=0 secs=1268 {"pages": 662, "lines": 78929, "chars": 3743510, "mean_conf": 62.6}
+    [vol_001] TEI -> /mnt/d/MANSI/TEI/vol_001.tei.xml {"pages": 662, "lines": 78929, "chars": 3743510, "mean_conf": 62.6}
+2026-11-25T09:32:46Z VOL 4/57 002 rc=0 secs=1404 {"pages": 697, "lines": 94942, "chars": 4689353, "mean_conf": 61.2}
+    [vol_002] TEI -> /mnt/d/MANSI/TEI/vol_002.tei.xml {"pages": 697, "lines": 94942, "chars": 4689353, "mean_conf": 61.2}
+2026-11-25T09:51:52Z VOL 5/57 003 rc=0 secs=1146 {"pages": 635, "lines": 74711, "chars": 3471874, "mean_conf": 64.6}
+    [vol_003] TEI -> /mnt/d/MANSI/TEI/vol_003.tei.xml {"pages": 635, "lines": 74711, "chars": 3471874, "mean_conf": 64.6}
+2026-11-25T10:13:39Z VOL 6/57 004 rc=0 secs=1307 {"pages": 703, "lines": 84928, "chars": 3770881, "mean_conf": 62.7}
+    [vol_004] TEI -> /mnt/d/MANSI/TEI/vol_004.tei.xml {"pages": 703, "lines": 84928, "chars": 3770881, "mean_conf": 62.7}
+2026-11-25T10:35:31Z VOL 7/57 005 rc=0 secs=1311 {"pages": 675, "lines": 79365, "chars": 3910883, "mean_conf": 66.2}
+    [vol_005] TEI -> /mnt/d/MANSI/TEI/vol_005.tei.xml {"pages": 675, "lines": 79365, "chars": 3910883, "mean_conf": 66.2}
+2026-11-25T10:53:21Z VOL 8/57 006 rc=0 secs=1070 {"pages": 621, "lines": 60992, "chars": 2968225, "mean_conf": 54.6}
+    [vol_006] TEI -> /mnt/d/MANSI/TEI/vol_006.tei.xml {"pages": 621, "lines": 60992, "chars": 2968225, "mean_conf": 54.6}
+2026-11-25T11:11:12Z VOL 9/57 007 rc=0 secs=1071 {"pages": 607, "lines": 65331, "chars": 3012553, "mean_conf": 56.2}
+    [vol_007] TEI -> /mnt/d/MANSI/TEI/vol_007.tei.xml {"pages": 607, "lines": 65331, "chars": 3012553, "mean_conf": 56.2}
+2026-11-25T11:29:42Z VOL 10/57 008 rc=0 secs=1110 {"pages": 623, "lines": 77395, "chars": 3323171, "mean_conf": 60.6}
+    [vol_008] TEI -> /mnt/d/MANSI/TEI/vol_008.tei.xml {"pages": 623, "lines": 77395, "chars": 3323171, "mean_conf": 60.6}
+2026-11-25T11:48:37Z VOL 11/57 009 rc=0 secs=1134 {"pages": 627, "lines": 76154, "chars": 3348412, "mean_conf": 60.9}
+    [vol_009] TEI -> /mnt/d/MANSI/TEI/vol_009.tei.xml {"pages": 627, "lines": 76154, "chars": 3348412, "mean_conf": 60.9}
+2026-11-25T12:07:45Z VOL 12/57 010 rc=0 secs=1148 {"pages": 635, "lines": 75763, "chars": 3388966, "mean_conf": 60.7}
+    [vol_010] TEI -> /mnt/d/MANSI/TEI/vol_010.tei.xml {"pages": 635, "lines": 75763, "chars": 3388966, "mean_conf": 60.7}
+2026-11-25T12:24:44Z VOL 13/57 011 rc=0 secs=1019 {"pages": 557, "lines": 64968, "chars": 2918730, "mean_conf": 56.5}
+    [vol_011] TEI -> /mnt/d/MANSI/TEI/vol_011.tei.xml {"pages": 557, "lines": 64968, "chars": 2918730, "mean_conf": 56.5}
+2026-11-25T12:42:20Z VOL 14/57 012 rc=0 secs=1055 {"pages": 583, "lines": 74579, "chars": 3355587, "mean_conf": 67.9}
+    [vol_012] TEI -> /mnt/d/MANSI/TEI/vol_012.tei.xml {"pages": 583, "lines": 74579, "chars": 3355587, "mean_conf": 67.9}
+2026-11-25T12:59:33Z VOL 15/57 013 rc=0 secs=1033 {"pages": 559, "lines": 70368, "chars": 3085127, "mean_conf": 63.4}
+    [vol_013] TEI -> /mnt/d/MANSI/TEI/vol_013.tei.xml {"pages": 559, "lines": 70368, "chars": 3085127, "mean_conf": 63.4}
+2026-11-25T13:15:51Z VOL 16/57 014 rc=0 secs=978 {"pages": 523, "lines": 70712, "chars": 3214904, "mean_conf": 70.0}
+    [vol_014] TEI -> /mnt/d/MANSI/TEI/vol_014.tei.xml {"pages": 523, "lines": 70712, "chars": 3214904, "mean_conf": 70.0}
+2026-11-25T13:30:16Z VOL 17/57 016 rc=0 secs=864 {"pages": 456, "lines": 62175, "chars": 2885610, "mean_conf": 63.5}
+    [vol_016] TEI -> /mnt/d/MANSI/TEI/vol_016.tei.xml {"pages": 456, "lines": 62175, "chars": 2885610, "mean_conf": 63.5}
+2026-11-25T13:40:46Z VOL 18/57 017 rc=0 secs=629 {"pages": 356, "lines": 44972, "chars": 2032572, "mean_conf": 68.2}
+    [vol_017] TEI -> /mnt/d/MANSI/TEI/vol_017.tei.xml {"pages": 356, "lines": 44972, "chars": 2032572, "mean_conf": 68.2}
+2026-11-25T13:40:46Z SKIP 19/57 vol=017 (already transcribed)
+2026-11-25T13:48:44Z VOL 20/57 018 rc=0 secs=478 {"pages": 276, "lines": 33151, "chars": 1552641, "mean_conf": 73.6}
+    [vol_018] TEI -> /mnt/d/MANSI/TEI/vol_018.tei.xml {"pages": 276, "lines": 33151, "chars": 1552641, "mean_conf": 73.6}
+2026-11-25T13:48:45Z SKIP 21/57 vol=018 (already transcribed)
+2026-11-25T14:07:18Z VOL 22/57 019 rc=0 secs=1113 {"pages": 610, "lines": 72129, "chars": 3495112, "mean_conf": 71.8}
+    [vol_019] TEI -> /mnt/d/MANSI/TEI/vol_019.tei.xml {"pages": 610, "lines": 72129, "chars": 3495112, "mean_conf": 71.8}
+2026-11-25T14:27:14Z VOL 23/57 020 rc=0 secs=1196 {"pages": 626, "lines": 77337, "chars": 3774263, "mean_conf": 73.7}
+    [vol_020] TEI -> /mnt/d/MANSI/TEI/vol_020.tei.xml {"pages": 626, "lines": 77337, "chars": 3774263, "mean_conf": 73.7}
+2026-11-25T14:45:58Z VOL 24/57 021 rc=0 secs=1124 {"pages": 620, "lines": 75283, "chars": 3512778, "mean_conf": 75.2}
+    [vol_021] TEI -> /mnt/d/MANSI/TEI/vol_021.tei.xml {"pages": 620, "lines": 75283, "chars": 3512778, "mean_conf": 75.2}
+2026-11-25T15:04:33Z VOL 25/57 022 rc=0 secs=1115 {"pages": 638, "lines": 74076, "chars": 3386489, "mean_conf": 70.3}
+    [vol_022] TEI -> /mnt/d/MANSI/TEI/vol_022.tei.xml {"pages": 638, "lines": 74076, "chars": 3386489, "mean_conf": 70.3}
+2026-11-25T15:22:15Z VOL 26/57 023 rc=0 secs=1062 {"pages": 634, "lines": 75756, "chars": 3243296, "mean_conf": 75.6}
+    [vol_023] TEI -> /mnt/d/MANSI/TEI/vol_023.tei.xml {"pages": 634, "lines": 75756, "chars": 3243296, "mean_conf": 75.6}
+2026-11-25T15:40:05Z VOL 27/57 024 rc=0 secs=1069 {"pages": 624, "lines": 78744, "chars": 3359069, "mean_conf": 75.6}
+    [vol_024] TEI -> /mnt/d/MANSI/TEI/vol_024.tei.xml {"pages": 624, "lines": 78744, "chars": 3359069, "mean_conf": 75.6}
+2026-11-25T15:58:45Z VOL 28/57 025 rc=0 secs=1120 {"pages": 644, "lines": 77581, "chars": 3449162, "mean_conf": 75.6}
+    [vol_025] TEI -> /mnt/d/MANSI/TEI/vol_025.tei.xml {"pages": 644, "lines": 77581, "chars": 3449162, "mean_conf": 75.6}
+2026-11-25T16:17:31Z VOL 29/57 026 rc=0 secs=1126 {"pages": 634, "lines": 80326, "chars": 3491383, "mean_conf": 73.7}
+    [vol_026] TEI -> /mnt/d/MANSI/TEI/vol_026.tei.xml {"pages": 634, "lines": 80326, "chars": 3491383, "mean_conf": 73.7}
+2026-11-25T16:38:08Z VOL 30/57 027 rc=0 secs=1236 {"pages": 630, "lines": 83528, "chars": 4111222, "mean_conf": 71.1}
+    [vol_027] TEI -> /mnt/d/MANSI/TEI/vol_027.tei.xml {"pages": 630, "lines": 83528, "chars": 4111222, "mean_conf": 71.1}
+2026-11-25T16:55:35Z VOL 31/57 028 rc=0 secs=1047 {"pages": 606, "lines": 71877, "chars": 3090922, "mean_conf": 70.9}
+    [vol_028] TEI -> /mnt/d/MANSI/TEI/vol_028.tei.xml {"pages": 606, "lines": 71877, "chars": 3090922, "mean_conf": 70.9}
+2026-11-25T17:15:01Z VOL 32/57 029 rc=0 secs=1166 {"pages": 650, "lines": 83398, "chars": 3561484, "mean_conf": 73.9}
+    [vol_029] TEI -> /mnt/d/MANSI/TEI/vol_029.tei.xml {"pages": 650, "lines": 83398, "chars": 3561484, "mean_conf": 73.9}
+2026-11-25T17:33:55Z VOL 33/57 030 rc=0 secs=1133 {"pages": 634, "lines": 83615, "chars": 3590934, "mean_conf": 74.1}
+    [vol_030] TEI -> /mnt/d/MANSI/TEI/vol_030.tei.xml {"pages": 634, "lines": 83615, "chars": 3590934, "mean_conf": 74.1}
+2026-11-25T17:51:09Z VOL 34/57 031 rc=0 secs=1034 {"pages": 572, "lines": 66757, "chars": 2903604, "mean_conf": 64.0}
+    [vol_031] TEI -> /mnt/d/MANSI/TEI/vol_031.tei.xml {"pages": 572, "lines": 66757, "chars": 2903604, "mean_conf": 64.0}
+2026-11-25T17:51:09Z SKIP 35/57 vol=031 (already transcribed)
+2026-11-25T18:14:24Z VOL 36/57 032 rc=0 secs=1395 {"pages": 736, "lines": 97160, "chars": 4103228, "mean_conf": 73.1}
+    [vol_032] TEI -> /mnt/d/MANSI/TEI/vol_032.tei.xml {"pages": 736, "lines": 97160, "chars": 4103228, "mean_conf": 73.1}
+2026-11-25T18:49:01Z VOL 37/57 034 rc=0 secs=2077 {"pages": 972, "lines": 133702, "chars": 5467069, "mean_conf": 72.5}
+    [vol_034] TEI -> /mnt/d/MANSI/TEI/vol_034.tei.xml {"pages": 972, "lines": 133702, "chars": 5467069, "mean_conf": 72.5}
+2026-11-25T19:16:08Z VOL 38/57 035 rc=0 secs=1627 {"pages": 804, "lines": 100818, "chars": 4040543, "mean_conf": 74.1}
+    [vol_035] TEI -> /mnt/d/MANSI/TEI/vol_035.tei.xml {"pages": 804, "lines": 100818, "chars": 4040543, "mean_conf": 74.1}
+2026-11-25T19:36:58Z VOL 39/57 036 rc=0 secs=1250 {"pages": 578, "lines": 54053, "chars": 2463160, "mean_conf": 63.9}
+    [vol_036] TEI -> /mnt/d/MANSI/TEI/vol_036.tei.xml {"pages": 578, "lines": 54053, "chars": 2463160, "mean_conf": 63.9}
+2026-11-25T19:36:59Z SKIP 40/57 vol=036 (already transcribed)
+2026-11-25T19:36:59Z SKIP 41/57 vol=036 (already transcribed)
+2026-11-25T19:56:20Z VOL 42/57 037 rc=0 secs=1161 {"pages": 544, "lines": 65185, "chars": 2998218, "mean_conf": 68.9}
+    [vol_037] TEI -> /mnt/d/MANSI/TEI/vol_037.tei.xml {"pages": 544, "lines": 65185, "chars": 2998218, "mean_conf": 68.9}
+2026-11-25T20:23:23Z VOL 43/57 038 rc=0 secs=1623 {"pages": 662, "lines": 82760, "chars": 4221161, "mean_conf": 81.6}
+    [vol_038] TEI -> /mnt/d/MANSI/TEI/vol_038.tei.xml {"pages": 662, "lines": 82760, "chars": 4221161, "mean_conf": 81.6}
+2026-11-25T20:42:58Z VOL 44/57 039 rc=0 secs=1174 {"pages": 544, "lines": 67545, "chars": 3185505, "mean_conf": 75.2}
+    [vol_039] TEI -> /mnt/d/MANSI/TEI/vol_039.tei.xml {"pages": 544, "lines": 67545, "chars": 3185505, "mean_conf": 75.2}
+2026-11-25T21:04:49Z VOL 45/57 040 rc=0 secs=1310 {"pages": 580, "lines": 69786, "chars": 3303326, "mean_conf": 59.3}
+    [vol_040] TEI -> /mnt/d/MANSI/TEI/vol_040.tei.xml {"pages": 580, "lines": 69786, "chars": 3303326, "mean_conf": 59.3}
+2026-11-25T21:24:57Z VOL 46/57 041 rc=0 secs=1208 {"pages": 552, "lines": 72375, "chars": 3489371, "mean_conf": 82.3}
+    [vol_041] TEI -> /mnt/d/MANSI/TEI/vol_041.tei.xml {"pages": 552, "lines": 72375, "chars": 3489371, "mean_conf": 82.3}
+2026-11-25T21:43:18Z VOL 47/57 042 rc=0 secs=1101 {"pages": 516, "lines": 63293, "chars": 2964842, "mean_conf": 69.4}
+    [vol_042] TEI -> /mnt/d/MANSI/TEI/vol_042.tei.xml {"pages": 516, "lines": 63293, "chars": 2964842, "mean_conf": 69.4}
+2026-11-25T22:01:48Z VOL 48/57 043 rc=0 secs=1109 {"pages": 510, "lines": 66091, "chars": 3169849, "mean_conf": 80.8}
+    [vol_043] TEI -> /mnt/d/MANSI/TEI/vol_043.tei.xml {"pages": 510, "lines": 66091, "chars": 3169849, "mean_conf": 80.8}
+2026-11-25T22:19:01Z VOL 49/57 044 rc=0 secs=1032 {"pages": 484, "lines": 63483, "chars": 3001256, "mean_conf": 80.7}
+    [vol_044] TEI -> /mnt/d/MANSI/TEI/vol_044.tei.xml {"pages": 484, "lines": 63483, "chars": 3001256, "mean_conf": 80.7}
+2026-11-25T22:35:37Z VOL 50/57 045 rc=0 secs=996 {"pages": 450, "lines": 54485, "chars": 2531619, "mean_conf": 50.9}
+    [vol_045] TEI -> /mnt/d/MANSI/TEI/vol_045.tei.xml {"pages": 450, "lines": 54485, "chars": 2531619, "mean_conf": 50.9}
+2026-11-25T23:00:46Z VOL 51/57 046 rc=0 secs=1509 {"pages": 686, "lines": 92785, "chars": 4454222, "mean_conf": 82.3}
+    [vol_046] TEI -> /mnt/d/MANSI/TEI/vol_046.tei.xml {"pages": 686, "lines": 92785, "chars": 4454222, "mean_conf": 82.3}
+2026-11-25T23:22:41Z VOL 52/57 047 rc=0 secs=1315 {"pages": 612, "lines": 80949, "chars": 3726983, "mean_conf": 79.6}
+    [vol_047] TEI -> /mnt/d/MANSI/TEI/vol_047.tei.xml {"pages": 612, "lines": 80949, "chars": 3726983, "mean_conf": 79.6}
+2026-11-25T23:42:20Z VOL 53/57 048 rc=0 secs=1179 {"pages": 550, "lines": 74479, "chars": 3484760, "mean_conf": 80.3}
+    [vol_048] TEI -> /mnt/d/MANSI/TEI/vol_048.tei.xml {"pages": 550, "lines": 74479, "chars": 3484760, "mean_conf": 80.3}
+2026-11-26T00:01:38Z VOL 54/57 049 rc=0 secs=1157 {"pages": 538, "lines": 73565, "chars": 3542475, "mean_conf": 81.8}
+    [vol_049] TEI -> /mnt/d/MANSI/TEI/vol_049.tei.xml {"pages": 538, "lines": 73565, "chars": 3542475, "mean_conf": 81.8}
+2026-11-26T00:23:59Z VOL 55/57 050 rc=0 secs=1341 {"pages": 608, "lines": 85224, "chars": 4031136, "mean_conf": 80.7}
+    [vol_050] TEI -> /mnt/d/MANSI/TEI/vol_050.tei.xml {"pages": 608, "lines": 85224, "chars": 4031136, "mean_conf": 80.7}
+2026-11-26T00:49:21Z VOL 56/57 052 rc=0 secs=1522 {"pages": 686, "lines": 88540, "chars": 4389033, "mean_conf": 78.1}
+    [vol_052] TEI -> /mnt/d/MANSI/TEI/vol_052.tei.xml {"pages": 686, "lines": 88540, "chars": 4389033, "mean_conf": 78.1}
+2026-11-26T01:09:40Z VOL 57/57 053 rc=0 secs=1218 {"pages": 568, "lines": 78995, "chars": 3561828, "mean_conf": 81.3}
+    [vol_053] TEI -> /mnt/d/MANSI/TEI/vol_053.tei.xml {"pages": 568, "lines": 78995, "chars": 3561828, "mean_conf": 81.3}
+2026-11-26T01:09:40Z DONE volumes_written=52
+2026-11-26T01:55:02Z START volumes=57 already_done=52 workers=24
+2026-11-26T01:56:00Z VOL 1/57 conspectus rc=0 secs=58 {"pages": 65, "lines": 2772, "chars": 143472, "mean_conf": 81.8}
+    [conspectus_ratione_littera] TEI -> /mnt/d/MANSI/TEI/conspectus_ratione_littera.tei.xml {"pages": 65, "lines": 2772, "chars": 143472, "mean_conf": 81.8}
+2026-11-26T01:57:00Z VOL 2/57 conspectus rc=0 secs=60 {"pages": 65, "lines": 2763, "chars": 144158, "mean_conf": 82.3}
+    [conspectus_ratione_tempore] TEI -> /mnt/d/MANSI/TEI/conspectus_ratione_tempore.tei.xml {"pages": 65, "lines": 2763, "chars": 144158, "mean_conf": 82.3}
+2026-11-26T01:57:01Z SKIP 3/57 vol_001 (already transcribed)
+2026-11-26T01:57:01Z SKIP 4/57 vol_002 (already transcribed)
+2026-11-26T01:57:01Z SKIP 5/57 vol_003 (already transcribed)
+2026-11-26T01:57:02Z SKIP 6/57 vol_004 (already transcribed)
+2026-11-26T01:57:02Z SKIP 7/57 vol_005 (already transcribed)
+2026-11-26T01:57:03Z SKIP 8/57 vol_006 (already transcribed)
+2026-11-26T01:57:03Z SKIP 9/57 vol_007 (already transcribed)
+2026-11-26T01:57:03Z SKIP 10/57 vol_008 (already transcribed)
+2026-11-26T01:57:04Z SKIP 11/57 vol_009 (already transcribed)
+2026-11-26T01:57:04Z SKIP 12/57 vol_010 (already transcribed)
+2026-11-26T01:57:05Z SKIP 13/57 vol_011 (already transcribed)
+2026-11-26T01:57:05Z SKIP 14/57 vol_012 (already transcribed)
+2026-11-26T01:57:05Z SKIP 15/57 vol_013 (already transcribed)
+2026-11-26T01:57:06Z SKIP 16/57 vol_014 (already transcribed)
+2026-11-26T01:57:06Z SKIP 17/57 vol_016 (already transcribed)
+2026-11-26T01:57:06Z SKIP 18/57 vol_017_p1 (already transcribed)
+2026-11-26T02:19:10Z VOL 19/57 vol_017_p2 rc=0 secs=1324 {"pages": 828, "lines": 94438, "chars": 3366719, "mean_conf": 76.6}
+    [vol_017_p2] TEI -> /mnt/d/MANSI/TEI/vol_017_p2.tei.xml {"pages": 828, "lines": 94438, "chars": 3366719, "mean_conf": 76.6}
+2026-11-26T02:19:11Z SKIP 20/57 vol_018_p1 (already transcribed)
+2026-11-26T02:43:02Z VOL 21/57 vol_018_p2 rc=0 secs=1431 {"pages": 846, "lines": 100365, "chars": 3780306, "mean_conf": 75.7}
+    [vol_018_p2] TEI -> /mnt/d/MANSI/TEI/vol_018_p2.tei.xml {"pages": 846, "lines": 100365, "chars": 3780306, "mean_conf": 75.7}
+2026-11-26T02:43:03Z SKIP 22/57 vol_019 (already transcribed)
+2026-11-26T02:43:03Z SKIP 23/57 vol_020 (already transcribed)
+2026-11-26T02:43:03Z SKIP 24/57 vol_021 (already transcribed)
+2026-11-26T02:43:04Z SKIP 25/57 vol_022 (already transcribed)
+2026-11-26T02:43:04Z SKIP 26/57 vol_023 (already transcribed)
+2026-11-26T02:43:05Z SKIP 27/57 vol_024 (already transcribed)
+2026-11-26T02:43:05Z SKIP 28/57 vol_025 (already transcribed)
+2026-11-26T02:43:05Z SKIP 29/57 vol_026 (already transcribed)
+2026-11-26T02:43:06Z SKIP 30/57 vol_027 (already transcribed)
+2026-11-26T02:43:06Z SKIP 31/57 vol_028 (already transcribed)
+2026-11-26T02:43:07Z SKIP 32/57 vol_029 (already transcribed)
+2026-11-26T02:43:07Z SKIP 33/57 vol_030 (already transcribed)
+2026-11-26T02:43:07Z SKIP 34/57 vol_031_p1 (already transcribed)
+2026-11-26T02:57:28Z VOL 35/57 vol_031_p2 rc=0 secs=861 {"pages": 448, "lines": 62836, "chars": 2735308, "mean_conf": 69.6}
+    [vol_031_p2] TEI -> /mnt/d/MANSI/TEI/vol_031_p2.tei.xml {"pages": 448, "lines": 62836, "chars": 2735308, "mean_conf": 69.6}
+2026-11-26T02:57:28Z SKIP 36/57 vol_032 (already transcribed)
+2026-11-26T02:57:28Z SKIP 37/57 vol_034 (already transcribed)
+2026-11-26T02:57:28Z SKIP 38/57 vol_035 (already transcribed)
+2026-11-26T02:57:29Z SKIP 39/57 vol_036_p1 (already transcribed)
+2026-11-26T03:15:36Z VOL 40/57 vol_036_p2 rc=0 secs=1087 {"pages": 534, "lines": 66318, "chars": 3039778, "mean_conf": 80.8}
+    [vol_036_p2] TEI -> /mnt/d/MANSI/TEI/vol_036_p2.tei.xml {"pages": 534, "lines": 66318, "chars": 3039778, "mean_conf": 80.8}
+2026-11-26T03:32:14Z VOL 41/57 vol_036_p3 rc=0 secs=998 {"pages": 500, "lines": 57449, "chars": 2622299, "mean_conf": 79.0}
+    [vol_036_p3] TEI -> /mnt/d/MANSI/TEI/vol_036_p3.tei.xml {"pages": 500, "lines": 57449, "chars": 2622299, "mean_conf": 79.0}
+2026-11-26T03:32:15Z SKIP 42/57 vol_037 (already transcribed)
+2026-11-26T03:32:15Z SKIP 43/57 vol_038 (already transcribed)
+2026-11-26T03:32:15Z SKIP 44/57 vol_039 (already transcribed)
+2026-11-26T03:32:15Z SKIP 45/57 vol_040 (already transcribed)
+2026-11-26T03:32:15Z SKIP 46/57 vol_041 (already transcribed)
+2026-11-26T03:32:15Z SKIP 47/57 vol_042 (already transcribed)
+2026-11-26T03:32:15Z SKIP 48/57 vol_043 (already transcribed)
+2026-11-26T03:32:16Z SKIP 49/57 vol_044 (already transcribed)
+2026-11-26T03:32:16Z SKIP 50/57 vol_045 (already transcribed)
+2026-11-26T03:32:16Z SKIP 51/57 vol_046 (already transcribed)
+2026-11-26T03:32:16Z SKIP 52/57 vol_047 (already transcribed)
+2026-11-26T03:32:16Z SKIP 53/57 vol_048 (already transcribed)
+2026-11-26T03:32:16Z SKIP 54/57 vol_049 (already transcribed)
+2026-11-26T03:32:17Z SKIP 55/57 vol_050 (already transcribed)
+2026-11-26T03:32:17Z SKIP 56/57 vol_052 (already transcribed)
+2026-11-26T03:32:17Z SKIP 57/57 vol_053 (already transcribed)
+2026-11-26T03:32:17Z DONE volumes_written=57
